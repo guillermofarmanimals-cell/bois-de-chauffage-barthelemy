@@ -9,6 +9,7 @@ import { priceCart } from "../../lib/pricing";
 import { PROVINCES } from "../../lib/shipping";
 import index from "../../lib/client-index";
 import { pagePath, staticSite } from "../../lib/site";
+import { company, legalNotice } from "../../lib/company";
 import { demoNextOrderId, demoRegister, demoSaveOrder } from "../../lib/demo-store";
 import Link from "next/link";
 
@@ -103,7 +104,7 @@ function CheckoutForm() {
           tax: summary.tax,
           total: summary.total,
           payment: form.payment,
-          bank: form.payment === "banktransfer" ? { holder: "Leñas Oliver SL", iban: "", bic: "" } : null,
+          bank: form.payment === "banktransfer" ? { holder: company.legalName, iban: "", bic: "" } : null,
           status: offline ? "en attente de paiement" : "payée (démonstration)",
           mode: offline ? "offline" : "demo",
         });
@@ -266,7 +267,7 @@ function CheckoutForm() {
               {pending ? "Envoi…" : "Valider et payer"}
             </button>
             <p className="sku">
-              Responsable : Leñas Oliver SL — NIF B12757431 — C/ Pintor Cantalapiedra nº 1, 12192 Vilafamés (Castellón).
+              Responsable : {legalNotice()}.
               Les données servent à exécuter la commande et, si vous l'avez accepté, à vous envoyer des informations.
             </p>
           </div>

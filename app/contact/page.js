@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { staticSite } from "../../lib/site";
+import { company, legalNotice } from "../../lib/company";
 
 export default function ContactPage() {
   const [form, setForm] = useState({ name: "", email: "", phone: "", message: "" });
@@ -27,8 +28,9 @@ export default function ContactPage() {
   return (
     <div className="wrap" style={{ maxWidth: 720, paddingBottom: 40 }}>
       <h1 className="page-title">Contactez-nous</h1>
+      <p>{legalNotice()}.</p>
       <p>Service client : 964 329 086 — atencionalcliente@tiendabiomasa.com</p>
-      <p>Entrepôt : C/ Pintor Cantalapiedra nº 1, 12192 Vilafamés (Castellón).</p>
+      <p>Adresse : {company.address}.</p>
       <form className="box" onSubmit={submit}>
         <label>Nom</label>
         <input required value={form.name} onChange={set("name")} />

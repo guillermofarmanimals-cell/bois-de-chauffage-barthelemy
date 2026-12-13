@@ -33,6 +33,7 @@ export default function Footer({ store, pages }) {
         </div>
         <div>
           <Link href="/info/conditions-generales">Conditions générales</Link>
+          <Link href="/info/conditions-generales#empresa">Mentions légales</Link>
           <Link href="/info/cookies">Politique de cookies</Link>
           <Link href="/info/confidentialite">Protection des données</Link>
           <Link href="/info/formulaire-retractation">Rétractation</Link>
@@ -40,7 +41,7 @@ export default function Footer({ store, pages }) {
         </div>
       </div>
       <div className="wrap legal">
-        {store.legalName} — NIF {store.nif} — {store.address}. Boutique en français, entrepôt à {store.warehouse}.
+        {store.legalName} — {store.legalForm} — SIREN {store.siren} — SIRET {store.siret} — N° TVA {store.vatNumber} — {store.rcs} — EUID {store.euid} — {store.address}. Boutique en français, entrepôt à {store.warehouse}.
       </div>
     </footer>
   );

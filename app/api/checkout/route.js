@@ -3,6 +3,7 @@ import { getIndex } from "../../../lib/catalog";
 import { priceCart } from "../../../lib/pricing";
 import { createSession, getUsers, hashPassword, nextOrderId, saveOrder, saveUser, updateOrder } from "../../../lib/store";
 import { paymentConfig, startOnlinePayment } from "../../../lib/payments";
+import { company } from "../../../lib/company";
 
 export async function POST(request) {
   try {
@@ -83,7 +84,7 @@ export async function POST(request) {
       payment: body.payment,
       bank: body.payment === "banktransfer"
         ? {
-            holder: process.env.BANK_ACCOUNT_HOLDER || "Leñas Oliver SL",
+            holder: process.env.BANK_ACCOUNT_HOLDER || company.legalName,
             iban: process.env.BANK_IBAN || "",
             bic: process.env.BANK_BIC || "",
           }
@@ -104,7 +105,7 @@ export async function POST(request) {
       updateOrder(id, { mode: order.mode, status: order.status, paymentReference: order.paymentReference });
     }
     const res = NextResponse.json({
-      order: { ...order, bank: body.payment === "banktransfer" ? { holder: process.env.BANK_ACCOUNT_HOLDER || "Leñas Oliver SL", iban: process.env.BANK_IBAN || "", bic: process.env.BANK_BIC || "" } : null },
+      order: { ...order, bank: body.payment === "banktransfer" ? { holder: process.env.BANK_ACCOUNT_HOLDER || company.legalName, iban: process.env.BANK_IBAN || "", bic: process.env.BANK_BIC || "" } : null },
       mode: payment.mode,
       url: payment.url || null,
       form: payment.form || null,

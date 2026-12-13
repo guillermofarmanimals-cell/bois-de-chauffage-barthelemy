@@ -5,6 +5,7 @@ import { Providers } from "../components/Providers";
 import CookieBanner from "../components/CookieBanner";
 import { getCatalog, getIndex } from "../lib/catalog";
 import { withBase } from "../lib/site";
+import { company } from "../lib/company";
 import Link from "next/link";
 
 export function generateMetadata() {
@@ -24,6 +25,36 @@ export default function RootLayout({ children }) {
     <html lang="fr">
       <head>
         <link rel="stylesheet" href={withBase("/fonts/fonts.css")} />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "Organization",
+              name: catalog.store.legalName || company.legalName,
+              legalName: catalog.store.legalName || company.legalName,
+              alternateName: [catalog.store.name, catalog.store.tradeName || company.tradeName],
+              vatID: catalog.store.vatNumber || company.vatNumber,
+              taxID: catalog.store.siren || company.siren,
+              identifier: [
+                { "@type": "PropertyValue", name: "SIREN", value: catalog.store.siren || company.siren },
+                { "@type": "PropertyValue", name: "SIRET", value: catalog.store.siret || company.siret },
+                { "@type": "PropertyValue", name: "EUID", value: catalog.store.euid || company.euid },
+                { "@type": "PropertyValue", name: "RCS", value: catalog.store.rcs || company.rcs },
+                { "@type": "PropertyValue", name: "legalForm", value: catalog.store.legalForm || company.legalForm },
+              ],
+              address: {
+                "@type": "PostalAddress",
+                streetAddress: "LE BOURG",
+                postalCode: "12550",
+                addressLocality: "SAINT-JUERY",
+                addressCountry: "FR",
+              },
+              telephone: catalog.store.phoneTel,
+              email: catalog.store.email,
+            }),
+          }}
+        />
       </head>
       <body>
         <Providers>

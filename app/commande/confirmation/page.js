@@ -6,6 +6,7 @@ import Link from "next/link";
 import { formatEUR } from "../../../lib/money";
 import { staticSite } from "../../../lib/site";
 import { demoGetOrder } from "../../../lib/demo-store";
+import { company } from "../../../lib/company";
 
 function Confirmation() {
   const params = useSearchParams();
@@ -74,7 +75,7 @@ function Confirmation() {
           {order.mode === "demo" && <p className="demo">Paiement simulé : aucun montant n'a été débité.</p>}
           {order.payment === "banktransfer" && (
             <p>
-              Virement bancaire à l'ordre de {process.env.NEXT_PUBLIC_BANK_HOLDER || "Leñas Oliver SL"}.
+              Virement bancaire à l'ordre de {process.env.NEXT_PUBLIC_BANK_HOLDER || company.legalName}.
               {order.bank?.iban ? <> IBAN {order.bank.iban} {order.bank.bic && <>· BIC {order.bank.bic}</>}.</> : " Les coordonnées bancaires ne sont pas encore renseignées (BANK_IBAN)."}
               {" "}Indiquez la référence {order.id}.
             </p>
