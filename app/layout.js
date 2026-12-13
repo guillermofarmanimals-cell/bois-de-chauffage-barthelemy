@@ -50,8 +50,7 @@ export default function RootLayout({ children }) {
                 addressLocality: "SAINT-JUERY",
                 addressCountry: "FR",
               },
-              telephone: catalog.store.phoneTel,
-              email: catalog.store.email,
+              email: catalog.store.email || company.email,
             }),
           }}
         />

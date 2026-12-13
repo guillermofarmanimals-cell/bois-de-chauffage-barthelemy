@@ -23,8 +23,7 @@ export default function Header({ store, categories, products }) {
     <>
       <div className="topbar">
         <div className="wrap">
-          <a href={store.whatsapp} target="_blank" rel="noreferrer">WhatsApp</a>
-          <a href={`tel:${store.phoneTel}`}>{store.phoneDisplay}</a>
+          <a href={`mailto:${store.email}`}>{store.email}</a>
           <Link href="/contact">Contact</Link>
         </div>
       </div>

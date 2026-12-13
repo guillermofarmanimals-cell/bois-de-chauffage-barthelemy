@@ -32,7 +32,14 @@ test("published catalogue no longer names the previous company", () => {
   }
   const privacy = catalog.pages.find((p) => p.slug === "confidentialite").html;
   assert.match(privacy, /SIRET : 910 265 180 00018/);
-  assert.match(privacy, /info@lenasoliver.com/);
+  assert.match(privacy, /info@boisdechauffagebarthelemy.fr/);
+  assert.equal(privacy.includes("964"), false);
+  assert.equal(catalog.store.email, "info@boisdechauffagebarthelemy.fr");
   const about = catalog.pages.find((p) => p.slug === "qui-sommes-nous").html;
-  assert.match(about, /Vicente Oliver Marza/);
+  assert.match(about, /Saint-Juéry/);
+  assert.match(about, /Livraison est gratuite|livraison est gratuite/);
+  assert.equal(about.includes("Vicente"), false);
+  assert.equal(catalog.pages.some((p) => p.slug.includes("ticcamaras")), false);
+  const home = catalog.pages.find((p) => p.slug === "livraison-gratuite").html;
+  assert.match(home, /Livraison gratuite/);
 });

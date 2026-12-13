@@ -29,7 +29,7 @@ export default function ContactPage() {
     <div className="wrap" style={{ maxWidth: 720, paddingBottom: 40 }}>
       <h1 className="page-title">Contactez-nous</h1>
       <p>{legalNotice()}.</p>
-      <p>Service client : 964 329 086 — atencionalcliente@tiendabiomasa.com</p>
+      <p>Service client : <a href={`mailto:${company.email}`}>{company.email}</a></p>
       <p>Adresse : {company.address}.</p>
       <form className="box" onSubmit={submit}>
         <label>Nom</label>

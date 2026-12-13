@@ -51,13 +51,13 @@ export default function BuyBox({ product }) {
         <p className="sku">CODE-BARRES : {variant?.sku || product.sku}</p>
         {product.tiers?.length > 0 && (
           <>
-            <p className="notice">Achetez par palette, c'est moins cher et <span>la livraison est offerte</span></p>
+            <p className="notice">Achetez par palette, c'est moins cher. <span>Livraison gratuite</span></p>
             <p>Acheter par palettes :</p>
             {product.tiers.map((t) => (
               <button key={t.qty} className="tier" type="button" onClick={() => add(t.qty)}>
                 <span>
                   <b>PALETTE {t.qty} UNITÉS</b>
-                  <small style={{ display: "block" }}>Livraison offerte en péninsule</small>
+                  <small style={{ display: "block" }}>Livraison gratuite</small>
                 </span>
                 <span className="right">
                   {formatEUR(t.unitPrice)}
