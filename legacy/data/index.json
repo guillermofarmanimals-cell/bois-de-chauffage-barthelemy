@@ -1,15 +1,21 @@
 {
   "store": {
     "name": "Tienda Biomasa",
-    "legalName": "Leñas Oliver SL",
-    "nif": "B12757431",
-    "address": "C/ Pintor Cantalapiedra nº 1, 12192 Vilafamés (Castellón)",
+    "legalName": "SAS BOIS DE CHAUFFAGE BARTHELEMY",
+    "tradeName": "BOIS DE CHAUFFAGE BARTHELEMY",
+    "legalForm": "SAS",
+    "siren": "910 265 180",
+    "siret": "910 265 180 00018",
+    "vatNumber": "FR45910265180",
+    "euid": "FR1203.910265180",
+    "rcs": "910 265 180 RCS RODEZ",
+    "address": "LE BOURG, 12550 SAINT-JUERY (France)",
     "phoneDisplay": "964 329 086",
     "phoneTel": "+34964329086",
     "whatsapp": "https://api.whatsapp.com/send?phone=34964329086",
     "email": "atencionalcliente@tiendabiomasa.com",
     "emailAlt": "info@lenasoliver.com",
-    "warehouse": "Vilafamés (Castellón)",
+    "warehouse": "SAINT-JUERY (France)",
     "logo": "/media/logo/default/logo_biomasa.png",
     "favicon": "/media/favicon/default/favicon.ico",
     "hero": "/media/wysiwyg/img_headerTiendaBiomasa.jpg",
@@ -928,14 +934,14 @@
     {
       "slug": "briquettes-de-bois-oliver-pour-cheminees-7-kg",
       "sku": "8427108100487",
-      "name": "Briquettes de bois Oliver pour cheminées, 7 kg",
+      "name": "Briquettes de bois BOIS DE CHAUFFAGE BARTHELEMY pour cheminées, 7 kg",
       "price": 4.2592,
       "inStock": true,
       "weightKg": 7.0,
       "images": [
         {
           "src": "/media/catalog/product/b/r/briquetas_oliver_7kg.jpg",
-          "alt": "Briquettes de bois Oliver pour cheminées, 7 kg"
+          "alt": "Briquettes de bois BOIS DE CHAUFFAGE BARTHELEMY pour cheminées, 7 kg"
         }
       ],
       "categorySlugs": [
@@ -996,18 +1002,18 @@
     {
       "slug": "sciure-lenas-oliver-en-sac-de-23-litres",
       "sku": "8427108800608",
-      "name": "Sciure Leñas Oliver en sac de 23 litres",
+      "name": "Sciure BOIS DE CHAUFFAGE BARTHELEMY en sac de 23 litres",
       "price": 3.0008,
       "inStock": false,
       "weightKg": null,
       "images": [
         {
           "src": "/media/catalog/product/b/o/bolsaserrin_1.jpg",
-          "alt": "Sciure Leñas Oliver en sac de 23 litres"
+          "alt": "Sciure BOIS DE CHAUFFAGE BARTHELEMY en sac de 23 litres"
         },
         {
           "src": "/media/catalog/product/b/o/bolsaserrin1_1.jpg",
-          "alt": "Sciure Leñas Oliver en sac de 23 litres"
+          "alt": "Sciure BOIS DE CHAUFFAGE BARTHELEMY en sac de 23 litres"
         }
       ],
       "categorySlugs": [
@@ -1796,22 +1802,22 @@
     {
       "slug": "sac-de-granules-en-plus-a1-lenas-oliver-15-kg",
       "sku": "8427108100081",
-      "name": "Sac de granulés EN PLUS A1 Leñas Oliver, 15 kg",
+      "name": "Sac de granulés EN PLUS A1 BOIS DE CHAUFFAGE BARTHELEMY, 15 kg",
       "price": 8.2522,
       "inStock": true,
       "weightKg": 15.0,
       "images": [
         {
           "src": "/media/catalog/product/s/a/sacopelletlenasoliver-enplusa1.jpg",
-          "alt": "Sac de granulés EN PLUS A1 Leñas Oliver, 15 kg"
+          "alt": "Sac de granulés EN PLUS A1 BOIS DE CHAUFFAGE BARTHELEMY, 15 kg"
         },
         {
           "src": "/media/catalog/product/s/a/sacopelletlenasoliver-enplusa1-2.jpg",
-          "alt": "Sac de granulés EN PLUS A1 Leñas Oliver, 15 kg"
+          "alt": "Sac de granulés EN PLUS A1 BOIS DE CHAUFFAGE BARTHELEMY, 15 kg"
         },
         {
           "src": "/media/catalog/product/p/a/paletsacospelletlenasoliver-enplusa1.jpg",
-          "alt": "Sac de granulés EN PLUS A1 Leñas Oliver, 15 kg"
+          "alt": "Sac de granulés EN PLUS A1 BOIS DE CHAUFFAGE BARTHELEMY, 15 kg"
         }
       ],
       "categorySlugs": [

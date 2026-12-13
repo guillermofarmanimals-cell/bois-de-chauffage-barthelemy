@@ -39,14 +39,21 @@ class Setting extends Model
     {
         return [
             'name' => 'Tienda Biomasa',
-            'legalName' => 'Leñas Oliver SL',
-            'nif' => 'B12757431',
-            'address' => 'C/ Pintor Cantalapiedra nº 1, 12192 Vilafamés (Castellón)',
+            'legalName' => 'SAS BOIS DE CHAUFFAGE BARTHELEMY',
+            'tradeName' => 'BOIS DE CHAUFFAGE BARTHELEMY',
+            'legalForm' => 'SAS',
+            'siren' => '910 265 180',
+            'siret' => '910 265 180 00018',
+            'vatNumber' => 'FR45910265180',
+            'euid' => 'FR1203.910265180',
+            'rcs' => '910 265 180 RCS RODEZ',
+            'address' => 'LE BOURG, 12550 SAINT-JUERY (France)',
             'phoneDisplay' => '964 329 086',
             'phoneTel' => '+34964329086',
             'whatsapp' => 'https://api.whatsapp.com/send?phone=34964329086',
             'email' => 'atencionalcliente@tiendabiomasa.com',
-            'warehouse' => 'Vilafamés (Castellón)',
+            'emailAlt' => 'info@lenasoliver.com',
+            'warehouse' => 'SAINT-JUERY (France)',
             'logo' => '/media/logo/default/logo_biomasa.png',
             'favicon' => '/media/favicon/default/favicon.ico',
             'hero' => '/media/wysiwyg/img_headerTiendaBiomasa.jpg',
@@ -58,5 +65,21 @@ class Setting extends Model
     public static function store(): array
     {
         return array_merge(static::fallbackStore(), static::getValue('store', []) ?? []);
+    }
+
+    public static function legalNotice(): string
+    {
+        $store = static::store();
+
+        return sprintf(
+            '%s — SIREN %s — SIRET %s — N° TVA %s — %s — EUID %s — %s',
+            $store['legalName'],
+            $store['siren'],
+            $store['siret'],
+            $store['vatNumber'],
+            $store['rcs'],
+            $store['euid'],
+            $store['address'],
+        );
     }
 }

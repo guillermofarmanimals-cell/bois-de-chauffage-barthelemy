@@ -42,6 +42,7 @@
             @endforeach
         </div>
         <div>
+            <a href="{{ route('page', 'conditions-generales') }}#empresa">Mentions légales</a>
             <a href="{{ route('page', 'conditions-generales') }}">Conditions générales</a>
             <a href="{{ route('page', 'cookies') }}">Politique de cookies</a>
             <a href="{{ route('page', 'confidentialite') }}">Protection des données</a>
@@ -50,6 +51,6 @@
         </div>
     </div>
     <div class="wrap legal">
-        {{ $store['legalName'] ?? '' }} — NIF {{ $store['nif'] ?? '' }} — {{ $store['address'] ?? '' }}. Boutique en français, entrepôt à {{ $store['warehouse'] ?? '' }}.
+        {{ $store['legalName'] ?? '' }} — {{ $store['legalForm'] ?? '' }} — SIREN {{ $store['siren'] ?? '' }} — SIRET {{ $store['siret'] ?? '' }} — N° TVA {{ $store['vatNumber'] ?? '' }} — {{ $store['rcs'] ?? '' }} — EUID {{ $store['euid'] ?? '' }} — {{ $store['address'] ?? '' }}. Boutique en français, entrepôt à {{ $store['warehouse'] ?? '' }}.
     </div>
 </footer>

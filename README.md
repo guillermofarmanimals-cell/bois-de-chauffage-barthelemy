@@ -1,6 +1,6 @@
 # Tienda Biomasa — boutique Laravel
 
-Copie en français de [tiendabiomasa.com](https://tiendabiomasa.com/) (Leñas Oliver SL), désormais une application **Laravel 13** (PHP 8.3+). Le catalogue, les photos, les prix TTC à 21 % et la livraison reprennent la copie Next.js : 71 produits, 12 catégories, 15 articles, les pages d'information et les pages légales.
+Copie en français de [tiendabiomasa.com](https://tiendabiomasa.com/) (SAS BOIS DE CHAUFFAGE BARTHELEMY, SIREN 910 265 180, SIRET 910 265 180 00018, N° TVA FR45910265180, EUID FR1203.910265180, 910 265 180 RCS RODEZ, LE BOURG, 12550 SAINT-JUERY), désormais une application **Laravel 13** (PHP 8.3+). Le catalogue, les photos, les prix TTC à 21 % et la livraison reprennent la copie Next.js : 71 produits, 12 catégories, 15 articles, les pages d'information et les pages légales.
 
 Laravel 13 est la version stable actuelle. Elle demande **PHP 8.3 ou plus récent** (8.2 ne suffit pas pour cette version du framework).
 
@@ -53,7 +53,7 @@ La commande `10001` est déjà enregistrée pour le client démo : un sac de hê
 
 - Les mêmes adresses que la copie Next.js : `/c/...`, `/p/...`, `/blog/...`, `/info/...`, `/panier`, `/commande`, `/commande/confirmation`, `/commande/suivi`, `/compte`, `/compte/connexion`, `/compte/inscription`, `/compte/mot-de-passe`, `/favoris`, `/comparer`, `/contact`, `/recherche`.
 - Panier en session, commande enregistrée en base, compte client, favoris (session, et base si le client est connecté), comparaison (4 produits), recherche, formulaire de contact.
-- Prix en euros, TVA 21 %, format français. Livraison reconstituée comme sur la copie Next.js : retrait à Vilafamés 0 €, un sac dont le port de base est 12,92 € coûte 14,92 € à Madrid, palette offerte en péninsule et 50 € aux Baléares.
+- Prix en euros, TVA 21 %, format français. Livraison reconstituée comme sur la copie Next.js : retrait à SAINT-JUERY 0 €, un sac dont le port de base est 12,92 € coûte 14,92 € à Madrid, palette offerte en péninsule et 50 € aux Baléares.
 - Les photos, polices et le CSS d'origine sont réutilisés (`legacy/public/media`, `legacy/public/fonts`, reliés depuis `public/`).
 
 ## Paiement

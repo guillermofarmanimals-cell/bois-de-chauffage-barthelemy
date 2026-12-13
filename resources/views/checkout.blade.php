@@ -141,7 +141,7 @@
                         </div>
                         <button class="btn block" type="submit" onclick="this.form.intent.value='place'">Valider et payer</button>
                         <p class="sku">
-                            Responsable : Leñas Oliver SL — NIF B12757431 — C/ Pintor Cantalapiedra nº 1, 12192 Vilafamés (Castellón).
+                            Responsable : {{ \App\Models\Setting::legalNotice() }}.
                             Les données servent à exécuter la commande et, si vous l'avez accepté, à vous envoyer des informations.
                         </p>
                     </div>

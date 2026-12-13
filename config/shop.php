@@ -13,7 +13,7 @@ return [
     'indexable' => env('SITE_INDEXABLE', false),
 
     'bank' => [
-        'holder' => env('BANK_ACCOUNT_HOLDER', 'Leñas Oliver SL'),
+        'holder' => env('BANK_ACCOUNT_HOLDER', 'SAS BOIS DE CHAUFFAGE BARTHELEMY'),
         'iban' => env('BANK_IBAN'),
         'bic' => env('BANK_BIC'),
     ],

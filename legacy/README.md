@@ -1,7 +1,3 @@
-# Tienda Biomasa — boutique Next.js (archive GitHub Pages)
-
-Ce dossier est la copie Next.js d'origine. Le site Laravel vit à la racine du dépôt. GitHub Pages continue de publier **cette** copie (`npm run build:pages` dans `legacy/`) pour que https://guillermofarmanimals-cell.github.io/tienda-biomasa-fr/ ne change pas.
-
 # Tienda Biomasa — boutique en français
 
 Le site statique est en ligne sur GitHub Pages :
@@ -10,7 +6,7 @@ Le site statique est en ligne sur GitHub Pages :
 
 Sur cette adresse, le catalogue, les photos, le panier et le tunnel de commande fonctionnent dans le navigateur. Les comptes, le suivi de commande et le formulaire de contact restent en démonstration (données dans le navigateur, aucun débit, aucun e-mail). Le dépôt `main` contient aussi le mode serveur Node, avec les routes API, pour un hébergement plus tard.
 
-Copie en français (France) de la boutique [tiendabiomasa.com](https://tiendabiomasa.com/), pour Leñas Oliver SL. Le site d'origine est **Magento 2** avec le thème **Smartwave Porto** (`porto_child`, locale `es_ES`). Cette copie est une application **Next.js** autonome : elle reprend le catalogue, les visuels, le panier et le tunnel de commande, et se lance sans installer Magento.
+Copie en français (France) de la boutique [tiendabiomasa.com](https://tiendabiomasa.com/), pour SAS BOIS DE CHAUFFAGE BARTHELEMY (SIREN 910 265 180, SIRET 910 265 180 00018, N° TVA FR45910265180, EUID FR1203.910265180, 910 265 180 RCS RODEZ, LE BOURG, 12550 SAINT-JUERY). Le site d'origine est **Magento 2** avec le thème **Smartwave Porto** (`porto_child`, locale `es_ES`). Cette copie est une application **Next.js** autonome : elle reprend le catalogue, les visuels, le panier et le tunnel de commande, et se lance sans installer Magento.
 
 Magento + Porto n'est pas livré comme thème importable : Porto est un thème commercial, et une installation Magento n'est pas un moyen simple de faire tourner la boutique en local. Le catalogue français est aussi exporté en CSV (`export/catalogue-fr.csv`) si vous voulez le réimporter plus tard dans Magento ou un autre outil.
 
@@ -55,13 +51,13 @@ Sans clé, la commande est **enregistrée** et **aucun débit** n'est envoyé. L
 
 Aucune clé réelle n'est dans le dépôt.
 
-Le tunnel reprend les étapes de la page Magento « Realizar compra » : e-mail, adresse (prénom, nom, société, deux lignes, Espagne, province, ville, code postal, téléphone, NIF/CIF), retrait à l'entrepôt de Vilafamés ou livraison à domicile, virement, contre-remboursement, PayPal, carte, Bizum, code promo, commentaire, case des conditions générales.
+Le tunnel reprend les étapes de la page Magento « Realizar compra » : e-mail, adresse (prénom, nom, société, deux lignes, Espagne, province, ville, code postal, téléphone, NIF/CIF), retrait à l'entrepôt de SAINT-JUERY ou livraison à domicile, virement, contre-remboursement, PayPal, carte, Bizum, code promo, commentaire, case des conditions générales.
 
 ## Livraison
 
 Reconstituée à partir d'estimations réelles du checkout Magento (décembre 2026), pas exportée depuis la table d'administration :
 
-- Retrait à l'entrepôt de Vilafamés (Castellón) : 0 €.
+- Retrait à l'entrepôt de SAINT-JUERY (France) : 0 €.
 - Livraison à domicile : Espagne péninsulaire et Baléares seulement. Les Canaries, Ceuta, Melilla et l'étranger n'ont pas de livraison à domicile sur le site d'origine.
 - Cinq zones péninsulaires plus les Baléares. Pour un sac de 12 kg, Castellón / Valence 12,92 € TTC, Madrid 14,92 €, Baléares 23,43 €.
 - Une palette (ou une quantité égale au premier palier palette) : livraison offerte en péninsule, 50 € TTC aux Baléares.

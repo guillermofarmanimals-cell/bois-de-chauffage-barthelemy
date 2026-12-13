@@ -61,7 +61,7 @@ class Shipping
         $pickup = [
             'code' => 'pickup',
             'carrier' => "Retrait à l'entrepôt",
-            'title' => 'Entrepôt Tienda Biomasa à Vilafamés (Castellón)',
+            'title' => 'Entrepôt Tienda Biomasa à SAINT-JUERY (France)',
             'amount' => 0.0,
         ];
         $group = self::provinceGroup($province, $rates);

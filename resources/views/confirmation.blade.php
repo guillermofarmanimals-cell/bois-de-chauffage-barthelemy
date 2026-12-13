@@ -31,7 +31,7 @@
                 @endif
                 @if ($order->payment_method === 'banktransfer')
                     <p>
-                        Virement bancaire à l'ordre de {{ $order->bank_holder ?: 'Leñas Oliver SL' }}.
+                        Virement bancaire à l'ordre de {{ $order->bank_holder ?: config('shop.bank.holder') }}.
                         @if ($order->bank_iban)
                             IBAN {{ $order->bank_iban }} @if ($order->bank_bic) · BIC {{ $order->bank_bic }} @endif.
                         @else

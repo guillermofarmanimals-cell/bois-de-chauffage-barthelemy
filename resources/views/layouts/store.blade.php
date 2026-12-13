@@ -17,6 +17,33 @@
     <meta name="robots" content="{{ config('shop.indexable') ? 'index,follow' : 'noindex,nofollow' }}">
     <link rel="icon" href="{{ $store['favicon'] ?? '/media/favicon/default/favicon.ico' }}">
     <link rel="stylesheet" href="{{ asset('fonts/fonts.css') }}">
+    <script type="application/ld+json">
+        {!! json_encode([
+            '@context' => 'https://schema.org',
+            '@type' => 'Organization',
+            'name' => $store['legalName'] ?? '',
+            'legalName' => $store['legalName'] ?? '',
+            'alternateName' => array_values(array_filter([$store['name'] ?? null, $store['tradeName'] ?? null])),
+            'vatID' => $store['vatNumber'] ?? '',
+            'taxID' => $store['siren'] ?? '',
+            'identifier' => [
+                ['@type' => 'PropertyValue', 'name' => 'SIREN', 'value' => $store['siren'] ?? ''],
+                ['@type' => 'PropertyValue', 'name' => 'SIRET', 'value' => $store['siret'] ?? ''],
+                ['@type' => 'PropertyValue', 'name' => 'EUID', 'value' => $store['euid'] ?? ''],
+                ['@type' => 'PropertyValue', 'name' => 'RCS', 'value' => $store['rcs'] ?? ''],
+                ['@type' => 'PropertyValue', 'name' => 'legalForm', 'value' => $store['legalForm'] ?? ''],
+            ],
+            'address' => [
+                '@type' => 'PostalAddress',
+                'streetAddress' => 'LE BOURG',
+                'postalCode' => '12550',
+                'addressLocality' => 'SAINT-JUERY',
+                'addressCountry' => 'FR',
+            ],
+            'telephone' => $store['phoneTel'] ?? '',
+            'email' => $store['email'] ?? '',
+        ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) !!}
+    </script>
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 <body>
