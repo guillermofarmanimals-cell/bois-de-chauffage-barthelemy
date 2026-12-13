@@ -26,6 +26,63 @@ CATALOG_PATH = ROOT / "data" / "catalog.json"
 INDEX_PATH = ROOT / "data" / "index.json"
 CSV_PATH = ROOT / "export" / "catalogue-fr.csv"
 
+LEGAL_NAME = "SAS BOIS DE CHAUFFAGE BARTHELEMY"
+TRADE_NAME = "BOIS DE CHAUFFAGE BARTHELEMY"
+LEGAL_ADDRESS = "LE BOURG, 12550 SAINT-JUERY (France)"
+
+
+def apply_identity(value):
+    """Swap the previous company's name, tax id and registered address after translation."""
+    if isinstance(value, str):
+        return replace_identity_text(value)
+    if isinstance(value, list):
+        return [apply_identity(item) for item in value]
+    if isinstance(value, dict):
+        return {key: apply_identity(item) for key, item in value.items()}
+    return value
+
+
+def replace_identity_text(text: str) -> str:
+    for old, new in (
+        ("LEÑAS OLIVER S.L.", LEGAL_NAME),
+        ("LEÑAS OLIVER SL", LEGAL_NAME),
+        ("Leñas Oliver S.L.", LEGAL_NAME),
+        ("Leñas Oliver SL", LEGAL_NAME),
+        ("Leñas Oliver", TRADE_NAME),
+        ("LEÑAS OLIVER", TRADE_NAME),
+        ("C/ Pintor Cantalapiedra nº 1, 12192 Vilafamés (Castellón)", LEGAL_ADDRESS),
+        ("C/ Pintor Cantalapiedra nº 1 12192 Vilafamés (Castellón)", LEGAL_ADDRESS),
+        ("C/ Pintor Cantalapiedra 1, 12192 Vilafamés (Castellón)", LEGAL_ADDRESS),
+        ("C/ Pintor Cantalapiedra nº 1", "LE BOURG"),
+        ("C/ Pintor Cantalapiedra 1", "LE BOURG"),
+        ("Rue Pintor Cantalapiedra nº 1", "LE BOURG"),
+        ("NIF : B12757431", "SIREN : 910 265 180"),
+        ("NIF: B12757431", "SIREN: 910 265 180"),
+        ("CIF : B-12757431", "SIREN : 910 265 180"),
+        ("CIF: B-12757431", "SIREN: 910 265 180"),
+        ("CIF B-12757431", "SIREN 910 265 180"),
+        ("B-12757431", "910 265 180"),
+        ("B12757431", "910 265 180"),
+        (
+            "Inscrite au registre du commerce de Castellón, Volume 1419, Livre 981, Folio 08, Feuille cs-28318, Inscription 1ª.",
+            "910 265 180 RCS RODEZ. EUID : FR1203.910265180.",
+        ),
+        (
+            "Inscrita en el registro de mercantil de Castellón , Tomo 1419, Libro 981, Folio 08, Hoja cs-28318, Inscripción 1ª.",
+            "910 265 180 RCS RODEZ. EUID : FR1203.910265180.",
+        ),
+        ("12192 Vilafamés (Castellón)", "12550 SAINT-JUERY (France)"),
+    ):
+        text = text.replace(old, new)
+
+    def brand(match: re.Match) -> str:
+        before = match.string[max(0, match.start() - 20) : match.start()]
+        if re.search(r"Vicente(?:\s+J\.)?\s*$", before):
+            return match.group(0)
+        return TRADE_NAME
+
+    return re.sub(r"(?<!\w)Oliver(?!\w)", brand, text)
+
 CATS = {
     "lena": {
         "slug": "bois-de-chauffage",
@@ -737,15 +794,21 @@ def main():
     catalog = {
         "store": {
             "name": "Tienda Biomasa",
-            "legalName": "Leñas Oliver SL",
-            "nif": "B12757431",
-            "address": "C/ Pintor Cantalapiedra nº 1, 12192 Vilafamés (Castellón)",
+            "legalName": LEGAL_NAME,
+            "tradeName": TRADE_NAME,
+            "legalForm": "SAS",
+            "siren": "910 265 180",
+            "siret": "910 265 180 00018",
+            "vatNumber": "FR45910265180",
+            "euid": "FR1203.910265180",
+            "rcs": "910 265 180 RCS RODEZ",
+            "address": LEGAL_ADDRESS,
             "phoneDisplay": "964 329 086",
             "phoneTel": "+34964329086",
             "whatsapp": "https://api.whatsapp.com/send?phone=34964329086",
             "email": "atencionalcliente@tiendabiomasa.com",
             "emailAlt": "info@lenasoliver.com",
-            "warehouse": "Vilafamés (Castellón)",
+            "warehouse": "SAINT-JUERY (France)",
             "logo": "/media/logo/default/logo_biomasa.png",
             "favicon": "/media/favicon/default/favicon.ico",
             "hero": "/media/wysiwyg/img_headerTiendaBiomasa.jpg",
@@ -759,6 +822,8 @@ def main():
         "posts": posts_out,
         "homeProductSlugs": home_slugs[:8],
     }
+    for key in ("categories", "products", "pages", "posts"):
+        catalog[key] = apply_identity(catalog[key])
     CATALOG_PATH.write_text(json.dumps(catalog, ensure_ascii=False, indent=2))
 
     index = {
