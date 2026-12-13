@@ -1,114 +1,135 @@
-# Tienda Biomasa — boutique en français
+# Tienda Biomasa — boutique Laravel
 
-Le site statique est en ligne sur GitHub Pages :
+Copie en français de [tiendabiomasa.com](https://tiendabiomasa.com/) (Leñas Oliver SL), désormais une application **Laravel 13** (PHP 8.3+). Le catalogue, les photos, les prix TTC à 21 % et la livraison reprennent la copie Next.js : 71 produits, 12 catégories, 15 articles, les pages d'information et les pages légales.
+
+Laravel 13 est la version stable actuelle. Elle demande **PHP 8.3 ou plus récent** (8.2 ne suffit pas pour cette version du framework).
+
+Le site statique déjà en ligne ne change pas : la copie Next.js est dans [`legacy/`](legacy/) et le workflow GitHub Pages la publie toujours sur
 
 **https://guillermofarmanimals-cell.github.io/tienda-biomasa-fr/**
 
-Sur cette adresse, le catalogue, les photos, le panier et le tunnel de commande fonctionnent dans le navigateur. Les comptes, le suivi de commande et le formulaire de contact restent en démonstration (données dans le navigateur, aucun débit, aucun e-mail). Le dépôt `main` contient aussi le mode serveur Node, avec les routes API, pour un hébergement plus tard.
-
-Copie en français (France) de la boutique [tiendabiomasa.com](https://tiendabiomasa.com/), pour Leñas Oliver SL. Le site d'origine est **Magento 2** avec le thème **Smartwave Porto** (`porto_child`, locale `es_ES`). Cette copie est une application **Next.js** autonome : elle reprend le catalogue, les visuels, le panier et le tunnel de commande, et se lance sans installer Magento.
-
-Magento + Porto n'est pas livré comme thème importable : Porto est un thème commercial, et une installation Magento n'est pas un moyen simple de faire tourner la boutique en local. Le catalogue français est aussi exporté en CSV (`export/catalogue-fr.csv`) si vous voulez le réimporter plus tard dans Magento ou un autre outil.
-
 ## Lancer en local
+
+```bash
+composer install
+cp .env.example .env
+php artisan key:generate
+touch database/database.sqlite
+php artisan migrate --seed
+php artisan serve
+```
+
+Ouvrir http://localhost:8000
+
+SQLite est le choix par défaut (`DB_CONNECTION=sqlite`). Pour MySQL, commenter cette ligne dans `.env` et renseigner `DB_CONNECTION=mysql` avec `DB_HOST`, `DB_PORT`, `DB_DATABASE`, `DB_USERNAME` et `DB_PASSWORD`, puis relancer `php artisan migrate --seed`.
+
+Les feuilles de style sont déjà compilées dans `public/build`. Pour les modifier :
 
 ```bash
 npm install
 npm run dev
 ```
 
-Ouvrir http://localhost:3000
+`npm run build` régénère `public/build` avant un déploiement.
 
-Compte de démonstration : `demo@boutique-biomasse.fr` / `demo1234`
-
-Code promo de démonstration : `BIENVENUE10` (−10 % sur les articles).
-
-Les tests de prix, TVA et livraison :
+Les tests :
 
 ```bash
-npm test
+php artisan test
 ```
 
-Production locale :
+### Comptes et code promo (données de démonstration)
 
-```bash
-npm run build
-npm start
-```
+| Rôle | E-mail | Mot de passe |
+| --- | --- | --- |
+| Administration (`/admin`) | `admin@boutique-biomasse.fr` | `admin1234` |
+| Client | `demo@boutique-biomasse.fr` | `demo1234` |
+
+Changez ces mots de passe avant toute mise en production. Le code promo de démonstration est `BIENVENUE10` (−10 % sur les articles, hors livraison).
+
+La commande `10001` est déjà enregistrée pour le client démo : un sac de hêtre de 12 kg livré à Madrid. Le suivi est sur `/commande/suivi`.
+
+## Ce que fait la boutique
+
+- Les mêmes adresses que la copie Next.js : `/c/...`, `/p/...`, `/blog/...`, `/info/...`, `/panier`, `/commande`, `/commande/confirmation`, `/commande/suivi`, `/compte`, `/compte/connexion`, `/compte/inscription`, `/compte/mot-de-passe`, `/favoris`, `/comparer`, `/contact`, `/recherche`.
+- Panier en session, commande enregistrée en base, compte client, favoris (session, et base si le client est connecté), comparaison (4 produits), recherche, formulaire de contact.
+- Prix en euros, TVA 21 %, format français. Livraison reconstituée comme sur la copie Next.js : retrait à Vilafamés 0 €, un sac dont le port de base est 12,92 € coûte 14,92 € à Madrid, palette offerte en péninsule et 50 € aux Baléares.
+- Les photos, polices et le CSS d'origine sont réutilisés (`legacy/public/media`, `legacy/public/fonts`, reliés depuis `public/`).
 
 ## Paiement
 
-Sans clé, la commande est **enregistrée** et **aucun débit** n'est envoyé. Le récapitulatif l'indique. Copier `.env.example` vers `.env.local`.
+`PAYMENT_DRIVER=demo` par défaut : la commande est enregistrée et **aucun débit** n'est envoyé. Les clés restent dans `.env`, jamais dans le dépôt.
 
-| Moyen | Variable | Comportement sans clé |
+| Moyen | Réglage | Sans clé, ou avec `PAYMENT_DRIVER=demo` |
 | --- | --- | --- |
 | Virement | `BANK_IBAN`, `BANK_BIC`, `BANK_ACCOUNT_HOLDER` | Commande en attente. L'IBAN s'affiche s'il est renseigné. |
-| Contre-remboursement | — | Toujours disponible, comme sur la boutique d'origine. |
-| Carte (Redsys, défaut) | `REDSYS_MERCHANT_CODE`, `REDSYS_SECRET_KEY`, `REDSYS_TERMINAL` | Mode démonstration. Avec les clés, redirection vers Redsys (URL de test par défaut). |
-| Carte (Stripe) | `CARD_PROVIDER=stripe` et `STRIPE_SECRET_KEY` | Redirection Stripe Checkout. |
-| PayPal | `PAYPAL_CLIENT_ID`, `PAYPAL_CLIENT_SECRET`, `PAYPAL_ENV` | Mode démonstration, sinon PayPal (sandbox tant que `PAYPAL_ENV` n'est pas `live`). |
-| Bizum | `REDSYS_BIZUM=1` et les clés Redsys | Même redirection Redsys, moyen de paiement `z`. |
+| Contre-remboursement | — | Toujours disponible. |
+| Carte Redsys | `CARD_PROVIDER=redsys`, `REDSYS_MERCHANT_CODE`, `REDSYS_SECRET_KEY`, `REDSYS_TERMINAL` | Démonstration. En mode `live`, formulaire signé vers Redsys (URL de test par défaut). |
+| Carte Stripe | `CARD_PROVIDER=stripe`, `STRIPE_SECRET_KEY` | Démonstration, sinon Stripe Checkout. |
+| PayPal | `PAYPAL_CLIENT_ID`, `PAYPAL_CLIENT_SECRET`, `PAYPAL_ENV` | Démonstration, sinon PayPal (sandbox tant que `PAYPAL_ENV` n'est pas `live`). |
+| Bizum | `REDSYS_BIZUM=1` et les clés Redsys | Même redirection Redsys, moyen `z`. |
 
-Aucune clé réelle n'est dans le dépôt.
+Passez `PAYMENT_DRIVER=live` seulement quand les clés du moyen choisi sont en place. S'il en manque une, ce moyen retombe en démonstration.
 
-Le tunnel reprend les étapes de la page Magento « Realizar compra » : e-mail, adresse (prénom, nom, société, deux lignes, Espagne, province, ville, code postal, téléphone, NIF/CIF), retrait à l'entrepôt de Vilafamés ou livraison à domicile, virement, contre-remboursement, PayPal, carte, Bizum, code promo, commentaire, case des conditions générales.
+Les pilotes sont `App\Payments\DemoDriver`, `OfflineDriver`, `RedsysDriver`, `StripeDriver` et `PaypalDriver`, choisis par `App\Payments\PaymentManager`.
 
-## Livraison
+## Administration
 
-Reconstituée à partir d'estimations réelles du checkout Magento (décembre 2026), pas exportée depuis la table d'administration :
+`/admin` (connexion séparée). Le compte client n'y entre pas.
 
-- Retrait à l'entrepôt de Vilafamés (Castellón) : 0 €.
-- Livraison à domicile : Espagne péninsulaire et Baléares seulement. Les Canaries, Ceuta, Melilla et l'étranger n'ont pas de livraison à domicile sur le site d'origine.
-- Cinq zones péninsulaires plus les Baléares. Pour un sac de 12 kg, Castellón / Valence 12,92 € TTC, Madrid 14,92 €, Baléares 23,43 €.
-- Une palette (ou une quantité égale au premier palier palette) : livraison offerte en péninsule, 50 € TTC aux Baléares.
-- Les quantités intermédiaires utilisent des tranches de poids calées sur ces mesures. Le montant peut donc différer de quelques euros du barème Magento exact, qui n'est pas public.
+- Produits : nom, prix, stock, SKU, textes.
+- Catégories, commandes (changement de statut), articles du blog, messages du formulaire de contact.
 
-Les prix affichés restent ceux du site espagnol, TTC, TVA 21 %, au format français (`12,50 €`).
+Les déclinaisons, paliers palette et photos se gèrent dans les données seedées. L'écran produit ne réécrit pas encore ces listes une par une.
 
-## Déployer
+## Déployer sur Hostinger
 
-### GitHub Pages
+L'hébergement visé est un site **PHP** (Shared, Cloud ou Agency), pas l'hébergement Node de la copie Next.js. PHP **8.3+**, Composer, et une base MySQL créée dans hPanel.
 
-Chaque push sur `main` lance `.github/workflows/pages.yml` : `npm run build:pages` produit un export statique (`output: 'export'`, `basePath` et `assetPrefix` `/tienda-biomasa-fr`, images non optimisées, slash final) et le workflow le publie.
-
-Dans le dépôt : **Settings → Pages → Build and deployment → Source : GitHub Actions**.
-
-Les routes `app/api` sont retirées le temps de cet export (elles ne sont pas compatibles avec un site statique) puis remises en place. `npm run dev` et `npm run build && npm start` continuent de les servir.
+1. Dans hPanel, créez le site et une base MySQL. Notez l'hôte (souvent `localhost`), le nom, l'utilisateur et le mot de passe.
+2. Réglez la version PHP sur 8.3 ou 8.4, et le **répertoire racine du domaine** sur le dossier `public` de l'application (par exemple `public_html/public` si le projet est dans `public_html`). Le fichier servi doit être `public/index.php`, pas la racine du dépôt.
+3. Envoyez le code par Git (hPanel → Avancé → Git) ou par archive, **sans** `vendor/`, `node_modules/`, `.env` ni `database/database.sqlite`.
+4. En SSH, dans le dossier du projet :
 
 ```bash
-npm run build:pages
+composer install --no-dev --optimize-autoloader
+cp .env.example .env
+php artisan key:generate
 ```
 
-Le résultat est le dossier `out/`.
-
-### Hébergement Node
-
-N'importe quel hébergement Node 18+ :
+5. Dans `.env` : `APP_ENV=production`, `APP_DEBUG=false`, `APP_URL=https://votre-domaine`, `DB_CONNECTION=mysql` et les identifiants MySQL. Laissez `PAYMENT_DRIVER=demo` tant que les clés de paiement ne sont pas les vôtres.
+6. Puis :
 
 ```bash
-npm install
-npm run build
-npm start
+php artisan migrate --force --seed
+php artisan storage:link
+php artisan config:cache
+php artisan route:cache
+php artisan view:cache
 ```
 
-Renseigner les variables d'environnement sur l'hôte. Les commandes, comptes et messages de contact sont des fichiers JSON dans `data/` (non versionnés). Pour plusieurs instances, il faudra une base à la place de ces fichiers.
+7. Les photos et les polices sont des liens symboliques `public/media` → `../legacy/public/media` et `public/fonts` → `../legacy/public/fonts`. Si l'hébergeur ne suit pas ces liens, copiez les deux dossiers :
 
-Le site est en `noindex` tant que `SITE_INDEXABLE` n'est pas `true`. Ne le publiez pas sur un domaine public avant d'avoir choisi l'adresse : c'est un doublon de la boutique en ligne.
+```bash
+rm public/media public/fonts
+cp -a legacy/public/media public/media
+cp -a legacy/public/fonts public/fonts
+```
 
-## Ce qui a été copié
+8. `public/build` est versionné : le site a son CSS sans Node sur le serveur. Si vous changez `resources/css` ou `resources/js`, lancez `npm run build` avant l'envoi.
+9. Droits d'écriture sur `storage/` et `bootstrap/cache/`.
+10. Le site reste en `noindex` tant que `SITE_INDEXABLE` n'est pas `true`. Ne le publiez pas sur un domaine public avant d'avoir choisi l'adresse : c'est un doublon de la boutique en ligne.
 
-- 71 fiches produit publiques, 12 catégories, 15 articles du blog Magefan, les pages d'information et les pages légales (conditions, cookies, confidentialité, rétractation, livraison).
-- Photos, logo, favicon, bannières et icônes dans `public/media`.
-- Polices Poppins et Oswald (latin) dans `public/fonts`.
+Aucun worker de file ni cron n'est nécessaire pour le parcours commande. Les messages de contact sont enregistrés dans la table `contact_messages` (et listés dans l'administration). Branchez `MAIL_MAILER=smtp` pour envoyer les e-mails de réinitialisation de mot de passe.
 
-## Ce qui n'est pas reproductible tel quel
+## GitHub Pages
 
-- Les comptes clients, mots de passe et historique de commandes Magento (réservés à l'admin).
-- Les règles de codes promo Magento. Seul `BIENVENUE10` est fourni pour la démo.
-- Le barème de port exact pour chaque poids et chaque quantité (voir plus haut).
-- Les avis produit chargés en Ajax : l'URL publique renvoyait une 404. Les cinq témoignages de la page d'accueil sont repris et traduits.
-- Le chat Zendesk, Google Analytics, Clarity et les pixels PayPal : ce sont des services tiers, pas le contenu de la boutique. Le bouton Aide ouvre la page Contact.
-- Deux images de démonstration du thème Porto, hébergées sur portotheme.com, qui répondaient 403.
-- Trois URL du sitemap qui répondent 404 (`saco-pellets-enplusa1-lo.html`, `saco-de-carbon-de-alcornoque-15-kg.html`, un article « pizza negra »).
-- 24 fiches sont en ligne mais absentes des grilles de catégories actuelles. Elles sont rangées dans la catégorie française qui correspond à leur nom.
-- La page « privacy policy » par défaut de Magento a été ignorée : les textes utilisés sont `/lopd` et `/cookies`.
+`.github/workflows/pages.yml` s'exécute dans `legacy/` (`npm ci`, `npm run build:pages`) et publie `legacy/out`. Un push sur `main` met à jour le site statique, pas l'application Laravel. Les deux peuvent coexister : Pages ne sait pas exécuter PHP.
+
+## Ce qui n'est pas repris tel quel
+
+- Comptes, mots de passe et historique de commandes Magento.
+- Le barème de port exact de Magento pour chaque poids : les montants sont ceux déjà reconstitués dans la copie Next.js (voir `legacy/README.md`).
+- Les avis produit Ajax d'origine. Les cinq témoignages de l'accueil sont en base.
+- L'envoi d'e-mail de commande. Le contact est stocké ; le SMTP reste à configurer.
+- Chat, analytics et pixels tiers.

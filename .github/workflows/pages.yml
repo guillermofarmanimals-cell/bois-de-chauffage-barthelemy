@@ -25,14 +25,17 @@ jobs:
         with:
           node-version: 20
           cache: npm
+          cache-dependency-path: legacy/package-lock.json
       - name: Install
+        working-directory: legacy
         run: npm ci
       - name: Static export
+        working-directory: legacy
         run: npm run build:pages
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: out
+          path: legacy/out
 
   deploy:
     needs: build
