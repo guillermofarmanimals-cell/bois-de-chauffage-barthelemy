@@ -1,0 +1,3582 @@
+{
+  "store": {
+    "name": "Tienda Biomasa",
+    "legalName": "Leñas Oliver SL",
+    "nif": "B12757431",
+    "address": "C/ Pintor Cantalapiedra nº 1, 12192 Vilafamés (Castellón)",
+    "phoneDisplay": "964 329 086",
+    "phoneTel": "+34964329086",
+    "whatsapp": "https://api.whatsapp.com/send?phone=34964329086",
+    "email": "atencionalcliente@tiendabiomasa.com",
+    "emailAlt": "info@lenasoliver.com",
+    "warehouse": "Vilafamés (Castellón)",
+    "logo": "/media/logo/default/logo_biomasa.png",
+    "favicon": "/media/favicon/default/favicon.ico",
+    "hero": "/media/wysiwyg/img_headerTiendaBiomasa.jpg",
+    "metaTitle": "Boutique de bois de chauffage et de charbon. Spécialistes de la biomasse",
+    "metaDescription": "Boutique de biomasse en ligne : charbon de bois, granulés, bois de chauffage et briquettes. Spécialistes du chauffage et du barbecue. Livraison en Espagne péninsulaire et aux Baléares."
+  },
+  "reviews": [
+    {
+      "author": "Luis",
+      "text": "C'est un bon produit, bien emballé et livré dans les temps. Tout est parfait. L'accueil de Laura : 10."
+    },
+    {
+      "author": "Charly",
+      "text": "Charbon de quebracho blanc d'origine paraguayenne, d'une qualité remarquable. Parfum superbe et feu très durable. Je recommande vivement."
+    },
+    {
+      "author": "Andrés",
+      "text": "Ils sont très accessibles. Grâce à la patience de Laura, tout s'est arrangé."
+    },
+    {
+      "author": "Matías",
+      "text": "Bon produit."
+    },
+    {
+      "author": "Lothar",
+      "text": "Pour un feu qui dure longtemps. Très économique. Le mieux : aucun arbre n'est abattu uniquement pour être brûlé."
+    }
+  ],
+  "categories": [
+    {
+      "slug": "bois-de-chauffage",
+      "name": "Bois de chauffage",
+      "menu": "Bois",
+      "parent": null,
+      "banner": "/media/catalog/category/BannerLena_2.jpg",
+      "productSlugs": [
+        "bois-pour-poeles-sur-palette-1-m3-2-m3",
+        "bois-de-chene-vert-sur-palette-1-m3-2-m3",
+        "bois-de-hetre-sur-palette-1-m3-2-m3",
+        "bois-d-olivier-en-sac-de-12-kg",
+        "bois-de-chene-vert-et-de-chene-en-sac-de-14-kg",
+        "bois-de-hetre-en-sac-de-12-kg",
+        "bois-pour-petits-poeles-sur-palette-1-m3-2-m3",
+        "bois-d-olivier-pour-cheminees-sur-palette-1-m3-2-m3",
+        "bois-d-oranger-pour-paellas-en-sac-de-15-kg",
+        "bois-de-caroubier-rouge-en-sac-de-20-kg",
+        "pack-de-bois-de-chene-vert-et-de-chene",
+        "pack-de-bois-d-allumage-facile",
+        "bois-d-allumage-sur-palette-1-m3-2-m3",
+        "bois-d-oranger-pour-paellas-sur-palette-1-m3-2-m3",
+        "bois-d-olivier-sur-palette-en-carton-300-l-600-l",
+        "bois-de-hetre-sur-palette-en-carton-300-l-600-l",
+        "bois-de-chene-sur-palette-en-carton-300-l-600-l",
+        "palette-de-bois-de-hetre-1-m3",
+        "bois-de-chene-vert-en-sac-de-20-kg",
+        "sciure-lenas-oliver-en-sac-de-23-litres",
+        "bois-de-hetre-livre-a-domicile-2-m3",
+        "petit-bois-pour-poeles-1-m3",
+        "bois-de-hetre-en-sac-de-20-kg",
+        "bois-de-chene-vert-carrasca-en-sac-de-15-kg",
+        "bois-de-chene-vert-en-vrac-sur-palette-1-m3",
+        "palette-de-bois-pour-petits-poeles-2-m3",
+        "bois-d-olivier-en-sac-de-20-kg",
+        "bois-de-chene-vert-en-vrac-sur-palette-2-m3"
+      ],
+      "metaTitle": "Achetez du bois de chauffage. En ligne à bon prix",
+      "metaDescription": "Achetez du bois de chauffage de qualité en ligne dans notre magasin bioamase. Nous proposons du bois de chauffage à des prix compétitifs. Expédition facile et pratique."
+    },
+    {
+      "slug": "bois-en-sacs",
+      "name": "Bois en sacs",
+      "menu": "Bois en sacs",
+      "parent": "bois-de-chauffage",
+      "banner": "/media/catalog/category/BannerLena_2.jpg",
+      "productSlugs": [
+        "pack-de-bois-d-allumage-facile",
+        "pack-de-bois-de-chene-vert-et-de-chene",
+        "bois-d-olivier-en-sac-de-12-kg",
+        "bois-de-hetre-en-sac-de-12-kg",
+        "bois-de-chene-vert-et-de-chene-en-sac-de-14-kg",
+        "bois-d-oranger-pour-paellas-en-sac-de-15-kg",
+        "bois-de-caroubier-rouge-en-sac-de-20-kg",
+        "bois-de-chene-vert-en-sac-de-20-kg",
+        "bois-de-hetre-en-sac-de-20-kg",
+        "bois-de-chene-vert-carrasca-en-sac-de-15-kg",
+        "bois-d-olivier-en-sac-de-20-kg"
+      ],
+      "metaTitle": "Sacs de bois de chauffage à la maison | Achetez du bois de chauffage en sacs au meilleur prix",
+      "metaDescription": "Achetez des sacs de bois de chauffage de haute qualité avec livraison à domicile. Découvrez nos options de bois de chauffage en sacs et sacs de bois de chauffage à des prix compétitifs. Idéal pour garder votre maison au chaud."
+    },
+    {
+      "slug": "bois-en-palettes",
+      "name": "Bois en palettes",
+      "menu": "Bois en palettes",
+      "parent": "bois-de-chauffage",
+      "banner": "/media/catalog/category/BannerLena_2.jpg",
+      "productSlugs": [
+        "bois-d-olivier-sur-palette-en-carton-300-l-600-l",
+        "bois-de-hetre-sur-palette-en-carton-300-l-600-l",
+        "bois-de-chene-sur-palette-en-carton-300-l-600-l",
+        "bois-pour-poeles-sur-palette-1-m3-2-m3",
+        "bois-d-olivier-pour-cheminees-sur-palette-1-m3-2-m3",
+        "bois-de-hetre-sur-palette-1-m3-2-m3",
+        "bois-pour-petits-poeles-sur-palette-1-m3-2-m3",
+        "bois-de-chene-vert-sur-palette-1-m3-2-m3",
+        "bois-d-oranger-pour-paellas-sur-palette-1-m3-2-m3",
+        "bois-d-allumage-sur-palette-1-m3-2-m3",
+        "palette-de-bois-de-hetre-1-m3",
+        "bois-de-hetre-livre-a-domicile-2-m3",
+        "petit-bois-pour-poeles-1-m3",
+        "bois-de-chene-vert-en-vrac-sur-palette-1-m3",
+        "palette-de-bois-pour-petits-poeles-2-m3",
+        "bois-de-chene-vert-en-vrac-sur-palette-2-m3"
+      ],
+      "metaTitle": "Acheter du bois de chauffage par palette | Bois de chauffage au meilleur prix",
+      "metaDescription": "Achetez des palettes de bois de chauffage de qualité au meilleur prix. Nous proposons la vente de bois de chauffage avec une livraison rapide et des prix compétitifs. Consultez nos offres et passez votre commande dès aujourd'hui !"
+    },
+    {
+      "slug": "charbon",
+      "name": "Charbon",
+      "menu": "Charbon",
+      "parent": null,
+      "banner": "/media/catalog/category/BannerCarbon_1.jpg",
+      "productSlugs": [
+        "briquettes-de-charbon-de-bois-3-kg",
+        "charbon-de-bois-de-chene-vert-pour-la-restauration-15-kg",
+        "charbon-de-bois-de-marabout-15-kg",
+        "charbon-de-bois-de-quebracho-blanc-15-kg",
+        "charbon-de-bois-de-qualite-pour-barbecue-10-kg",
+        "charbon-de-bois-de-chene-vert-et-quebracho-5-kg",
+        "sac-de-charbon-de-bois-de-10-litres",
+        "charbon-mineral-pour-forge-en-sac-de-22-kg",
+        "charbon-de-bois-en-sac-de-2-kg",
+        "charbon-de-quebracho-pour-la-restauration-18-kg",
+        "sac-de-charbon-de-bois-auto-allumant-ardemas"
+      ],
+      "metaTitle": "Achetez du charbon. En ligne à bon prix",
+      "metaDescription": "Achetez du charbon de bois de haute qualité à des prix compétitifs dans notre boutique en ligne spécialisée en biomasse. Visitez-nous et trouvez la solution idéale pour votre cuisine et votre énergie !"
+    },
+    {
+      "slug": "charbon-restauration",
+      "name": "Charbon pour la restauration",
+      "menu": "Restauration",
+      "parent": "charbon",
+      "banner": "/media/catalog/category/BannerCarbon_1.jpg",
+      "productSlugs": [
+        "charbon-de-bois-de-chene-vert-pour-la-restauration-15-kg",
+        "charbon-de-bois-de-quebracho-blanc-15-kg",
+        "charbon-de-bois-de-marabout-15-kg",
+        "charbon-de-quebracho-pour-la-restauration-18-kg"
+      ],
+      "metaTitle": "charbon de bois pour l'Hôtellerie",
+      "metaDescription": "Le meilleur charbon de bois pour les professionnels de l'hôtellerie. Pour tous types de restaurants et cuisines."
+    },
+    {
+      "slug": "charbon-de-bois",
+      "name": "Charbon de bois",
+      "menu": "Charbon de bois",
+      "parent": "charbon",
+      "banner": "/media/catalog/category/BannerCarbon_1.jpg",
+      "productSlugs": [
+        "briquettes-de-charbon-de-bois-3-kg",
+        "charbon-de-bois-de-chene-vert-pour-la-restauration-15-kg",
+        "charbon-de-bois-de-qualite-pour-barbecue-10-kg",
+        "charbon-de-bois-de-chene-vert-et-quebracho-5-kg",
+        "charbon-de-bois-de-quebracho-blanc-15-kg",
+        "charbon-de-bois-de-marabout-15-kg",
+        "sac-de-charbon-de-bois-de-10-litres",
+        "charbon-de-bois-en-sac-de-2-kg"
+      ],
+      "metaTitle": "Achetez du charbon de bois. Meilleur prix",
+      "metaDescription": "Charbon de qualité pour cuisiner sur tous types de barbecues et cuisines"
+    },
+    {
+      "slug": "charbon-mineral",
+      "name": "Charbon minéral",
+      "menu": "Charbon minéral",
+      "parent": "charbon",
+      "banner": "/media/catalog/category/BannerCarbon_1.jpg",
+      "productSlugs": [
+        "charbon-mineral-pour-forge-en-sac-de-22-kg"
+      ],
+      "metaTitle": "Charbon minéral",
+      "metaDescription": "Charbon minéral pour forge. Idéal pour travailler tous types de métaux et de fer."
+    },
+    {
+      "slug": "charbon-barbecue",
+      "name": "Charbon pour barbecue",
+      "menu": "Barbecue",
+      "parent": "charbon",
+      "banner": "/media/catalog/category/BannerCarbon_1.jpg",
+      "productSlugs": [
+        "briquettes-de-charbon-de-bois-3-kg",
+        "charbon-de-bois-de-qualite-pour-barbecue-10-kg",
+        "bois-de-chene-vert-et-de-chene-en-sac-de-14-kg",
+        "charbon-de-bois-de-chene-vert-et-quebracho-5-kg",
+        "sarments-de-vigne-don-sarmiento-4-kg",
+        "charbon-de-bois-de-marabout-15-kg",
+        "charbon-de-bois-de-quebracho-blanc-15-kg",
+        "charbon-de-bois-de-chene-vert-pour-la-restauration-15-kg",
+        "bois-de-caroubier-rouge-en-sac-de-20-kg",
+        "bois-d-oranger-pour-paellas-en-sac-de-15-kg",
+        "sac-de-charbon-de-bois-de-10-litres",
+        "pack-de-bois-de-chene-vert-et-de-chene",
+        "pierres-de-lave-pour-barbecue-a-gaz",
+        "gel-d-allumage-pour-barbecue-et-cheminee-1-litre",
+        "sac-de-charbon-de-bois-auto-allumant-ardemas"
+      ],
+      "metaTitle": "Biomasse pour le barbecue - Charbon de bois, Bois de chauffage, Pousses",
+      "metaDescription": "Vente de charbon de bois pour le barbecue, bois de chauffage, pousses et tout le nécessaire pour le barbecue. Le top pour réaliser un bon barbecue, un barbecue ou des toasts."
+    },
+    {
+      "slug": "briquettes",
+      "name": "Briquettes",
+      "menu": "Briquettes",
+      "parent": null,
+      "banner": "/media/catalog/category/BannerBriquetes_2.jpg",
+      "productSlugs": [
+        "briquettes-de-bois-oliver-pour-cheminees-7-kg",
+        "briquettes-ecologiques-9-kg",
+        "briquettes-ruf-de-12-kg",
+        "briquettes-de-charbon-de-bois-3-kg",
+        "briquettes-de-charbon-de-bois-5-kg",
+        "briquettes-de-bois-9-kg",
+        "briquettes-de-coques-d-amande",
+        "briquettes-de-bois-pour-cheminees-10-kg"
+      ],
+      "metaTitle": "Acheter des briquettes de bois | Cheminée et Poêle",
+      "metaDescription": "Achetez des briquettes de bois pour cheminées et poêles à bois. Nous proposons des briquettes écologiques de haute qualité au meilleur prix. Idéal pour un chauffage efficace et durable dans votre maison."
+    },
+    {
+      "slug": "granules",
+      "name": "Granulés",
+      "menu": "Granulés",
+      "parent": null,
+      "banner": "/media/catalog/category/BannerPellets.jpg",
+      "productSlugs": [
+        "sac-de-granules-en-plus-a1-lenas-oliver-15-kg",
+        "granules-din-plus-ebepellet-sac-de-15-kg",
+        "granules-enerpellet-sac-de-15-kg",
+        "big-bag-de-granules-en-plus-a1-1-000-kg"
+      ],
+      "metaTitle": "Acheter des granulés",
+      "metaDescription": "Découvrez nos granulés de haute qualité à des prix compétitifs. Consultez le prix des granulés au kilo ou par palette de granulés et profitez d'une option efficace et économique pour votre chauffage biomasse."
+    },
+    {
+      "slug": "allume-feu",
+      "name": "Allume-feu",
+      "menu": "Allume-feu",
+      "parent": null,
+      "banner": "/media/wysiwyg/briquetasTiendaBiomasa.jpg",
+      "productSlugs": [
+        "copeaux-de-bois-resineux-pour-l-allumage",
+        "pack-de-bois-d-allumage-facile",
+        "pastilles-d-allumage-tres-estrellas",
+        "pommes-de-pin-pour-allumer-le-feu",
+        "fire-disc",
+        "allume-feu",
+        "boite-d-allumettes-longues-3-unites",
+        "boite-d-allumettes-extra-longues-3-unites",
+        "allume-feu-geant-3-unites",
+        "gel-d-allumage-pour-barbecue-et-cheminee-1-litre",
+        "gel-combustible-pour-fondue-500-ml",
+        "bois-d-allumage-sur-palette-1-m3-2-m3",
+        "sarments-de-vigne-s-d-sarmiento",
+        "sarments-de-vigne-pour-barbecue-pura-cepa",
+        "copeaux-de-pin-pour-allumer-le-feu",
+        "gel-d-allumage-alcogas-500-ml"
+      ],
+      "metaTitle": "Pour allumer",
+      "metaDescription": "Vente de tous types de produits d'éclairage d'incendie, tant pour les feux extérieurs qu'intérieurs. Pastilles d'allumage, gel, chips, ..."
+    },
+    {
+      "slug": "divers",
+      "name": "Divers",
+      "menu": "Divers",
+      "parent": null,
+      "banner": "/media/wysiwyg/bannerBiomasa.jpg",
+      "productSlugs": [
+        "pierres-de-lave-pour-barbecue-a-gaz",
+        "pommes-de-pin-pour-allumer-le-feu",
+        "gel-combustible-pour-fondue-500-ml",
+        "ramoneur-chimique-pour-granules-freeflow-10-cartouches",
+        "sarments-de-vigne-don-sarmiento-4-kg",
+        "sciure-de-bois-en-sac-de-35-litres",
+        "buche-de-cheminee",
+        "nettoyant-pour-vitres-de-cheminee",
+        "cartouche-anti-suie-crack-fuego"
+      ],
+      "metaTitle": "Plusieurs",
+      "metaDescription": "Vente de biomasse, sciure, noyaux d'olives, coques d'amandes, pousses... et si vous avez besoin de biomasse non répertoriée, faites-le-nous savoir et nous vous l'obtiendrons."
+    }
+  ],
+  "products": [
+    {
+      "slug": "palette-de-bois-de-hetre-1-m3",
+      "sku": "8427108300139",
+      "name": "Palette de bois de hêtre (1 m³)",
+      "price": 274.0045,
+      "inStock": true,
+      "weightKg": null,
+      "images": [
+        {
+          "src": "/media/catalog/product/l/e/lena-de-haya-palet-2m3.jpg",
+          "alt": "Palette de bois de hêtre (1 m³)"
+        },
+        {
+          "src": "/media/catalog/product/l/e/lena-de-haya_1.jpg",
+          "alt": "Palette de bois de hêtre (1 m³)"
+        }
+      ],
+      "categorySlugs": [
+        "bois-de-chauffage",
+        "bois-en-palettes"
+      ],
+      "variants": [],
+      "tiers": [],
+      "shipQty1": 0,
+      "forcePallet": true,
+      "relatedSlugs": [
+        "pastilles-d-allumage-tres-estrellas"
+      ]
+    },
+    {
+      "slug": "bois-de-caroubier-rouge-en-sac-de-20-kg",
+      "sku": "8427108802084",
+      "name": "Bois de caroubier rouge en sac de 20 kg",
+      "price": 14.7257,
+      "inStock": true,
+      "weightKg": 20.0,
+      "images": [
+        {
+          "src": "/media/catalog/product/l/e/lena-garrofera.jpg",
+          "alt": "Bois de caroubier rouge en sac de 20 kg"
+        },
+        {
+          "src": "/media/catalog/product/l/e/lena-algarrobo-rojo.jpg",
+          "alt": "Bois de caroubier rouge en sac de 20 kg"
+        },
+        {
+          "src": "/media/catalog/product/s/a/saco-algarrobo-rojo.jpg",
+          "alt": "Bois de caroubier rouge en sac de 20 kg"
+        }
+      ],
+      "categorySlugs": [
+        "bois-de-chauffage",
+        "bois-en-sacs",
+        "charbon-barbecue"
+      ],
+      "variants": [],
+      "tiers": [
+        {
+          "qty": 20,
+          "unitPrice": 14.7257,
+          "savingsPercent": 0
+        },
+        {
+          "qty": 40,
+          "unitPrice": 12.7171,
+          "savingsPercent": 14
+        }
+      ],
+      "shipQty1": 15.92,
+      "forcePallet": false,
+      "relatedSlugs": [
+        "pastilles-d-allumage-tres-estrellas",
+        "pack-de-bois-d-allumage-facile"
+      ]
+    },
+    {
+      "slug": "nettoyant-pour-vitres-de-cheminee",
+      "sku": "4012425177027",
+      "name": "Nettoyant pour vitres de cheminée",
+      "price": 7.6956,
+      "inStock": true,
+      "weightKg": null,
+      "images": [
+        {
+          "src": "/media/catalog/product/b/o/botella_limpiador_ventanas_chimenea.jpg",
+          "alt": "Nettoyant pour vitres de cheminée"
+        },
+        {
+          "src": "/media/catalog/product/b/o/botella_limpiador_ventanas_chimenea_con_caja.jpg",
+          "alt": "Nettoyant pour vitres de cheminée"
+        }
+      ],
+      "categorySlugs": [
+        "divers"
+      ],
+      "variants": [],
+      "tiers": [
+        {
+          "qty": 12,
+          "unitPrice": 6.9454,
+          "savingsPercent": 10
+        }
+      ],
+      "shipQty1": 12.41,
+      "forcePallet": false,
+      "relatedSlugs": []
+    },
+    {
+      "slug": "pack-de-bois-d-allumage-facile",
+      "sku": "8427108800202",
+      "name": "Pack de bois d'allumage facile",
+      "price": 5.1909,
+      "inStock": true,
+      "weightKg": null,
+      "images": [
+        {
+          "src": "/media/catalog/product/p/a/paquete_lena_facil_encendido.jpg",
+          "alt": "Pack de bois d'allumage facile"
+        },
+        {
+          "src": "/media/catalog/product/p/a/paquete_lena_facil_encendido2.jpg",
+          "alt": "Pack de bois d'allumage facile"
+        },
+        {
+          "src": "/media/catalog/product/m/o/monton_troncos_pino.jpg",
+          "alt": "Pack de bois d'allumage facile"
+        },
+        {
+          "src": "/media/catalog/product/p/a/palet_paquetes_len_a_facil_encendido.jpg",
+          "alt": "Pack de bois d'allumage facile"
+        }
+      ],
+      "categorySlugs": [
+        "bois-de-chauffage",
+        "bois-en-sacs",
+        "allume-feu"
+      ],
+      "variants": [],
+      "tiers": [
+        {
+          "qty": 60,
+          "unitPrice": 5.1909,
+          "savingsPercent": 0
+        },
+        {
+          "qty": 120,
+          "unitPrice": 4.7553,
+          "savingsPercent": 8
+        },
+        {
+          "qty": 150,
+          "unitPrice": 4.5012,
+          "savingsPercent": 13
+        }
+      ],
+      "shipQty1": 12.41,
+      "forcePallet": false,
+      "relatedSlugs": [
+        "pastilles-d-allumage-tres-estrellas",
+        "boite-d-allumettes-longues-3-unites"
+      ]
+    },
+    {
+      "slug": "charbon-de-bois-de-marabout-15-kg",
+      "sku": "8428122001163",
+      "name": "Charbon de bois de marabout 15 kg",
+      "price": 27.0072,
+      "inStock": true,
+      "weightKg": 15.0,
+      "images": [
+        {
+          "src": "/media/catalog/product/s/a/saco_carbon_marabu_15kg.jpg",
+          "alt": "Charbon de bois de marabout 15 kg"
+        },
+        {
+          "src": "/media/catalog/product/m/e/medida-canutillo-marabu.jpg",
+          "alt": "Charbon de bois de marabout 15 kg"
+        }
+      ],
+      "categorySlugs": [
+        "charbon",
+        "charbon-restauration",
+        "charbon-de-bois",
+        "charbon-barbecue"
+      ],
+      "variants": [],
+      "tiers": [
+        {
+          "qty": 16,
+          "unitPrice": 27.0072,
+          "savingsPercent": 0
+        },
+        {
+          "qty": 32,
+          "unitPrice": 22.7843,
+          "savingsPercent": 16
+        },
+        {
+          "qty": 47,
+          "unitPrice": 22.4818,
+          "savingsPercent": 17
+        }
+      ],
+      "shipQty1": 15.92,
+      "forcePallet": false,
+      "relatedSlugs": [
+        "gel-d-allumage-pour-barbecue-et-cheminee-1-litre",
+        "fire-disc",
+        "boite-d-allumettes-extra-longues-3-unites"
+      ]
+    },
+    {
+      "slug": "briquettes-ecologiques-9-kg",
+      "sku": "8427108100104",
+      "name": "Briquettes écologiques 9 kg",
+      "price": 7.4052,
+      "inStock": true,
+      "weightKg": 9.0,
+      "images": [
+        {
+          "src": "/media/catalog/product/p/a/paquete-briquetas-ecologicas-9kg-frontal.jpg",
+          "alt": "Briquettes écologiques 9 kg"
+        },
+        {
+          "src": "/media/catalog/product/b/r/briquetas-ecologicas-9kg-sueltas.jpg",
+          "alt": "Briquettes écologiques 9 kg"
+        },
+        {
+          "src": "/media/catalog/product/p/a/paquete-briquetas-ecologicas-9kg-lateral1.jpg",
+          "alt": "Briquettes écologiques 9 kg"
+        },
+        {
+          "src": "/media/catalog/product/p/a/paquete-briquetas-ecologicas-9kg-lateral.jpg",
+          "alt": "Briquettes écologiques 9 kg"
+        }
+      ],
+      "categorySlugs": [
+        "briquettes"
+      ],
+      "variants": [],
+      "tiers": [
+        {
+          "qty": 66,
+          "unitPrice": 6.5461,
+          "savingsPercent": 12
+        },
+        {
+          "qty": 99,
+          "unitPrice": 6.0984,
+          "savingsPercent": 18
+        }
+      ],
+      "shipQty1": 12.41,
+      "forcePallet": false,
+      "relatedSlugs": [
+        "pastilles-d-allumage-tres-estrellas",
+        "nettoyant-pour-vitres-de-cheminee"
+      ]
+    },
+    {
+      "slug": "sarments-de-vigne-s-d-sarmiento",
+      "sku": "6752039025007",
+      "name": "Sarments de vigne S D'Sarmiento",
+      "price": 6.7034,
+      "inStock": false,
+      "weightKg": null,
+      "images": [
+        {
+          "src": "/media/catalog/product/b/o/bolsas-sarmientos.jpg",
+          "alt": "Sarments de vigne S D'Sarmiento"
+        },
+        {
+          "src": "/media/catalog/product/v/e/venta-sarmientos.jpg",
+          "alt": "Sarments de vigne S D'Sarmiento"
+        },
+        {
+          "src": "/media/catalog/product/s/a/sarmientos-de-vid.jpg",
+          "alt": "Sarments de vigne S D'Sarmiento"
+        },
+        {
+          "src": "/media/catalog/product/s/a/sarmientos-cortados-a-mano.jpg",
+          "alt": "Sarments de vigne S D'Sarmiento"
+        }
+      ],
+      "categorySlugs": [
+        "allume-feu"
+      ],
+      "variants": [],
+      "tiers": [
+        {
+          "qty": 35,
+          "unitPrice": 6.7034,
+          "savingsPercent": 0
+        },
+        {
+          "qty": 70,
+          "unitPrice": 6.0984,
+          "savingsPercent": 9
+        }
+      ],
+      "shipQty1": null,
+      "forcePallet": false,
+      "relatedSlugs": [
+        "pastilles-d-allumage-tres-estrellas",
+        "boite-d-allumettes-extra-longues-3-unites"
+      ]
+    },
+    {
+      "slug": "allume-feu-geant-3-unites",
+      "sku": "8411442140001",
+      "name": "Allume-feu géant (3 unités)",
+      "price": 4.598,
+      "inStock": true,
+      "weightKg": null,
+      "images": [
+        {
+          "src": "/media/catalog/product/e/n/enciende_fuegos_gigante.jpg",
+          "alt": "Allume-feu géant (3 unités)"
+        },
+        {
+          "src": "/media/catalog/product/e/n/enciende_fuegos_gigante_abierto.jpg",
+          "alt": "Allume-feu géant (3 unités)"
+        },
+        {
+          "src": "/media/catalog/product/e/n/enciende_fuegos_gigante_con_caja.jpg",
+          "alt": "Allume-feu géant (3 unités)"
+        }
+      ],
+      "categorySlugs": [
+        "allume-feu"
+      ],
+      "variants": [],
+      "tiers": [
+        {
+          "qty": 18,
+          "unitPrice": 4.1987,
+          "savingsPercent": 9
+        }
+      ],
+      "shipQty1": 12.41,
+      "forcePallet": false,
+      "relatedSlugs": []
+    },
+    {
+      "slug": "sarments-de-vigne-pour-barbecue-pura-cepa",
+      "sku": "8436026260005",
+      "name": "Sarments de vigne pour barbecue Pura Cepa",
+      "price": 8.1554,
+      "inStock": false,
+      "weightKg": 4.5,
+      "images": [
+        {
+          "src": "/media/catalog/product/s/a/sarmientospuracepa.jpg",
+          "alt": "Sarments de vigne pour barbecue Pura Cepa"
+        },
+        {
+          "src": "/media/catalog/product/s/a/sarmientospuracepa1.jpg",
+          "alt": "Sarments de vigne pour barbecue Pura Cepa"
+        }
+      ],
+      "categorySlugs": [
+        "allume-feu"
+      ],
+      "variants": [],
+      "tiers": [
+        {
+          "qty": 30,
+          "unitPrice": 7.502,
+          "savingsPercent": 8
+        }
+      ],
+      "shipQty1": null,
+      "forcePallet": false,
+      "relatedSlugs": [
+        "boite-d-allumettes-longues-3-unites",
+        "pastilles-d-allumage-tres-estrellas"
+      ]
+    },
+    {
+      "slug": "charbon-de-bois-de-chene-vert-pour-la-restauration-15-kg",
+      "sku": "8427108100159",
+      "name": "Charbon de bois de chêne vert pour la restauration, 15 kg",
+      "price": 21.296,
+      "inStock": true,
+      "weightKg": 15.0,
+      "images": [
+        {
+          "src": "/media/catalog/product/s/a/saco_carbon_encina_15kg.jpg",
+          "alt": "Charbon de bois de chêne vert pour la restauration, 15 kg"
+        },
+        {
+          "src": "/media/catalog/product/m/o/monton_carbon_encina_con_mano_2.jpg",
+          "alt": "Charbon de bois de chêne vert pour la restauration, 15 kg"
+        },
+        {
+          "src": "/media/catalog/product/p/a/palet_sacs_carbo_encina_15kg_1.jpg",
+          "alt": "Charbon de bois de chêne vert pour la restauration, 15 kg"
+        }
+      ],
+      "categorySlugs": [
+        "charbon",
+        "charbon-restauration",
+        "charbon-de-bois",
+        "charbon-barbecue"
+      ],
+      "variants": [],
+      "tiers": [
+        {
+          "qty": 15,
+          "unitPrice": 21.296,
+          "savingsPercent": 0
+        },
+        {
+          "qty": 30,
+          "unitPrice": 18.8034,
+          "savingsPercent": 12
+        },
+        {
+          "qty": 50,
+          "unitPrice": 17.3514,
+          "savingsPercent": 19
+        }
+      ],
+      "shipQty1": 15.92,
+      "forcePallet": false,
+      "relatedSlugs": [
+        "pastilles-d-allumage-tres-estrellas",
+        "pack-de-bois-d-allumage-facile"
+      ]
+    },
+    {
+      "slug": "briquettes-de-charbon-de-bois-5-kg",
+      "sku": "8427108100166",
+      "name": "Briquettes de charbon de bois 5 kg",
+      "price": 5.2998,
+      "inStock": false,
+      "weightKg": 5.0,
+      "images": [
+        {
+          "src": "/media/catalog/product/b/r/briquetascarbon5kg.jpg",
+          "alt": "Briquettes de charbon de bois 5 kg"
+        },
+        {
+          "src": "/media/catalog/product/m/o/monton_briquetas_carbon_con_mano.jpg",
+          "alt": "Briquettes de charbon de bois 5 kg"
+        },
+        {
+          "src": "/media/catalog/product/m/o/monton_briquetas_carbon.jpg",
+          "alt": "Briquettes de charbon de bois 5 kg"
+        }
+      ],
+      "categorySlugs": [
+        "briquettes"
+      ],
+      "variants": [],
+      "tiers": [
+        {
+          "qty": 60,
+          "unitPrice": 5.2998,
+          "savingsPercent": 0
+        },
+        {
+          "qty": 80,
+          "unitPrice": 4.9005,
+          "savingsPercent": 8
+        },
+        {
+          "qty": 150,
+          "unitPrice": 4.598,
+          "savingsPercent": 13
+        }
+      ],
+      "shipQty1": null,
+      "forcePallet": false,
+      "relatedSlugs": [
+        "briquettes-de-charbon-de-bois-3-kg"
+      ]
+    },
+    {
+      "slug": "briquettes-de-bois-9-kg",
+      "sku": "8427108100227",
+      "name": "Briquettes de bois 9 kg",
+      "price": 3.4969,
+      "inStock": false,
+      "weightKg": 9.0,
+      "images": [
+        {
+          "src": "/media/catalog/product/p/a/paqbriquetasmadera9kg2.jpg",
+          "alt": "Briquettes de bois 9 kg"
+        },
+        {
+          "src": "/media/catalog/product/p/a/paqbriquetasmadera9kg1.jpg",
+          "alt": "Briquettes de bois 9 kg"
+        },
+        {
+          "src": "/media/catalog/product/p/a/paqbriquetasmadera9kg.jpg",
+          "alt": "Briquettes de bois 9 kg"
+        }
+      ],
+      "categorySlugs": [
+        "briquettes"
+      ],
+      "variants": [],
+      "tiers": [
+        {
+          "qty": 65,
+          "unitPrice": 3.4001,
+          "savingsPercent": 3
+        },
+        {
+          "qty": 85,
+          "unitPrice": 3.146,
+          "savingsPercent": 10
+        },
+        {
+          "qty": 120,
+          "unitPrice": 2.9887,
+          "savingsPercent": 15
+        }
+      ],
+      "shipQty1": null,
+      "forcePallet": false,
+      "relatedSlugs": []
+    },
+    {
+      "slug": "gel-combustible-pour-fondue-500-ml",
+      "sku": "4012425141103",
+      "name": "Gel combustible pour fondue (500 ml)",
+      "price": 5.203,
+      "inStock": true,
+      "weightKg": null,
+      "images": [
+        {
+          "src": "/media/catalog/product/b/o/botella_gel_combustible_500ml.jpg",
+          "alt": "Gel combustible pour fondue (500 ml)"
+        },
+        {
+          "src": "/media/catalog/product/b/o/botella_gel_combustible_500ml_con_caja.jpg",
+          "alt": "Gel combustible pour fondue (500 ml)"
+        }
+      ],
+      "categorySlugs": [
+        "allume-feu",
+        "divers"
+      ],
+      "variants": [],
+      "tiers": [
+        {
+          "qty": 12,
+          "unitPrice": 4.598,
+          "savingsPercent": 12
+        }
+      ],
+      "shipQty1": 12.41,
+      "forcePallet": false,
+      "relatedSlugs": [
+        "gel-d-allumage-pour-barbecue-et-cheminee-1-litre",
+        "allume-feu",
+        "boite-d-allumettes-extra-longues-3-unites"
+      ]
+    },
+    {
+      "slug": "bois-de-hetre-sur-palette-en-carton-300-l-600-l",
+      "sku": "sku-haya-carton-config",
+      "name": "Bois de hêtre sur palette en carton (300 L / 600 L)",
+      "price": 164.8988,
+      "inStock": true,
+      "weightKg": null,
+      "images": [
+        {
+          "src": "/media/catalog/product/p/a/palet_600l_tapa_haya_1.jpg",
+          "alt": "Bois de hêtre sur palette en carton (300 L / 600 L)"
+        },
+        {
+          "src": "/media/catalog/product/p/a/palet_300l_haya_1.jpg",
+          "alt": "Bois de hêtre sur palette en carton (300 L / 600 L)"
+        },
+        {
+          "src": "/media/catalog/product/m/o/monton_troncos_haya_3.jpg",
+          "alt": "Bois de hêtre sur palette en carton (300 L / 600 L)"
+        },
+        {
+          "src": "/media/catalog/product/p/a/palet_300l_haya.jpg",
+          "alt": "Bois de hêtre sur palette en carton (300 L / 600 L)"
+        }
+      ],
+      "categorySlugs": [
+        "bois-de-chauffage",
+        "bois-en-palettes"
+      ],
+      "variants": [
+        {
+          "id": "184",
+          "sku": "8427108100548",
+          "attribute": "Type de palette",
+          "label": "300 litres",
+          "price": 164.8988,
+          "shipQty1": 0,
+          "forcePallet": true,
+          "image": "/media/catalog/product/p/a/palet_300l_haya.jpg"
+        },
+        {
+          "id": "186",
+          "sku": "8427108100531",
+          "attribute": "Type de palette",
+          "label": "600 litres",
+          "price": 219.9054,
+          "shipQty1": 0,
+          "forcePallet": true,
+          "image": "/media/catalog/product/p/a/palet_600l_haya.jpg"
+        }
+      ],
+      "tiers": [],
+      "shipQty1": null,
+      "forcePallet": true,
+      "relatedSlugs": [
+        "pastilles-d-allumage-tres-estrellas",
+        "boite-d-allumettes-longues-3-unites",
+        "pack-de-bois-d-allumage-facile"
+      ]
+    },
+    {
+      "slug": "briquettes-de-bois-oliver-pour-cheminees-7-kg",
+      "sku": "8427108100487",
+      "name": "Briquettes de bois Oliver pour cheminées, 7 kg",
+      "price": 4.2592,
+      "inStock": true,
+      "weightKg": 7.0,
+      "images": [
+        {
+          "src": "/media/catalog/product/b/r/briquetas_oliver_7kg.jpg",
+          "alt": "Briquettes de bois Oliver pour cheminées, 7 kg"
+        }
+      ],
+      "categorySlugs": [
+        "briquettes"
+      ],
+      "variants": [],
+      "tiers": [
+        {
+          "qty": 80,
+          "unitPrice": 4.2592,
+          "savingsPercent": 0
+        },
+        {
+          "qty": 160,
+          "unitPrice": 3.6058,
+          "savingsPercent": 15
+        }
+      ],
+      "shipQty1": 12.41,
+      "forcePallet": false,
+      "relatedSlugs": [
+        "briquettes-ruf-de-12-kg",
+        "copeaux-de-bois-resineux-pour-l-allumage",
+        "pommes-de-pin-pour-allumer-le-feu",
+        "bois-de-chene-vert-et-de-chene-en-sac-de-14-kg"
+      ]
+    },
+    {
+      "slug": "bois-de-chene-vert-en-sac-de-20-kg",
+      "sku": "8427108802053",
+      "name": "Bois de chêne vert en sac de 20 kg",
+      "price": 0.0,
+      "inStock": false,
+      "weightKg": 20.0,
+      "images": [
+        {
+          "src": "/media/catalog/product/l/e/lenaencina55litros.jpg",
+          "alt": "Bois de chêne vert en sac de 20 kg"
+        },
+        {
+          "src": "/media/catalog/product/c/a/carrasca_2.jpg",
+          "alt": "Bois de chêne vert en sac de 20 kg"
+        }
+      ],
+      "categorySlugs": [
+        "bois-de-chauffage",
+        "bois-en-sacs"
+      ],
+      "variants": [],
+      "tiers": [],
+      "shipQty1": null,
+      "forcePallet": false,
+      "relatedSlugs": [
+        "pastilles-d-allumage-tres-estrellas",
+        "boite-d-allumettes-longues-3-unites"
+      ]
+    },
+    {
+      "slug": "sciure-lenas-oliver-en-sac-de-23-litres",
+      "sku": "8427108800608",
+      "name": "Sciure Leñas Oliver en sac de 23 litres",
+      "price": 3.0008,
+      "inStock": false,
+      "weightKg": null,
+      "images": [
+        {
+          "src": "/media/catalog/product/b/o/bolsaserrin_1.jpg",
+          "alt": "Sciure Leñas Oliver en sac de 23 litres"
+        },
+        {
+          "src": "/media/catalog/product/b/o/bolsaserrin1_1.jpg",
+          "alt": "Sciure Leñas Oliver en sac de 23 litres"
+        }
+      ],
+      "categorySlugs": [
+        "bois-de-chauffage"
+      ],
+      "variants": [],
+      "tiers": [
+        {
+          "qty": 70,
+          "unitPrice": 2.6499,
+          "savingsPercent": 12
+        }
+      ],
+      "shipQty1": null,
+      "forcePallet": false,
+      "relatedSlugs": [
+        "boite-d-allumettes-extra-longues-3-unites",
+        "boite-d-allumettes-longues-3-unites"
+      ]
+    },
+    {
+      "slug": "charbon-de-bois-de-qualite-pour-barbecue-10-kg",
+      "sku": "8427108000015",
+      "name": "Charbon de bois de qualité pour barbecue, 10 kg",
+      "price": 13.6972,
+      "inStock": true,
+      "weightKg": 10.0,
+      "images": [
+        {
+          "src": "/media/catalog/product/b/o/bolsa-carbon-calidad-encina-10kg.jpg",
+          "alt": "Charbon de bois de qualité pour barbecue, 10 kg"
+        },
+        {
+          "src": "/media/catalog/product/c/a/carbon-vegetal-encina-suelto_2.jpg",
+          "alt": "Charbon de bois de qualité pour barbecue, 10 kg"
+        },
+        {
+          "src": "/media/catalog/product/m/o/monton_carbon_encina_2.jpg",
+          "alt": "Charbon de bois de qualité pour barbecue, 10 kg"
+        },
+        {
+          "src": "/media/catalog/product/p/a/palet-bolsas-carbon-calidad-encina-10kg_2.jpg",
+          "alt": "Charbon de bois de qualité pour barbecue, 10 kg"
+        }
+      ],
+      "categorySlugs": [
+        "charbon",
+        "charbon-de-bois",
+        "charbon-barbecue"
+      ],
+      "variants": [],
+      "tiers": [
+        {
+          "qty": 28,
+          "unitPrice": 13.6972,
+          "savingsPercent": 0
+        },
+        {
+          "qty": 35,
+          "unitPrice": 13.431,
+          "savingsPercent": 2
+        },
+        {
+          "qty": 70,
+          "unitPrice": 11.6402,
+          "savingsPercent": 15
+        }
+      ],
+      "shipQty1": 12.92,
+      "forcePallet": false,
+      "relatedSlugs": [
+        "pastilles-d-allumage-tres-estrellas",
+        "boite-d-allumettes-longues-3-unites"
+      ]
+    },
+    {
+      "slug": "bois-d-olivier-sur-palette-en-carton-300-l-600-l",
+      "sku": "sku-olivo-carton-config",
+      "name": "Bois d'olivier sur palette en carton (300 L / 600 L)",
+      "price": 159.9015,
+      "inStock": true,
+      "weightKg": null,
+      "images": [
+        {
+          "src": "/media/catalog/product/p/a/palet-olivo-600litros_1.jpg",
+          "alt": "Bois d'olivier sur palette en carton (300 L / 600 L)"
+        },
+        {
+          "src": "/media/catalog/product/p/a/palet-roble-300litros_1.jpg",
+          "alt": "Bois d'olivier sur palette en carton (300 L / 600 L)"
+        },
+        {
+          "src": "/media/catalog/product/t/r/tronco-olivos_2.jpg",
+          "alt": "Bois d'olivier sur palette en carton (300 L / 600 L)"
+        },
+        {
+          "src": "/media/catalog/product/p/a/palet-roble-300litros.jpg",
+          "alt": "Bois d'olivier sur palette en carton (300 L / 600 L)"
+        }
+      ],
+      "categorySlugs": [
+        "bois-de-chauffage",
+        "bois-en-palettes"
+      ],
+      "variants": [
+        {
+          "id": "180",
+          "sku": "8427108100494",
+          "attribute": "Type de palette",
+          "label": "300 litres",
+          "price": 159.9015,
+          "shipQty1": 0,
+          "forcePallet": true,
+          "image": "/media/catalog/product/p/a/palet-roble-300litros.jpg"
+        },
+        {
+          "id": "181",
+          "sku": "8427108100500",
+          "attribute": "Type de palette",
+          "label": "600 litres",
+          "price": 219.9054,
+          "shipQty1": 0,
+          "forcePallet": true,
+          "image": "/media/catalog/product/t/r/tronco-olivos_1.jpg"
+        }
+      ],
+      "tiers": [],
+      "shipQty1": null,
+      "forcePallet": true,
+      "relatedSlugs": [
+        "pastilles-d-allumage-tres-estrellas",
+        "boite-d-allumettes-longues-3-unites",
+        "pack-de-bois-d-allumage-facile"
+      ]
+    },
+    {
+      "slug": "charbon-de-bois-de-chene-vert-et-quebracho-5-kg",
+      "sku": "8427108100289",
+      "name": "Charbon de bois de chêne vert et quebracho, 5 kg",
+      "price": 9.7042,
+      "inStock": true,
+      "weightKg": 5.0,
+      "images": [
+        {
+          "src": "/media/catalog/product/s/a/saco_carbon_encina_y_quebracho_5kg.jpg",
+          "alt": "Charbon de bois de chêne vert et quebracho, 5 kg"
+        },
+        {
+          "src": "/media/catalog/product/p/a/palet_sacs_carbo_encina_y_quebracho_5kg.jpg",
+          "alt": "Charbon de bois de chêne vert et quebracho, 5 kg"
+        }
+      ],
+      "categorySlugs": [
+        "charbon",
+        "charbon-de-bois",
+        "charbon-barbecue"
+      ],
+      "variants": [],
+      "tiers": [
+        {
+          "qty": 60,
+          "unitPrice": 9.7042,
+          "savingsPercent": 0
+        },
+        {
+          "qty": 120,
+          "unitPrice": 7.986,
+          "savingsPercent": 18
+        }
+      ],
+      "shipQty1": 12.41,
+      "forcePallet": false,
+      "relatedSlugs": [
+        "gel-d-allumage-pour-barbecue-et-cheminee-1-litre",
+        "fire-disc",
+        "allume-feu"
+      ]
+    },
+    {
+      "slug": "bois-pour-petits-poeles-sur-palette-1-m3-2-m3",
+      "sku": "8427108300047-config",
+      "name": "Bois pour petits poêles sur palette (1 m³ / 2 m³)",
+      "price": 277.9975,
+      "inStock": true,
+      "weightKg": null,
+      "images": [
+        {
+          "src": "/media/catalog/product/p/a/palet-lena-para-estufas-2m3_1.jpg",
+          "alt": "Bois pour petits poêles sur palette (1 m³ / 2 m³)"
+        },
+        {
+          "src": "/media/catalog/product/l/e/lena-estufa-pequena_1.jpg",
+          "alt": "Bois pour petits poêles sur palette (1 m³ / 2 m³)"
+        },
+        {
+          "src": "/media/catalog/product/m/o/monton_len_a_seleccionada_con_mano_2.jpg",
+          "alt": "Bois pour petits poêles sur palette (1 m³ / 2 m³)"
+        },
+        {
+          "src": "/media/catalog/product/m/o/monton_len_a_seleccionada_2.jpg",
+          "alt": "Bois pour petits poêles sur palette (1 m³ / 2 m³)"
+        }
+      ],
+      "categorySlugs": [
+        "bois-de-chauffage",
+        "bois-en-palettes"
+      ],
+      "variants": [
+        {
+          "id": "118",
+          "sku": "8427108300122",
+          "attribute": "Type de palette",
+          "label": "1m3",
+          "price": 277.9975,
+          "shipQty1": 0,
+          "forcePallet": true,
+          "image": "/media/catalog/product/p/a/palet-lena-1m3-estufas.jpg"
+        },
+        {
+          "id": "119",
+          "sku": "8427108300047",
+          "attribute": "Type de palette",
+          "label": "2m3",
+          "price": 417.9945,
+          "shipQty1": 0,
+          "forcePallet": true,
+          "image": "/media/catalog/product/p/a/palet-lena-2m3-estufas-pequenas.jpg"
+        }
+      ],
+      "tiers": [],
+      "shipQty1": null,
+      "forcePallet": true,
+      "relatedSlugs": [
+        "pastilles-d-allumage-tres-estrellas",
+        "allume-feu"
+      ]
+    },
+    {
+      "slug": "cartouche-anti-suie-crack-fuego",
+      "sku": "8413625248177",
+      "name": "Cartouche anti-suie Crack Fuego",
+      "price": 2.5047,
+      "inStock": false,
+      "weightKg": 150.0,
+      "images": [
+        {
+          "src": "/media/catalog/product/c/a/cartucho-anti-hollin.jpg",
+          "alt": "Cartouche anti-suie Crack Fuego"
+        }
+      ],
+      "categorySlugs": [
+        "divers"
+      ],
+      "variants": [],
+      "tiers": [],
+      "shipQty1": null,
+      "forcePallet": false,
+      "relatedSlugs": []
+    },
+    {
+      "slug": "pommes-de-pin-pour-allumer-le-feu",
+      "sku": "8427108100074",
+      "name": "Pommes de pin pour allumer le feu",
+      "price": 7.7198,
+      "inStock": true,
+      "weightKg": null,
+      "images": [
+        {
+          "src": "/media/catalog/product/s/a/saco_pinas.jpg",
+          "alt": "Pommes de pin pour allumer le feu"
+        },
+        {
+          "src": "/media/catalog/product/p/i/pi_as_en_mano.png",
+          "alt": "Pommes de pin pour allumer le feu"
+        }
+      ],
+      "categorySlugs": [
+        "allume-feu",
+        "divers"
+      ],
+      "variants": [],
+      "tiers": [
+        {
+          "qty": 32,
+          "unitPrice": 7.7198,
+          "savingsPercent": 0
+        },
+        {
+          "qty": 72,
+          "unitPrice": 6.6187,
+          "savingsPercent": 14
+        },
+        {
+          "qty": 104,
+          "unitPrice": 6.413,
+          "savingsPercent": 17
+        }
+      ],
+      "shipQty1": 12.92,
+      "forcePallet": false,
+      "relatedSlugs": [
+        "pastilles-d-allumage-tres-estrellas",
+        "boite-d-allumettes-longues-3-unites"
+      ]
+    },
+    {
+      "slug": "sac-de-charbon-de-bois-de-10-litres",
+      "sku": "8427108100012",
+      "name": "Sac de charbon de bois de 10 litres",
+      "price": 4.1019,
+      "inStock": true,
+      "weightKg": null,
+      "images": [
+        {
+          "src": "/media/catalog/product/b/o/bolsa_carbon_vegetal_10_litros.jpg",
+          "alt": "Sac de charbon de bois de 10 litres"
+        },
+        {
+          "src": "/media/catalog/product/b/o/bolsa_carbon_vegetal_10_litros_lateral.jpg",
+          "alt": "Sac de charbon de bois de 10 litres"
+        },
+        {
+          "src": "/media/catalog/product/m/o/monton_carbon_encina_con_mano_1.jpg",
+          "alt": "Sac de charbon de bois de 10 litres"
+        },
+        {
+          "src": "/media/catalog/product/b/o/bolsa_carbon_vegetal_10_litros_con_mano.jpg",
+          "alt": "Sac de charbon de bois de 10 litres"
+        }
+      ],
+      "categorySlugs": [
+        "charbon",
+        "charbon-de-bois",
+        "charbon-barbecue"
+      ],
+      "variants": [],
+      "tiers": [
+        {
+          "qty": 175,
+          "unitPrice": 3.6542,
+          "savingsPercent": 11
+        },
+        {
+          "qty": 266,
+          "unitPrice": 3.5453,
+          "savingsPercent": 14
+        }
+      ],
+      "shipQty1": 12.41,
+      "forcePallet": false,
+      "relatedSlugs": []
+    },
+    {
+      "slug": "buche-de-cheminee",
+      "sku": "8411442181813",
+      "name": "Bûche de cheminée",
+      "price": 5.1062,
+      "inStock": true,
+      "weightKg": null,
+      "images": [
+        {
+          "src": "/media/catalog/product/t/r/tronco_chimenea.jpg",
+          "alt": "Bûche de cheminée"
+        },
+        {
+          "src": "/media/catalog/product/t/r/tronco_chimenea_con_mano.jpg",
+          "alt": "Bûche de cheminée"
+        },
+        {
+          "src": "/media/catalog/product/t/r/tranco_chimenea_con_caja.jpg",
+          "alt": "Bûche de cheminée"
+        }
+      ],
+      "categorySlugs": [
+        "divers"
+      ],
+      "variants": [],
+      "tiers": [
+        {
+          "qty": 8,
+          "unitPrice": 4.598,
+          "savingsPercent": 10
+        }
+      ],
+      "shipQty1": 12.41,
+      "forcePallet": false,
+      "relatedSlugs": [
+        "pack-de-bois-de-chene-vert-et-de-chene",
+        "boite-d-allumettes-longues-3-unites",
+        "allume-feu-geant-3-unites"
+      ]
+    },
+    {
+      "slug": "ramoneur-chimique-pour-granules-freeflow-10-cartouches",
+      "sku": "FF170",
+      "name": "Ramoneur chimique pour granulés Freeflow (10 cartouches)",
+      "price": 29.9959,
+      "inStock": true,
+      "weightKg": null,
+      "images": [
+        {
+          "src": "/media/catalog/product/d/e/deshollinadorfreeflow1.jpg",
+          "alt": "Ramoneur chimique pour granulés Freeflow (10 cartouches)"
+        },
+        {
+          "src": "/media/catalog/product/d/e/deshollinadorpellet.jpg",
+          "alt": "Ramoneur chimique pour granulés Freeflow (10 cartouches)"
+        }
+      ],
+      "categorySlugs": [
+        "divers"
+      ],
+      "variants": [],
+      "tiers": [
+        {
+          "qty": 10,
+          "unitPrice": 26.499,
+          "savingsPercent": 12
+        }
+      ],
+      "shipQty1": 12.41,
+      "forcePallet": false,
+      "relatedSlugs": [
+        "pommes-de-pin-pour-allumer-le-feu",
+        "granules-din-plus-ebepellet-sac-de-15-kg",
+        "fire-disc"
+      ]
+    },
+    {
+      "slug": "bois-de-chene-vert-sur-palette-1-m3-2-m3",
+      "sku": "8427108300108-config",
+      "name": "Bois de chêne vert sur palette (1 m³ / 2 m³)",
+      "price": 287.98,
+      "inStock": true,
+      "weightKg": null,
+      "images": [
+        {
+          "src": "/media/catalog/product/p/a/palet-len_a-1m3-encina_t.jpg",
+          "alt": "Bois de chêne vert sur palette (1 m³ / 2 m³)"
+        },
+        {
+          "src": "/media/catalog/product/p/a/palet-len_a-2m3-encina_t.jpg",
+          "alt": "Bois de chêne vert sur palette (1 m³ / 2 m³)"
+        },
+        {
+          "src": "/media/catalog/product/p/a/palet_lena_2m3_encina.jpg",
+          "alt": "Bois de chêne vert sur palette (1 m³ / 2 m³)"
+        },
+        {
+          "src": "/media/catalog/product/t/r/tronco_encina_2.jpg",
+          "alt": "Bois de chêne vert sur palette (1 m³ / 2 m³)"
+        }
+      ],
+      "categorySlugs": [
+        "bois-de-chauffage",
+        "bois-en-palettes"
+      ],
+      "variants": [
+        {
+          "id": "93",
+          "sku": "8427108300108",
+          "attribute": "Type de palette",
+          "label": "1m3",
+          "price": 287.98,
+          "shipQty1": 0,
+          "forcePallet": true,
+          "image": "/media/catalog/product/p/a/palet-lena-1m3-encina.jpg"
+        },
+        {
+          "id": "92",
+          "sku": "8427108300030",
+          "attribute": "Type de palette",
+          "label": "2m3",
+          "price": 439.0001,
+          "shipQty1": 0,
+          "forcePallet": true,
+          "image": "/media/catalog/product/p/a/palet-lena-2m3-encina.jpg"
+        }
+      ],
+      "tiers": [],
+      "shipQty1": null,
+      "forcePallet": true,
+      "relatedSlugs": [
+        "pastilles-d-allumage-tres-estrellas",
+        "boite-d-allumettes-longues-3-unites"
+      ]
+    },
+    {
+      "slug": "bois-d-olivier-pour-cheminees-sur-palette-1-m3-2-m3",
+      "sku": "8427108300085-config",
+      "name": "Bois d'olivier pour cheminées sur palette (1 m³ / 2 m³)",
+      "price": 251.9946,
+      "inStock": true,
+      "weightKg": null,
+      "images": [
+        {
+          "src": "/media/catalog/product/t/r/transportpaletnenya1_2_1.jpg",
+          "alt": "Bois d'olivier pour cheminées sur palette (1 m³ / 2 m³)"
+        },
+        {
+          "src": "/media/catalog/product/c/h/chimenea_1_1_1_1.jpg",
+          "alt": "Bois d'olivier pour cheminées sur palette (1 m³ / 2 m³)"
+        },
+        {
+          "src": "/media/catalog/product/m/i/migpaletchimenea_1.jpg",
+          "alt": "Bois d'olivier pour cheminées sur palette (1 m³ / 2 m³)"
+        },
+        {
+          "src": "/media/catalog/product/t/r/transportpaletnenya_5_1_1.jpg",
+          "alt": "Bois d'olivier pour cheminées sur palette (1 m³ / 2 m³)"
+        }
+      ],
+      "categorySlugs": [
+        "bois-de-chauffage",
+        "bois-en-palettes"
+      ],
+      "variants": [
+        {
+          "id": "51",
+          "sku": "8427108300085",
+          "attribute": "Type de palette",
+          "label": "1m3",
+          "price": 251.9946,
+          "shipQty1": 0,
+          "forcePallet": true,
+          "image": "/media/catalog/product/m/i/migpaletchimenea.jpg"
+        },
+        {
+          "id": "40",
+          "sku": "8427108300016",
+          "attribute": "Type de palette",
+          "label": "2m3",
+          "price": 366.0008,
+          "shipQty1": 0,
+          "forcePallet": true,
+          "image": "/media/catalog/product/p/a/paletchimenea.jpg"
+        }
+      ],
+      "tiers": [],
+      "shipQty1": null,
+      "forcePallet": true,
+      "relatedSlugs": [
+        "pastilles-d-allumage-tres-estrellas",
+        "boite-d-allumettes-longues-3-unites"
+      ]
+    },
+    {
+      "slug": "briquettes-de-charbon-de-bois-3-kg",
+      "sku": "2100128020268",
+      "name": "Briquettes de charbon de bois 3 kg",
+      "price": 3.5453,
+      "inStock": true,
+      "weightKg": 3.0,
+      "images": [
+        {
+          "src": "/media/catalog/product/b/o/bolsa_briquetas_carbon_3kg_1.jpg",
+          "alt": "Briquettes de charbon de bois 3 kg"
+        },
+        {
+          "src": "/media/catalog/product/b/o/bolsa_briquetas_carbon_3kg_lateral_1.jpg",
+          "alt": "Briquettes de charbon de bois 3 kg"
+        },
+        {
+          "src": "/media/catalog/product/b/o/bolsa_briquetas_carbon_3kg_con_mano.jpg",
+          "alt": "Briquettes de charbon de bois 3 kg"
+        },
+        {
+          "src": "/media/catalog/product/m/o/monton_briquetas_carbon_con_mano_1.jpg",
+          "alt": "Briquettes de charbon de bois 3 kg"
+        }
+      ],
+      "categorySlugs": [
+        "charbon",
+        "charbon-de-bois",
+        "charbon-barbecue",
+        "briquettes"
+      ],
+      "variants": [],
+      "tiers": [
+        {
+          "qty": 86,
+          "unitPrice": 3.5453,
+          "savingsPercent": 0
+        },
+        {
+          "qty": 200,
+          "unitPrice": 3.0008,
+          "savingsPercent": 15
+        },
+        {
+          "qty": 380,
+          "unitPrice": 2.7104,
+          "savingsPercent": 24
+        }
+      ],
+      "shipQty1": 12.41,
+      "forcePallet": false,
+      "relatedSlugs": [
+        "sac-de-charbon-de-bois-de-10-litres",
+        "charbon-de-bois-de-qualite-pour-barbecue-10-kg",
+        "charbon-de-bois-de-chene-vert-et-quebracho-5-kg"
+      ]
+    },
+    {
+      "slug": "pierres-de-lave-pour-barbecue-a-gaz",
+      "sku": "4012425051198",
+      "name": "Pierres de lave pour barbecue à gaz",
+      "price": 12.1968,
+      "inStock": true,
+      "weightKg": 3.0,
+      "images": [
+        {
+          "src": "/media/catalog/product/p/i/piedras_de_lava.jpg",
+          "alt": "Pierres de lave pour barbecue à gaz"
+        },
+        {
+          "src": "/media/catalog/product/p/i/piedras_de_lava_detras.jpg",
+          "alt": "Pierres de lave pour barbecue à gaz"
+        },
+        {
+          "src": "/media/catalog/product/p/i/piedras_de_lava_mano.jpg",
+          "alt": "Pierres de lave pour barbecue à gaz"
+        }
+      ],
+      "categorySlugs": [
+        "charbon-barbecue",
+        "divers"
+      ],
+      "variants": [],
+      "tiers": [
+        {
+          "qty": 6,
+          "unitPrice": 10.7569,
+          "savingsPercent": 12
+        }
+      ],
+      "shipQty1": 12.41,
+      "forcePallet": false,
+      "relatedSlugs": [
+        "boite-d-allumettes-longues-3-unites",
+        "boite-d-allumettes-extra-longues-3-unites"
+      ]
+    },
+    {
+      "slug": "sarments-de-vigne-don-sarmiento-4-kg",
+      "sku": "8420876310195",
+      "name": "Sarments de vigne Don Sarmiento, 4 kg",
+      "price": 6.7034,
+      "inStock": true,
+      "weightKg": 4.0,
+      "images": [
+        {
+          "src": "/media/catalog/product/s/a/sacosarmientosdonsarmiento.jpg",
+          "alt": "Sarments de vigne Don Sarmiento, 4 kg"
+        },
+        {
+          "src": "/media/catalog/product/i/n/interior-saco-sarmiento.jpg",
+          "alt": "Sarments de vigne Don Sarmiento, 4 kg"
+        },
+        {
+          "src": "/media/catalog/product/b/o/bolsa-sarmientos-atras.jpg",
+          "alt": "Sarments de vigne Don Sarmiento, 4 kg"
+        }
+      ],
+      "categorySlugs": [
+        "charbon-barbecue",
+        "divers"
+      ],
+      "variants": [],
+      "tiers": [
+        {
+          "qty": 50,
+          "unitPrice": 6.7034,
+          "savingsPercent": 0
+        },
+        {
+          "qty": 100,
+          "unitPrice": 6.0984,
+          "savingsPercent": 9
+        }
+      ],
+      "shipQty1": 12.41,
+      "forcePallet": false,
+      "relatedSlugs": [
+        "pastilles-d-allumage-tres-estrellas",
+        "fire-disc"
+      ]
+    },
+    {
+      "slug": "bois-d-olivier-en-sac-de-12-kg",
+      "sku": "8427108801018",
+      "name": "Bois d'olivier en sac de 12 kg",
+      "price": 7.8166,
+      "inStock": true,
+      "weightKg": 12.0,
+      "images": [
+        {
+          "src": "/media/catalog/product/s/a/saco_lena_olivo_12kg_1.jpg",
+          "alt": "Bois d'olivier en sac de 12 kg"
+        },
+        {
+          "src": "/media/catalog/product/m/o/monton_lena_olivo_con_mano.jpg",
+          "alt": "Bois d'olivier en sac de 12 kg"
+        },
+        {
+          "src": "/media/catalog/product/m/o/monton_granel_le_a_cepas_olivo.jpg",
+          "alt": "Bois d'olivier en sac de 12 kg"
+        },
+        {
+          "src": "/media/catalog/product/m/o/monton_lena_olivo.jpg",
+          "alt": "Bois d'olivier en sac de 12 kg"
+        }
+      ],
+      "categorySlugs": [
+        "bois-de-chauffage",
+        "bois-en-sacs"
+      ],
+      "variants": [],
+      "tiers": [
+        {
+          "qty": 40,
+          "unitPrice": 7.8166,
+          "savingsPercent": 0
+        },
+        {
+          "qty": 70,
+          "unitPrice": 6.8002,
+          "savingsPercent": 13
+        }
+      ],
+      "shipQty1": 12.92,
+      "forcePallet": false,
+      "relatedSlugs": [
+        "boite-d-allumettes-longues-3-unites",
+        "pastilles-d-allumage-tres-estrellas"
+      ]
+    },
+    {
+      "slug": "copeaux-de-bois-resineux-pour-l-allumage",
+      "sku": "8427108100265",
+      "name": "Copeaux de bois résineux pour l'allumage",
+      "price": 5.5176,
+      "inStock": true,
+      "weightKg": null,
+      "images": [
+        {
+          "src": "/media/catalog/product/s/a/saco_astillas_pino_22_litros.jpg",
+          "alt": "Copeaux de bois résineux pour l'allumage"
+        },
+        {
+          "src": "/media/catalog/product/m/o/monton_astillas_encendido_pino_con_mano.jpg",
+          "alt": "Copeaux de bois résineux pour l'allumage"
+        },
+        {
+          "src": "/media/catalog/product/m/o/monton_astillas_encendido_pino.jpg",
+          "alt": "Copeaux de bois résineux pour l'allumage"
+        },
+        {
+          "src": "/media/catalog/product/a/s/astilla-encendido-mano.jpg",
+          "alt": "Copeaux de bois résineux pour l'allumage"
+        }
+      ],
+      "categorySlugs": [
+        "allume-feu"
+      ],
+      "variants": [],
+      "tiers": [
+        {
+          "qty": 60,
+          "unitPrice": 5.5176,
+          "savingsPercent": 0
+        },
+        {
+          "qty": 120,
+          "unitPrice": 4.7311,
+          "savingsPercent": 14
+        }
+      ],
+      "shipQty1": 12.41,
+      "forcePallet": false,
+      "relatedSlugs": [
+        "charbon-de-bois-de-chene-vert-et-quebracho-5-kg",
+        "bois-d-olivier-en-sac-de-12-kg"
+      ]
+    },
+    {
+      "slug": "sac-de-granules-en-plus-a1-lenas-oliver-15-kg",
+      "sku": "8427108100081",
+      "name": "Sac de granulés EN PLUS A1 Leñas Oliver, 15 kg",
+      "price": 8.2522,
+      "inStock": true,
+      "weightKg": 15.0,
+      "images": [
+        {
+          "src": "/media/catalog/product/s/a/sacopelletlenasoliver-enplusa1.jpg",
+          "alt": "Sac de granulés EN PLUS A1 Leñas Oliver, 15 kg"
+        },
+        {
+          "src": "/media/catalog/product/s/a/sacopelletlenasoliver-enplusa1-2.jpg",
+          "alt": "Sac de granulés EN PLUS A1 Leñas Oliver, 15 kg"
+        },
+        {
+          "src": "/media/catalog/product/p/a/paletsacospelletlenasoliver-enplusa1.jpg",
+          "alt": "Sac de granulés EN PLUS A1 Leñas Oliver, 15 kg"
+        }
+      ],
+      "categorySlugs": [
+        "granules"
+      ],
+      "variants": [],
+      "tiers": [
+        {
+          "qty": 40,
+          "unitPrice": 8.2522,
+          "savingsPercent": 0
+        },
+        {
+          "qty": 77,
+          "unitPrice": 7.0906,
+          "savingsPercent": 14
+        }
+      ],
+      "shipQty1": 12.92,
+      "forcePallet": false,
+      "relatedSlugs": []
+    },
+    {
+      "slug": "boite-d-allumettes-extra-longues-3-unites",
+      "sku": "8411442113302",
+      "name": "Boîte d'allumettes extra-longues (3 unités)",
+      "price": 3.7026,
+      "inStock": true,
+      "weightKg": null,
+      "images": [
+        {
+          "src": "/media/catalog/product/c/e/cerillas_extra_largas.jpg",
+          "alt": "Boîte d'allumettes extra-longues (3 unités)"
+        },
+        {
+          "src": "/media/catalog/product/c/a/caja_de_cajitas_cerillas_extra_largas.jpg",
+          "alt": "Boîte d'allumettes extra-longues (3 unités)"
+        }
+      ],
+      "categorySlugs": [
+        "allume-feu"
+      ],
+      "variants": [],
+      "tiers": [
+        {
+          "qty": 8,
+          "unitPrice": 3.4001,
+          "savingsPercent": 8
+        }
+      ],
+      "shipQty1": 12.41,
+      "forcePallet": false,
+      "relatedSlugs": []
+    },
+    {
+      "slug": "pack-de-bois-de-chene-vert-et-de-chene",
+      "sku": "8427108800301",
+      "name": "Pack de bois de chêne vert et de chêne",
+      "price": 5.7959,
+      "inStock": true,
+      "weightKg": null,
+      "images": [
+        {
+          "src": "/media/catalog/product/p/a/paquete_le_a_encina_y_roble1.jpg",
+          "alt": "Pack de bois de chêne vert et de chêne"
+        },
+        {
+          "src": "/media/catalog/product/p/a/paquete_lena_encina_y_roble.jpg",
+          "alt": "Pack de bois de chêne vert et de chêne"
+        },
+        {
+          "src": "/media/catalog/product/p/a/paquetes_lena_encina_y_roble.jpg",
+          "alt": "Pack de bois de chêne vert et de chêne"
+        },
+        {
+          "src": "/media/catalog/product/p/a/palet_paquetes_len_a_encina_y_roble.jpg",
+          "alt": "Pack de bois de chêne vert et de chêne"
+        }
+      ],
+      "categorySlugs": [
+        "bois-de-chauffage",
+        "bois-en-sacs",
+        "charbon-barbecue"
+      ],
+      "variants": [],
+      "tiers": [
+        {
+          "qty": 60,
+          "unitPrice": 5.7959,
+          "savingsPercent": 0
+        },
+        {
+          "qty": 120,
+          "unitPrice": 5.5055,
+          "savingsPercent": 5
+        },
+        {
+          "qty": 150,
+          "unitPrice": 4.9973,
+          "savingsPercent": 14
+        }
+      ],
+      "shipQty1": 12.41,
+      "forcePallet": false,
+      "relatedSlugs": [
+        "pastilles-d-allumage-tres-estrellas",
+        "boite-d-allumettes-longues-3-unites"
+      ]
+    },
+    {
+      "slug": "bois-de-hetre-livre-a-domicile-2-m3",
+      "sku": "8427108300061",
+      "name": "Bois de hêtre livré à domicile (2 m³)",
+      "price": 415.998,
+      "inStock": true,
+      "weightKg": null,
+      "images": [
+        {
+          "src": "/media/catalog/product/l/e/lena-de-haya-palet-2m3_1.jpg",
+          "alt": "Bois de hêtre livré à domicile (2 m³)"
+        },
+        {
+          "src": "/media/catalog/product/l/e/lena-de-haya_2.jpg",
+          "alt": "Bois de hêtre livré à domicile (2 m³)"
+        }
+      ],
+      "categorySlugs": [
+        "bois-de-chauffage",
+        "bois-en-palettes"
+      ],
+      "variants": [],
+      "tiers": [],
+      "shipQty1": 0,
+      "forcePallet": true,
+      "relatedSlugs": [
+        "pastilles-d-allumage-tres-estrellas",
+        "boite-d-allumettes-longues-3-unites"
+      ]
+    },
+    {
+      "slug": "charbon-de-bois-en-sac-de-2-kg",
+      "sku": "5604508111500",
+      "name": "Charbon de bois en sac de 2 kg",
+      "price": 1.6335,
+      "inStock": false,
+      "weightKg": 2.0,
+      "images": [
+        {
+          "src": "/media/catalog/product/b/o/bolsacarbonvegetal2kg2.jpg",
+          "alt": "Charbon de bois en sac de 2 kg"
+        },
+        {
+          "src": "/media/catalog/product/b/o/bolsacarbonvegetal2kg.jpg",
+          "alt": "Charbon de bois en sac de 2 kg"
+        }
+      ],
+      "categorySlugs": [
+        "charbon",
+        "charbon-de-bois"
+      ],
+      "variants": [],
+      "tiers": [],
+      "shipQty1": null,
+      "forcePallet": false,
+      "relatedSlugs": [
+        "pastilles-d-allumage-tres-estrellas",
+        "boite-d-allumettes-longues-3-unites"
+      ]
+    },
+    {
+      "slug": "petit-bois-pour-poeles-1-m3",
+      "sku": "8427108300122",
+      "name": "Petit bois pour poêles (1 m³)",
+      "price": 277.9975,
+      "inStock": true,
+      "weightKg": null,
+      "images": [
+        {
+          "src": "/media/catalog/product/p/a/palet-lena-1m3-estufas.jpg",
+          "alt": "Petit bois pour poêles (1 m³)"
+        }
+      ],
+      "categorySlugs": [
+        "bois-de-chauffage",
+        "bois-en-palettes"
+      ],
+      "variants": [],
+      "tiers": [],
+      "shipQty1": 0,
+      "forcePallet": true,
+      "relatedSlugs": [
+        "pack-de-bois-d-allumage-facile"
+      ]
+    },
+    {
+      "slug": "granules-enerpellet-sac-de-15-kg",
+      "sku": "8437006546508b",
+      "name": "Granulés Enerpellet, sac de 15 kg",
+      "price": 5.3966,
+      "inStock": false,
+      "weightKg": 15.0,
+      "images": [
+        {
+          "src": "/media/catalog/product/p/e/pelletsgranel_2.jpg",
+          "alt": "Granulés Enerpellet, sac de 15 kg"
+        },
+        {
+          "src": "/media/catalog/product/p/e/pelletsenerpellet.jpg",
+          "alt": "Granulés Enerpellet, sac de 15 kg"
+        },
+        {
+          "src": "/media/catalog/product/p/a/paletpelletsenerpellet.jpg",
+          "alt": "Granulés Enerpellet, sac de 15 kg"
+        }
+      ],
+      "categorySlugs": [
+        "granules"
+      ],
+      "variants": [],
+      "tiers": [
+        {
+          "qty": 50,
+          "unitPrice": 5.3966,
+          "savingsPercent": 0
+        },
+        {
+          "qty": 70,
+          "unitPrice": 5.1546,
+          "savingsPercent": 4
+        }
+      ],
+      "shipQty1": null,
+      "forcePallet": false,
+      "relatedSlugs": [
+        "boite-d-allumettes-longues-3-unites",
+        "boite-d-allumettes-extra-longues-3-unites"
+      ]
+    },
+    {
+      "slug": "bois-de-hetre-sur-palette-1-m3-2-m3",
+      "sku": "8427108300061-config",
+      "name": "Bois de hêtre sur palette (1 m³ / 2 m³)",
+      "price": 274.0045,
+      "inStock": true,
+      "weightKg": null,
+      "images": [
+        {
+          "src": "/media/catalog/product/p/a/palet_lena_2m3_haya.jpg",
+          "alt": "Bois de hêtre sur palette (1 m³ / 2 m³)"
+        },
+        {
+          "src": "/media/catalog/product/m/o/monton_granel_len_a_haya.jpg",
+          "alt": "Bois de hêtre sur palette (1 m³ / 2 m³)"
+        },
+        {
+          "src": "/media/catalog/product/m/o/monton_troncos_haya.jpg",
+          "alt": "Bois de hêtre sur palette (1 m³ / 2 m³)"
+        },
+        {
+          "src": "/media/catalog/product/l/e/lena-de-haya-palet-2m3.jpg",
+          "alt": "Bois de hêtre sur palette (1 m³ / 2 m³)"
+        }
+      ],
+      "categorySlugs": [
+        "bois-de-chauffage",
+        "bois-en-palettes"
+      ],
+      "variants": [
+        {
+          "id": "123",
+          "sku": "8427108300139",
+          "attribute": "Type de palette",
+          "label": "1m3",
+          "price": 274.0045,
+          "shipQty1": 0,
+          "forcePallet": true,
+          "image": "/media/catalog/product/l/e/lena-de-haya-palet-2m3.jpg"
+        },
+        {
+          "id": "124",
+          "sku": "8427108300061",
+          "attribute": "Type de palette",
+          "label": "2m3",
+          "price": 415.998,
+          "shipQty1": 0,
+          "forcePallet": true,
+          "image": "/media/catalog/product/l/e/lena-de-haya-palet-2m3_1.jpg"
+        }
+      ],
+      "tiers": [],
+      "shipQty1": null,
+      "forcePallet": true,
+      "relatedSlugs": [
+        "pastilles-d-allumage-tres-estrellas"
+      ]
+    },
+    {
+      "slug": "big-bag-de-granules-en-plus-a1-1-000-kg",
+      "sku": "8427108400037",
+      "name": "Big bag de granulés EN PLUS A1, 1 000 kg",
+      "price": 519.9975,
+      "inStock": true,
+      "weightKg": 1000.0,
+      "images": [
+        {
+          "src": "/media/catalog/product/p/e/pelletsgranel_3.jpg",
+          "alt": "Big bag de granulés EN PLUS A1, 1 000 kg"
+        },
+        {
+          "src": "/media/catalog/product/b/i/bigbagpellets.jpg",
+          "alt": "Big bag de granulés EN PLUS A1, 1 000 kg"
+        },
+        {
+          "src": "/media/catalog/product/b/i/bigbagpellets1.jpg",
+          "alt": "Big bag de granulés EN PLUS A1, 1 000 kg"
+        }
+      ],
+      "categorySlugs": [
+        "granules"
+      ],
+      "variants": [],
+      "tiers": [],
+      "shipQty1": 0,
+      "forcePallet": true,
+      "relatedSlugs": [
+        "nettoyant-pour-vitres-de-cheminee",
+        "boite-d-allumettes-longues-3-unites",
+        "boite-d-allumettes-extra-longues-3-unites"
+      ]
+    },
+    {
+      "slug": "briquettes-ruf-de-12-kg",
+      "sku": "8437006935883",
+      "name": "Briquettes RUF de 12 kg",
+      "price": 8.6999,
+      "inStock": true,
+      "weightKg": 12.0,
+      "images": [
+        {
+          "src": "/media/catalog/product/p/a/paquete_briquetas_ruf.jpg",
+          "alt": "Briquettes RUF de 12 kg"
+        },
+        {
+          "src": "/media/catalog/product/b/r/briquetas_ruf_sueltas_con_mano.jpg",
+          "alt": "Briquettes RUF de 12 kg"
+        },
+        {
+          "src": "/media/catalog/product/p/a/palet_briquetas_ruf.jpg",
+          "alt": "Briquettes RUF de 12 kg"
+        }
+      ],
+      "categorySlugs": [
+        "briquettes"
+      ],
+      "variants": [],
+      "tiers": [
+        {
+          "qty": 50,
+          "unitPrice": 8.6999,
+          "savingsPercent": 0
+        },
+        {
+          "qty": 90,
+          "unitPrice": 7.3447,
+          "savingsPercent": 16
+        }
+      ],
+      "shipQty1": 12.92,
+      "forcePallet": false,
+      "relatedSlugs": [
+        "pastilles-d-allumage-tres-estrellas",
+        "boite-d-allumettes-extra-longues-3-unites"
+      ]
+    },
+    {
+      "slug": "charbon-de-quebracho-pour-la-restauration-18-kg",
+      "sku": "8427108100111-18Kg",
+      "name": "Charbon de quebracho pour la restauration, 18 kg",
+      "price": 0.0,
+      "inStock": false,
+      "weightKg": 18.0,
+      "images": [
+        {
+          "src": "/media/catalog/product/c/a/carbon-para-hosteleria.jpg",
+          "alt": "Charbon de quebracho pour la restauration, 18 kg"
+        },
+        {
+          "src": "/media/catalog/product/c/a/carbon-quebracho-blanco_1.jpg",
+          "alt": "Charbon de quebracho pour la restauration, 18 kg"
+        },
+        {
+          "src": "/media/catalog/product/m/e/medidas-carbon-vegetal_1.jpg",
+          "alt": "Charbon de quebracho pour la restauration, 18 kg"
+        },
+        {
+          "src": "/media/catalog/product/c/a/carbon-quebracho-blanco_2.jpg",
+          "alt": "Charbon de quebracho pour la restauration, 18 kg"
+        }
+      ],
+      "categorySlugs": [
+        "charbon",
+        "charbon-restauration"
+      ],
+      "variants": [],
+      "tiers": [],
+      "shipQty1": null,
+      "forcePallet": false,
+      "relatedSlugs": [
+        "copeaux-de-bois-resineux-pour-l-allumage",
+        "pastilles-d-allumage-tres-estrellas",
+        "fire-disc"
+      ]
+    },
+    {
+      "slug": "bois-d-oranger-pour-paellas-sur-palette-1-m3-2-m3",
+      "sku": "8427108300146-config",
+      "name": "Bois d'oranger pour paellas sur palette (1 m³ / 2 m³)",
+      "price": 274.0045,
+      "inStock": true,
+      "weightKg": null,
+      "images": [
+        {
+          "src": "/media/catalog/product/v/e/venta-lena-naranjo_1.jpg",
+          "alt": "Bois d'oranger pour paellas sur palette (1 m³ / 2 m³)"
+        },
+        {
+          "src": "/media/catalog/product/l/e/lena-de-naranjo-para-paellas_1.jpg",
+          "alt": "Bois d'oranger pour paellas sur palette (1 m³ / 2 m³)"
+        },
+        {
+          "src": "/media/catalog/product/l/e/lena-naranjo-a-domiciliom.jpg",
+          "alt": "Bois d'oranger pour paellas sur palette (1 m³ / 2 m³)"
+        },
+        {
+          "src": "/media/catalog/product/l/e/lena-naranjo_3.jpg",
+          "alt": "Bois d'oranger pour paellas sur palette (1 m³ / 2 m³)"
+        }
+      ],
+      "categorySlugs": [
+        "bois-de-chauffage",
+        "bois-en-palettes"
+      ],
+      "variants": [
+        {
+          "id": "133",
+          "sku": "8427108300115",
+          "attribute": "Type de palette",
+          "label": "1m3",
+          "price": 274.0045,
+          "shipQty1": 0,
+          "forcePallet": true,
+          "image": "/media/catalog/product/l/e/lena-naranjo_1.jpg"
+        },
+        {
+          "id": "134",
+          "sku": "8427108300146",
+          "attribute": "Type de palette",
+          "label": "2m3",
+          "price": 415.998,
+          "shipQty1": 0,
+          "forcePallet": true,
+          "image": ""
+        }
+      ],
+      "tiers": [],
+      "shipQty1": null,
+      "forcePallet": true,
+      "relatedSlugs": [
+        "pastilles-d-allumage-tres-estrellas",
+        "boite-d-allumettes-longues-3-unites",
+        "pack-de-bois-d-allumage-facile"
+      ]
+    },
+    {
+      "slug": "bois-de-chene-vert-et-de-chene-en-sac-de-14-kg",
+      "sku": "8427108100418",
+      "name": "Bois de chêne vert et de chêne en sac de 14 kg",
+      "price": 9.0145,
+      "inStock": true,
+      "weightKg": 14.0,
+      "images": [
+        {
+          "src": "/media/catalog/product/s/a/saco_lena_encina_y_roble_14kg.jpg",
+          "alt": "Bois de chêne vert et de chêne en sac de 14 kg"
+        },
+        {
+          "src": "/media/catalog/product/t/r/tronco_encina.jpg",
+          "alt": "Bois de chêne vert et de chêne en sac de 14 kg"
+        },
+        {
+          "src": "/media/catalog/product/m/o/monton_troncos_encina_y_roble.jpg",
+          "alt": "Bois de chêne vert et de chêne en sac de 14 kg"
+        },
+        {
+          "src": "/media/catalog/product/p/a/palet_sacos_len_a_encina_y_roble_14kg.jpg",
+          "alt": "Bois de chêne vert et de chêne en sac de 14 kg"
+        }
+      ],
+      "categorySlugs": [
+        "bois-de-chauffage",
+        "bois-en-sacs",
+        "charbon-barbecue"
+      ],
+      "variants": [],
+      "tiers": [
+        {
+          "qty": 40,
+          "unitPrice": 9.0145,
+          "savingsPercent": 0
+        },
+        {
+          "qty": 70,
+          "unitPrice": 7.8529,
+          "savingsPercent": 13
+        }
+      ],
+      "shipQty1": 12.92,
+      "forcePallet": false,
+      "relatedSlugs": [
+        "gel-d-allumage-pour-barbecue-et-cheminee-1-litre",
+        "fire-disc",
+        "pack-de-bois-d-allumage-facile"
+      ]
+    },
+    {
+      "slug": "granules-din-plus-ebepellet-sac-de-15-kg",
+      "sku": "8437006546508",
+      "name": "Granulés DIN PLUS Ebepellet, sac de 15 kg",
+      "price": 9.3775,
+      "inStock": true,
+      "weightKg": 15.0,
+      "images": [
+        {
+          "src": "/media/catalog/product/s/a/saco_pellet_ebepellet.jpg",
+          "alt": "Granulés DIN PLUS Ebepellet, sac de 15 kg"
+        },
+        {
+          "src": "/media/catalog/product/p/a/palet_sacos_pellet_ebepellet.jpg",
+          "alt": "Granulés DIN PLUS Ebepellet, sac de 15 kg"
+        }
+      ],
+      "categorySlugs": [
+        "granules"
+      ],
+      "variants": [],
+      "tiers": [
+        {
+          "qty": 40,
+          "unitPrice": 9.3775,
+          "savingsPercent": 0
+        },
+        {
+          "qty": 70,
+          "unitPrice": 8.4821,
+          "savingsPercent": 10
+        }
+      ],
+      "shipQty1": 12.92,
+      "forcePallet": false,
+      "relatedSlugs": [
+        "nettoyant-pour-vitres-de-cheminee",
+        "boite-d-allumettes-longues-3-unites"
+      ]
+    },
+    {
+      "slug": "copeaux-de-pin-pour-allumer-le-feu",
+      "sku": "8427108800011",
+      "name": "Copeaux de pin pour allumer le feu",
+      "price": 6.0016,
+      "inStock": false,
+      "weightKg": null,
+      "images": [
+        {
+          "src": "/media/catalog/product/a/s/astillas-pino.jpg",
+          "alt": "Copeaux de pin pour allumer le feu"
+        }
+      ],
+      "categorySlugs": [
+        "allume-feu"
+      ],
+      "variants": [],
+      "tiers": [
+        {
+          "qty": 66,
+          "unitPrice": 4.9973,
+          "savingsPercent": 17
+        }
+      ],
+      "shipQty1": null,
+      "forcePallet": false,
+      "relatedSlugs": [
+        "boite-d-allumettes-longues-3-unites",
+        "bois-d-olivier-en-sac-de-12-kg",
+        "pack-de-bois-de-chene-vert-et-de-chene"
+      ]
+    },
+    {
+      "slug": "charbon-mineral-pour-forge-en-sac-de-22-kg",
+      "sku": "8427108000022",
+      "name": "Charbon minéral pour forge en sac de 22 kg",
+      "price": 31.0002,
+      "inStock": true,
+      "weightKg": 22.0,
+      "images": [
+        {
+          "src": "/media/catalog/product/s/a/saco_carbon_mineral_22kg.jpg",
+          "alt": "Charbon minéral pour forge en sac de 22 kg"
+        },
+        {
+          "src": "/media/catalog/product/m/o/monton_carbon_mineral_para_fragua_con_mano.jpg",
+          "alt": "Charbon minéral pour forge en sac de 22 kg"
+        },
+        {
+          "src": "/media/catalog/product/m/o/monton_carbon_mineral_para_fragua.jpg",
+          "alt": "Charbon minéral pour forge en sac de 22 kg"
+        },
+        {
+          "src": "/media/catalog/product/p/a/palet_sacos_carbon_mineral_para_fragua.jpg",
+          "alt": "Charbon minéral pour forge en sac de 22 kg"
+        }
+      ],
+      "categorySlugs": [
+        "charbon",
+        "charbon-mineral"
+      ],
+      "variants": [],
+      "tiers": [
+        {
+          "qty": 10,
+          "unitPrice": 31.0002,
+          "savingsPercent": 0
+        },
+        {
+          "qty": 25,
+          "unitPrice": 24.7445,
+          "savingsPercent": 20
+        },
+        {
+          "qty": 55,
+          "unitPrice": 22.3971,
+          "savingsPercent": 28
+        }
+      ],
+      "shipQty1": 15.92,
+      "forcePallet": false,
+      "relatedSlugs": [
+        "pastilles-d-allumage-tres-estrellas",
+        "fire-disc"
+      ]
+    },
+    {
+      "slug": "briquettes-de-coques-d-amande",
+      "sku": "8437011717023",
+      "name": "Briquettes de coques d'amande",
+      "price": 4.9489,
+      "inStock": false,
+      "weightKg": 12.0,
+      "images": [
+        {
+          "src": "/media/catalog/product/b/r/briquetasalmendra.jpg",
+          "alt": "Briquettes de coques d'amande"
+        },
+        {
+          "src": "/media/catalog/product/b/r/briecbriquetas.jpg",
+          "alt": "Briquettes de coques d'amande"
+        },
+        {
+          "src": "/media/catalog/product/b/r/briquetasbriec.jpg",
+          "alt": "Briquettes de coques d'amande"
+        },
+        {
+          "src": "/media/catalog/product/b/r/briquetascascaraalmendra.jpg",
+          "alt": "Briquettes de coques d'amande"
+        }
+      ],
+      "categorySlugs": [
+        "briquettes"
+      ],
+      "variants": [],
+      "tiers": [],
+      "shipQty1": null,
+      "forcePallet": false,
+      "relatedSlugs": [
+        "fire-disc",
+        "boite-d-allumettes-longues-3-unites"
+      ]
+    },
+    {
+      "slug": "charbon-de-bois-de-quebracho-blanc-15-kg",
+      "sku": "8427108100111",
+      "name": "Charbon de bois de quebracho blanc, 15 kg",
+      "price": 24.5025,
+      "inStock": true,
+      "weightKg": 15.0,
+      "images": [
+        {
+          "src": "/media/catalog/product/s/a/saco_carbon_quebracho_15kg.jpg",
+          "alt": "Charbon de bois de quebracho blanc, 15 kg"
+        },
+        {
+          "src": "/media/catalog/product/m/o/monton_carbon_quebracho_con_mano.jpg",
+          "alt": "Charbon de bois de quebracho blanc, 15 kg"
+        },
+        {
+          "src": "/media/catalog/product/m/o/monton_carbon_quebracho.jpg",
+          "alt": "Charbon de bois de quebracho blanc, 15 kg"
+        },
+        {
+          "src": "/media/catalog/product/p/a/palet_sacos_carbon_quebracho_15kg.jpg",
+          "alt": "Charbon de bois de quebracho blanc, 15 kg"
+        }
+      ],
+      "categorySlugs": [
+        "charbon",
+        "charbon-restauration",
+        "charbon-de-bois",
+        "charbon-barbecue"
+      ],
+      "variants": [],
+      "tiers": [
+        {
+          "qty": 16,
+          "unitPrice": 24.5025,
+          "savingsPercent": 0
+        },
+        {
+          "qty": 32,
+          "unitPrice": 20.9451,
+          "savingsPercent": 15
+        },
+        {
+          "qty": 44,
+          "unitPrice": 20.6547,
+          "savingsPercent": 16
+        }
+      ],
+      "shipQty1": 15.92,
+      "forcePallet": false,
+      "relatedSlugs": [
+        "copeaux-de-bois-resineux-pour-l-allumage",
+        "pastilles-d-allumage-tres-estrellas",
+        "fire-disc"
+      ]
+    },
+    {
+      "slug": "bois-de-hetre-en-sac-de-12-kg",
+      "sku": "8427108100388",
+      "name": "Bois de hêtre en sac de 12 kg",
+      "price": 10.0672,
+      "inStock": true,
+      "weightKg": 12.0,
+      "images": [
+        {
+          "src": "/media/catalog/product/m/o/monton_troncos_haya_1.jpg",
+          "alt": "Bois de hêtre en sac de 12 kg"
+        },
+        {
+          "src": "/media/catalog/product/s/a/saco-le_a-haya-12kg.jpg",
+          "alt": "Bois de hêtre en sac de 12 kg"
+        },
+        {
+          "src": "/media/catalog/product/l/e/lena-de-haya_4.jpg",
+          "alt": "Bois de hêtre en sac de 12 kg"
+        }
+      ],
+      "categorySlugs": [
+        "bois-de-chauffage",
+        "bois-en-sacs"
+      ],
+      "variants": [],
+      "tiers": [
+        {
+          "qty": 21,
+          "unitPrice": 10.0672,
+          "savingsPercent": 0
+        },
+        {
+          "qty": 40,
+          "unitPrice": 8.6394,
+          "savingsPercent": 14
+        },
+        {
+          "qty": 70,
+          "unitPrice": 7.5383,
+          "savingsPercent": 25
+        }
+      ],
+      "shipQty1": 12.92,
+      "forcePallet": false,
+      "relatedSlugs": [
+        "fire-disc",
+        "nettoyant-pour-vitres-de-cheminee",
+        "pack-de-bois-d-allumage-facile"
+      ]
+    },
+    {
+      "slug": "fire-disc",
+      "sku": "8441442303000",
+      "name": "Fire Disc",
+      "price": 1.8513,
+      "inStock": true,
+      "weightKg": null,
+      "images": [
+        {
+          "src": "/media/catalog/product/p/a/pastillas_firedisc.jpg",
+          "alt": "Fire Disc"
+        },
+        {
+          "src": "/media/catalog/product/p/a/pastillas_firedisc_abiertas.jpg",
+          "alt": "Fire Disc"
+        },
+        {
+          "src": "/media/catalog/product/p/a/pastillas_firedisc_con_caja.jpg",
+          "alt": "Fire Disc"
+        }
+      ],
+      "categorySlugs": [
+        "allume-feu"
+      ],
+      "variants": [],
+      "tiers": [
+        {
+          "qty": 30,
+          "unitPrice": 1.7061,
+          "savingsPercent": 8
+        }
+      ],
+      "shipQty1": 12.41,
+      "forcePallet": false,
+      "relatedSlugs": [
+        "allume-feu",
+        "allume-feu-geant-3-unites",
+        "pastilles-d-allumage-tres-estrellas"
+      ]
+    },
+    {
+      "slug": "bois-de-hetre-en-sac-de-20-kg",
+      "sku": "8427108802046",
+      "name": "Bois de hêtre en sac de 20 kg",
+      "price": 11.5192,
+      "inStock": false,
+      "weightKg": 20.0,
+      "images": [
+        {
+          "src": "/media/catalog/product/s/a/sacolenahaya55litros.jpg",
+          "alt": "Bois de hêtre en sac de 20 kg"
+        },
+        {
+          "src": "/media/catalog/product/l/e/lenahaya55litros.jpg",
+          "alt": "Bois de hêtre en sac de 20 kg"
+        },
+        {
+          "src": "/media/catalog/product/l/e/lena-de-haya.jpg",
+          "alt": "Bois de hêtre en sac de 20 kg"
+        }
+      ],
+      "categorySlugs": [
+        "bois-de-chauffage",
+        "bois-en-sacs"
+      ],
+      "variants": [],
+      "tiers": [],
+      "shipQty1": null,
+      "forcePallet": false,
+      "relatedSlugs": [
+        "pastilles-d-allumage-tres-estrellas",
+        "allume-feu"
+      ]
+    },
+    {
+      "slug": "boite-d-allumettes-longues-3-unites",
+      "sku": "5601354210159",
+      "name": "Boîte d'allumettes longues (3 unités)",
+      "price": 1.2463,
+      "inStock": true,
+      "weightKg": null,
+      "images": [
+        {
+          "src": "/media/catalog/product/c/e/cerillas_cocina.jpg",
+          "alt": "Boîte d'allumettes longues (3 unités)"
+        },
+        {
+          "src": "/media/catalog/product/c/a/caja_de_cajitas_cerillas_cocina.jpg",
+          "alt": "Boîte d'allumettes longues (3 unités)"
+        }
+      ],
+      "categorySlugs": [
+        "allume-feu"
+      ],
+      "variants": [],
+      "tiers": [
+        {
+          "qty": 12,
+          "unitPrice": 1.0043,
+          "savingsPercent": 19
+        }
+      ],
+      "shipQty1": 12.41,
+      "forcePallet": false,
+      "relatedSlugs": []
+    },
+    {
+      "slug": "briquettes-de-bois-pour-cheminees-10-kg",
+      "sku": "8427108100142",
+      "name": "Briquettes de bois pour cheminées, 10 kg",
+      "price": 6.2194,
+      "inStock": false,
+      "weightKg": 10.0,
+      "images": [
+        {
+          "src": "/media/catalog/product/b/r/briquetas-de-aserrin.jpg",
+          "alt": "Briquettes de bois pour cheminées, 10 kg"
+        },
+        {
+          "src": "/media/catalog/product/b/r/briquetas-de-madera.jpg",
+          "alt": "Briquettes de bois pour cheminées, 10 kg"
+        },
+        {
+          "src": "/media/catalog/product/b/r/briquetas-para-chimeneas.jpg",
+          "alt": "Briquettes de bois pour cheminées, 10 kg"
+        },
+        {
+          "src": "/media/catalog/product/b/r/briquetas-para-estufas.jpg",
+          "alt": "Briquettes de bois pour cheminées, 10 kg"
+        }
+      ],
+      "categorySlugs": [
+        "briquettes"
+      ],
+      "variants": [],
+      "tiers": [
+        {
+          "qty": 56,
+          "unitPrice": 6.2194,
+          "savingsPercent": 0
+        },
+        {
+          "qty": 112,
+          "unitPrice": 5.2998,
+          "savingsPercent": 15
+        }
+      ],
+      "shipQty1": null,
+      "forcePallet": false,
+      "relatedSlugs": [
+        "pastilles-d-allumage-tres-estrellas",
+        "fire-disc"
+      ]
+    },
+    {
+      "slug": "bois-d-oranger-pour-paellas-en-sac-de-15-kg",
+      "sku": "8427108802077",
+      "name": "Bois d'oranger pour paellas en sac de 15 kg",
+      "price": 16.5044,
+      "inStock": true,
+      "weightKg": 15.0,
+      "images": [
+        {
+          "src": "/media/catalog/product/l/e/lena-naranjo.jpg",
+          "alt": "Bois d'oranger pour paellas en sac de 15 kg"
+        },
+        {
+          "src": "/media/catalog/product/s/a/saco-lena-paella.jpg",
+          "alt": "Bois d'oranger pour paellas en sac de 15 kg"
+        },
+        {
+          "src": "/media/catalog/product/s/a/saco-lena-naranjo.jpg",
+          "alt": "Bois d'oranger pour paellas en sac de 15 kg"
+        }
+      ],
+      "categorySlugs": [
+        "bois-de-chauffage",
+        "bois-en-sacs",
+        "charbon-barbecue"
+      ],
+      "variants": [],
+      "tiers": [
+        {
+          "qty": 10,
+          "unitPrice": 16.5044,
+          "savingsPercent": 0
+        },
+        {
+          "qty": 20,
+          "unitPrice": 14.2901,
+          "savingsPercent": 13
+        },
+        {
+          "qty": 40,
+          "unitPrice": 11.5555,
+          "savingsPercent": 30
+        }
+      ],
+      "shipQty1": 15.92,
+      "forcePallet": false,
+      "relatedSlugs": [
+        "pastilles-d-allumage-tres-estrellas",
+        "pack-de-bois-d-allumage-facile"
+      ]
+    },
+    {
+      "slug": "pastilles-d-allumage-tres-estrellas",
+      "sku": "4012425120313",
+      "name": "Pastilles d'allumage Tres Estrellas",
+      "price": 1.2463,
+      "inStock": true,
+      "weightKg": null,
+      "images": [
+        {
+          "src": "/media/catalog/product/p/a/pastillasdeencendido_3.jpg",
+          "alt": "Pastilles d'allumage Tres Estrellas"
+        },
+        {
+          "src": "/media/catalog/product/p/a/pastillasdeencendido1_3.jpg",
+          "alt": "Pastilles d'allumage Tres Estrellas"
+        },
+        {
+          "src": "/media/catalog/product/p/a/pastillasdeencendido1_2.jpg",
+          "alt": "Pastilles d'allumage Tres Estrellas"
+        },
+        {
+          "src": "/media/catalog/product/c/a/cajapastillasdeencendido_3.jpg",
+          "alt": "Pastilles d'allumage Tres Estrellas"
+        }
+      ],
+      "categorySlugs": [
+        "allume-feu"
+      ],
+      "variants": [],
+      "tiers": [
+        {
+          "qty": 28,
+          "unitPrice": 1.1495,
+          "savingsPercent": 8
+        }
+      ],
+      "shipQty1": 12.41,
+      "forcePallet": false,
+      "relatedSlugs": []
+    },
+    {
+      "slug": "bois-de-chene-vert-carrasca-en-sac-de-15-kg",
+      "sku": "8427108100128",
+      "name": "Bois de chêne vert (carrasca) en sac de 15 kg",
+      "price": 0.0,
+      "inStock": false,
+      "weightKg": 15.0,
+      "images": [
+        {
+          "src": "/media/catalog/product/l/e/lena-de-encina.jpg",
+          "alt": "Bois de chêne vert (carrasca) en sac de 15 kg"
+        },
+        {
+          "src": "/media/catalog/product/l/e/lena-de-encina-en-sacos.jpg",
+          "alt": "Bois de chêne vert (carrasca) en sac de 15 kg"
+        },
+        {
+          "src": "/media/catalog/product/c/a/carrasca_3.jpg",
+          "alt": "Bois de chêne vert (carrasca) en sac de 15 kg"
+        }
+      ],
+      "categorySlugs": [
+        "bois-de-chauffage",
+        "bois-en-sacs"
+      ],
+      "variants": [],
+      "tiers": [],
+      "shipQty1": null,
+      "forcePallet": false,
+      "relatedSlugs": [
+        "pastilles-d-allumage-tres-estrellas",
+        "fire-disc"
+      ]
+    },
+    {
+      "slug": "allume-feu",
+      "sku": "8411442115115",
+      "name": "Allume-feu",
+      "price": 3.0008,
+      "inStock": true,
+      "weightKg": null,
+      "images": [
+        {
+          "src": "/media/catalog/product/p/a/pastillas_enciendefuegos.jpg",
+          "alt": "Allume-feu"
+        },
+        {
+          "src": "/media/catalog/product/p/a/pastillas_enciendefuegos_abiertas.jpg",
+          "alt": "Allume-feu"
+        },
+        {
+          "src": "/media/catalog/product/p/a/pastillas_enciendefuegos_con_caja.jpg",
+          "alt": "Allume-feu"
+        }
+      ],
+      "categorySlugs": [
+        "allume-feu"
+      ],
+      "variants": [],
+      "tiers": [
+        {
+          "qty": 15,
+          "unitPrice": 2.662,
+          "savingsPercent": 11
+        }
+      ],
+      "shipQty1": 12.41,
+      "forcePallet": false,
+      "relatedSlugs": [
+        "fire-disc",
+        "allume-feu-geant-3-unites",
+        "pastilles-d-allumage-tres-estrellas"
+      ]
+    },
+    {
+      "slug": "gel-d-allumage-pour-barbecue-et-cheminee-1-litre",
+      "sku": "4012425172022",
+      "name": "Gel d'allumage pour barbecue et cheminée (1 litre)",
+      "price": 9.4985,
+      "inStock": true,
+      "weightKg": null,
+      "images": [
+        {
+          "src": "/media/catalog/product/b/o/botella_gel_encendido_1_litro.jpg",
+          "alt": "Gel d'allumage pour barbecue et cheminée (1 litre)"
+        },
+        {
+          "src": "/media/catalog/product/b/o/botella_gel_encendido_1_litro_con_caja.jpg",
+          "alt": "Gel d'allumage pour barbecue et cheminée (1 litre)"
+        }
+      ],
+      "categorySlugs": [
+        "charbon-barbecue",
+        "allume-feu"
+      ],
+      "variants": [],
+      "tiers": [
+        {
+          "qty": 12,
+          "unitPrice": 8.591,
+          "savingsPercent": 10
+        }
+      ],
+      "shipQty1": 12.41,
+      "forcePallet": false,
+      "relatedSlugs": [
+        "gel-combustible-pour-fondue-500-ml",
+        "pastilles-d-allumage-tres-estrellas",
+        "fire-disc"
+      ]
+    },
+    {
+      "slug": "sciure-de-bois-en-sac-de-35-litres",
+      "sku": "8427108100272",
+      "name": "Sciure de bois en sac de 35 litres",
+      "price": 6.3888,
+      "inStock": true,
+      "weightKg": null,
+      "images": [
+        {
+          "src": "/media/catalog/product/s/a/sacoserrin.jpg",
+          "alt": "Sciure de bois en sac de 35 litres"
+        },
+        {
+          "src": "/media/catalog/product/s/e/serr_n-absorbente.jpg",
+          "alt": "Sciure de bois en sac de 35 litres"
+        },
+        {
+          "src": "/media/catalog/product/a/s/aserr_n-de-madera.jpg",
+          "alt": "Sciure de bois en sac de 35 litres"
+        }
+      ],
+      "categorySlugs": [
+        "divers"
+      ],
+      "variants": [],
+      "tiers": [
+        {
+          "qty": 40,
+          "unitPrice": 6.3888,
+          "savingsPercent": 0
+        },
+        {
+          "qty": 70,
+          "unitPrice": 5.5176,
+          "savingsPercent": 14
+        }
+      ],
+      "shipQty1": 12.92,
+      "forcePallet": false,
+      "relatedSlugs": []
+    },
+    {
+      "slug": "bois-de-chene-vert-en-vrac-sur-palette-1-m3",
+      "sku": "8427108300108",
+      "name": "Bois de chêne vert en vrac sur palette (1 m³)",
+      "price": 287.98,
+      "inStock": true,
+      "weightKg": null,
+      "images": [
+        {
+          "src": "/media/catalog/product/p/a/palet-lena-1m3-encina.jpg",
+          "alt": "Bois de chêne vert en vrac sur palette (1 m³)"
+        }
+      ],
+      "categorySlugs": [
+        "bois-de-chauffage",
+        "bois-en-palettes"
+      ],
+      "variants": [],
+      "tiers": [],
+      "shipQty1": 0,
+      "forcePallet": true,
+      "relatedSlugs": []
+    },
+    {
+      "slug": "bois-d-allumage-sur-palette-1-m3-2-m3",
+      "sku": "8427108300078-config",
+      "name": "Bois d'allumage sur palette (1 m³ / 2 m³)",
+      "price": 262.0013,
+      "inStock": true,
+      "weightKg": null,
+      "images": [
+        {
+          "src": "/media/catalog/product/p/a/palet-lena-2m3-facil-encendido-pino_1.jpg",
+          "alt": "Bois d'allumage sur palette (1 m³ / 2 m³)"
+        },
+        {
+          "src": "/media/catalog/product/p/a/palet-lena-1m3-facil-encendido-pino_1_1.jpg",
+          "alt": "Bois d'allumage sur palette (1 m³ / 2 m³)"
+        },
+        {
+          "src": "/media/catalog/product/m/o/monton_troncos_pino_1.jpg",
+          "alt": "Bois d'allumage sur palette (1 m³ / 2 m³)"
+        },
+        {
+          "src": "/media/catalog/product/f/a/facilencendido_1_1.jpg",
+          "alt": "Bois d'allumage sur palette (1 m³ / 2 m³)"
+        }
+      ],
+      "categorySlugs": [
+        "bois-de-chauffage",
+        "bois-en-palettes",
+        "allume-feu"
+      ],
+      "variants": [
+        {
+          "id": "50",
+          "sku": "8427108300078",
+          "attribute": "Type de palette",
+          "label": "1m3",
+          "price": 262.0013,
+          "shipQty1": 0,
+          "forcePallet": true,
+          "image": "/media/catalog/product/p/a/palet-lena-1m3-facil-encendido-pino_1.jpg"
+        },
+        {
+          "id": "41",
+          "sku": "8427108300054",
+          "attribute": "Type de palette",
+          "label": "2m3",
+          "price": 372.9946,
+          "shipQty1": 0,
+          "forcePallet": true,
+          "image": "/media/catalog/product/p/a/palet-lena-2m3-facil-encendido-pino.jpg"
+        }
+      ],
+      "tiers": [],
+      "shipQty1": null,
+      "forcePallet": true,
+      "relatedSlugs": [
+        "boite-d-allumettes-longues-3-unites",
+        "boite-d-allumettes-extra-longues-3-unites"
+      ]
+    },
+    {
+      "slug": "palette-de-bois-pour-petits-poeles-2-m3",
+      "sku": "8427108300047",
+      "name": "Palette de bois pour petits poêles (2 m³)",
+      "price": 417.9945,
+      "inStock": true,
+      "weightKg": null,
+      "images": [
+        {
+          "src": "/media/catalog/product/p/a/palet-lena-2m3-estufas-pequenas.jpg",
+          "alt": "Palette de bois pour petits poêles (2 m³)"
+        }
+      ],
+      "categorySlugs": [
+        "bois-de-chauffage",
+        "bois-en-palettes"
+      ],
+      "variants": [],
+      "tiers": [],
+      "shipQty1": 0,
+      "forcePallet": true,
+      "relatedSlugs": []
+    },
+    {
+      "slug": "bois-d-olivier-en-sac-de-20-kg",
+      "sku": "8427108802015",
+      "name": "Bois d'olivier en sac de 20 kg",
+      "price": 7.9981,
+      "inStock": false,
+      "weightKg": 20.0,
+      "images": [
+        {
+          "src": "/media/catalog/product/s/a/saco_lena_olivo55_1.jpg",
+          "alt": "Bois d'olivier en sac de 20 kg"
+        },
+        {
+          "src": "/media/catalog/product/s/a/saco-lena-olivo-20kg_1.jpg",
+          "alt": "Bois d'olivier en sac de 20 kg"
+        },
+        {
+          "src": "/media/catalog/product/l/e/lena-olivo20kg_1.jpg",
+          "alt": "Bois d'olivier en sac de 20 kg"
+        },
+        {
+          "src": "/media/catalog/product/l/e/le_aolivo_4.jpg",
+          "alt": "Bois d'olivier en sac de 20 kg"
+        }
+      ],
+      "categorySlugs": [
+        "bois-de-chauffage",
+        "bois-en-sacs"
+      ],
+      "variants": [],
+      "tiers": [],
+      "shipQty1": null,
+      "forcePallet": false,
+      "relatedSlugs": [
+        "pastilles-d-allumage-tres-estrellas",
+        "allume-feu",
+        "bois-d-olivier-en-sac-de-12-kg"
+      ]
+    },
+    {
+      "slug": "bois-de-chene-vert-en-vrac-sur-palette-2-m3",
+      "sku": "8427108300030",
+      "name": "Bois de chêne vert en vrac sur palette (2 m³)",
+      "price": 439.0001,
+      "inStock": true,
+      "weightKg": null,
+      "images": [
+        {
+          "src": "/media/catalog/product/p/a/palet-lena-2m3-encina.jpg",
+          "alt": "Bois de chêne vert en vrac sur palette (2 m³)"
+        }
+      ],
+      "categorySlugs": [
+        "bois-de-chauffage",
+        "bois-en-palettes"
+      ],
+      "variants": [],
+      "tiers": [],
+      "shipQty1": 0,
+      "forcePallet": true,
+      "relatedSlugs": []
+    },
+    {
+      "slug": "bois-pour-poeles-sur-palette-1-m3-2-m3",
+      "sku": "8427108300092-config",
+      "name": "Bois pour poêles sur palette (1 m³ / 2 m³)",
+      "price": 268.0029,
+      "inStock": true,
+      "weightKg": null,
+      "images": [
+        {
+          "src": "/media/catalog/product/p/a/palet-len_a-1m3-estufas_t.jpg",
+          "alt": "Bois pour poêles sur palette (1 m³ / 2 m³)"
+        },
+        {
+          "src": "/media/catalog/product/p/a/palet-len_a-para-estufas-2m3_t.jpg",
+          "alt": "Bois pour poêles sur palette (1 m³ / 2 m³)"
+        },
+        {
+          "src": "/media/catalog/product/m/o/monton_len_a_seleccionada_con_mano_1.jpg",
+          "alt": "Bois pour poêles sur palette (1 m³ / 2 m³)"
+        },
+        {
+          "src": "/media/catalog/product/m/o/monton_granel_len_a_seleccionada.jpg",
+          "alt": "Bois pour poêles sur palette (1 m³ / 2 m³)"
+        }
+      ],
+      "categorySlugs": [
+        "bois-de-chauffage",
+        "bois-en-palettes"
+      ],
+      "variants": [
+        {
+          "id": "52",
+          "sku": "8427108300092",
+          "attribute": "Type de palette",
+          "label": "1m3",
+          "price": 268.0029,
+          "shipQty1": 0,
+          "forcePallet": true,
+          "image": "/media/catalog/product/p/a/palet-lena-1m3-estufas_1.jpg"
+        },
+        {
+          "id": "39",
+          "sku": "8427108300023",
+          "attribute": "Type de palette",
+          "label": "2m3",
+          "price": 397.9932,
+          "shipQty1": 0,
+          "forcePallet": true,
+          "image": "/media/catalog/product/p/a/palet-lena-para-estufas-2m3_1_1.jpg"
+        }
+      ],
+      "tiers": [],
+      "shipQty1": null,
+      "forcePallet": true,
+      "relatedSlugs": [
+        "boite-d-allumettes-longues-3-unites",
+        "pastilles-d-allumage-tres-estrellas"
+      ]
+    },
+    {
+      "slug": "sac-de-charbon-de-bois-auto-allumant-ardemas",
+      "sku": "8428026000217",
+      "name": "Sac de charbon de bois auto-allumant Ardemás",
+      "price": 2.6015,
+      "inStock": false,
+      "weightKg": null,
+      "images": [
+        {
+          "src": "/media/catalog/product/c/a/carbonautoencendido1.jpg",
+          "alt": "Sac de charbon de bois auto-allumant Ardemás"
+        },
+        {
+          "src": "/media/catalog/product/c/a/carbonautoencendido.jpg",
+          "alt": "Sac de charbon de bois auto-allumant Ardemás"
+        },
+        {
+          "src": "/media/catalog/product/c/a/carbonautoencendido2.jpg",
+          "alt": "Sac de charbon de bois auto-allumant Ardemás"
+        }
+      ],
+      "categorySlugs": [
+        "charbon",
+        "charbon-barbecue"
+      ],
+      "variants": [],
+      "tiers": [
+        {
+          "qty": 10,
+          "unitPrice": 2.5047,
+          "savingsPercent": 4
+        }
+      ],
+      "shipQty1": null,
+      "forcePallet": false,
+      "relatedSlugs": [
+        "boite-d-allumettes-longues-3-unites",
+        "boite-d-allumettes-extra-longues-3-unites"
+      ]
+    },
+    {
+      "slug": "bois-de-chene-sur-palette-en-carton-300-l-600-l",
+      "sku": "sku-roble-carton-config",
+      "name": "Bois de chêne sur palette en carton (300 L / 600 L)",
+      "price": 164.8988,
+      "inStock": true,
+      "weightKg": null,
+      "images": [
+        {
+          "src": "/media/catalog/product/p/a/palet_600l_roble_abierto.jpg",
+          "alt": "Bois de chêne sur palette en carton (300 L / 600 L)"
+        },
+        {
+          "src": "/media/catalog/product/p/a/palet_600l_tapa_roble_1.jpg",
+          "alt": "Bois de chêne sur palette en carton (300 L / 600 L)"
+        },
+        {
+          "src": "/media/catalog/product/p/a/palet_300l_roble_1.jpg",
+          "alt": "Bois de chêne sur palette en carton (300 L / 600 L)"
+        },
+        {
+          "src": "/media/catalog/product/l/e/le_a_roble_2.jpg",
+          "alt": "Bois de chêne sur palette en carton (300 L / 600 L)"
+        }
+      ],
+      "categorySlugs": [
+        "bois-de-chauffage",
+        "bois-en-palettes"
+      ],
+      "variants": [
+        {
+          "id": "185",
+          "sku": "8427108100517",
+          "attribute": "Type de palette",
+          "label": "300 litres",
+          "price": 164.8988,
+          "shipQty1": 0,
+          "forcePallet": true,
+          "image": "/media/catalog/product/p/a/palet_300l_roble.jpg"
+        },
+        {
+          "id": "187",
+          "sku": "8427108100524",
+          "attribute": "Type de palette",
+          "label": "600 litres",
+          "price": 219.9054,
+          "shipQty1": 0,
+          "forcePallet": true,
+          "image": "/media/catalog/product/p/a/palet_600l_roble.jpg"
+        }
+      ],
+      "tiers": [],
+      "shipQty1": null,
+      "forcePallet": true,
+      "relatedSlugs": [
+        "boite-d-allumettes-longues-3-unites",
+        "pastilles-d-allumage-tres-estrellas",
+        "pack-de-bois-d-allumage-facile"
+      ]
+    },
+    {
+      "slug": "gel-d-allumage-alcogas-500-ml",
+      "sku": "8413625128363",
+      "name": "Gel d'allumage Alcogas (500 ml)",
+      "price": 2.5047,
+      "inStock": false,
+      "weightKg": null,
+      "images": [
+        {
+          "src": "/media/catalog/product/g/e/gelencendido_1.jpg",
+          "alt": "Gel d'allumage Alcogas (500 ml)"
+        }
+      ],
+      "categorySlugs": [
+        "allume-feu"
+      ],
+      "variants": [],
+      "tiers": [
+        {
+          "qty": 30,
+          "unitPrice": 2.1538,
+          "savingsPercent": 14
+        }
+      ],
+      "shipQty1": null,
+      "forcePallet": false,
+      "relatedSlugs": [
+        "allume-feu",
+        "pack-de-bois-d-allumage-facile",
+        "pastilles-d-allumage-tres-estrellas"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "slug": "livraison-offerte-palette",
+      "title": "Livraison offerte à partir d'une palette"
+    },
+    {
+      "slug": "avantages",
+      "title": "Pourquoi acheter chez Tienda Biomasa"
+    },
+    {
+      "slug": "types-de-biomasse",
+      "title": "Types de biomasse"
+    },
+    {
+      "slug": "que-sont-les-granules",
+      "title": "Que sont les granulés ?"
+    },
+    {
+      "slug": "moyens-de-paiement",
+      "title": "Choisissez votre moyen de paiement"
+    },
+    {
+      "slug": "cookies",
+      "title": "Politique de cookies"
+    },
+    {
+      "slug": "sans-minimum-de-commande",
+      "title": "Sans minimum de commande"
+    },
+    {
+      "slug": "biomasse",
+      "title": "Qu'est-ce que la biomasse ?"
+    },
+    {
+      "slug": "formulaire-retractation",
+      "title": "Formulaire de rétractation"
+    },
+    {
+      "slug": "contact",
+      "title": "Contact"
+    },
+    {
+      "slug": "confidentialite",
+      "title": "Politique de confidentialité"
+    },
+    {
+      "slug": "mesurer-le-bois",
+      "title": "Comment mesurer le bois de chauffage ?"
+    },
+    {
+      "slug": "entrepot",
+      "title": "Entrepôt Tienda Biomasa"
+    },
+    {
+      "slug": "types-de-charbon",
+      "title": "Types de charbon"
+    },
+    {
+      "slug": "conditions-generales",
+      "title": "Conditions générales"
+    },
+    {
+      "slug": "charbon-mineral-forge",
+      "title": "Charbon minéral pour la forge"
+    },
+    {
+      "slug": "livraison-peninsule-baleares",
+      "title": "Livraison dans toute la péninsule et aux Baléares"
+    },
+    {
+      "slug": "que-sont-les-briquettes",
+      "title": "Que sont les briquettes ?"
+    },
+    {
+      "slug": "meilleur-bois-de-chauffage",
+      "title": "Quel est le meilleur bois de chauffage ?"
+    },
+    {
+      "slug": "qui-sommes-nous",
+      "title": "Qui sommes-nous"
+    },
+    {
+      "slug": "livraison-gratuite",
+      "title": "Livraison gratuite"
+    },
+    {
+      "slug": "entreprise-beneficiaire-ticcamaras-2023",
+      "title": "Entreprise bénéficiaire TicCámaras 2023"
+    },
+    {
+      "slug": "suivi-commande",
+      "title": "Commandes et retours"
+    },
+    {
+      "slug": "experts-biomasse",
+      "title": "Experts en biomasse, conseil gratuit"
+    }
+  ],
+  "posts": [
+    {
+      "slug": "comment-placer-le-bois-de-chauffage-guide-pratique-pour-chauffer-votre-maison-et-profiter-",
+      "title": "Comment placer le bois de chauffage : Guide pratique pour chauffer votre maison et profiter d'un barbecue parfait",
+      "date": "31 May",
+      "image": "/media/magefan_blog/como-hacer-brasas-con-len_a.jpg",
+      "excerpt": "Le bois de chauffage est une source indispensable de chaleur et d’énergie pour l’humanité depuis des siècles. Aujourd’hui, il reste un choix populaire pour chauffer les maisons, cuisiner au barbecue et profiter d’une atm"
+    },
+    {
+      "slug": "comment-cuisiner-la-picana-decouvrez-les-3-meilleures-facons-de-la-preparer",
+      "title": "Comment cuisiner la picaña : Découvrez les 3 meilleures façons de la préparer",
+      "date": "19 Jul",
+      "image": "/media/magefan_blog/como-hacer-brasas-con-len_a.jpg",
+      "excerpt": "La picaña grillée est un plat exquis qui gagne de plus en plus d'adeptes parmi les amateurs de barbecue. Que vous soyez un professionnel de l'hôtellerie ou un particulier amateur de barbecues à la maison, nous vous appre"
+    },
+    {
+      "slug": "barbecue-vegetalien-idees-recettes-et-le-meilleur-charbon-de-bois-pour-vos-rotis",
+      "title": "Barbecue végétalien : idées, recettes et le meilleur charbon de bois pour vos rôtis",
+      "date": "26 Jul",
+      "image": "/media/magefan_blog/como-hacer-brasas-con-len_a.jpg",
+      "excerpt": "Barbecue végétalien Si vous êtes amateur de barbecue et suivez un régime végétalien, vous êtes au bon endroit. Dans cet article, nous vous proposons des idées, des recettes et des astuces pour préparer au mieux barbecue "
+    },
+    {
+      "slug": "barbecue-a-gaz-ou-a-charbon-quel-est-le-meilleur",
+      "title": "Barbecue à gaz ou à charbon : quel est le meilleur ?",
+      "date": "28 Jun",
+      "image": "/media/magefan_blog/como-hacer-brasas-con-len_a.jpg",
+      "excerpt": "barbecue à gaz Les barbecues à gaz sont un choix populaire pour ceux qui recherchent commodité et efficacité pour cuisiner à l’extérieur. Ils utilisent du gaz comme source de combustible, offrant un contrôle précis de la"
+    },
+    {
+      "slug": "comment-faire-un-barbecue-au-charbon-de-bois-guide-du-debutant",
+      "title": "Comment faire un barbecue au charbon de bois : Guide du débutant",
+      "date": "31 May",
+      "image": "/media/magefan_blog/como-hacer-brasas-con-len_a.jpg",
+      "excerpt": "L'air sent déjà l'été, alors... C'est l'heure d'un bon barbecue ! Mais avant d'allumer les braises, il faut savoir bien faire les choses pour que l'expérience ne se termine pas en catastrophe. Dans ce blog, nous vous gui"
+    },
+    {
+      "slug": "barbecue-a-charbon-portable-conseils-pratiques",
+      "title": "Barbecue à charbon portable : conseils pratiques",
+      "date": "30 Aug",
+      "image": "/media/magefan_blog/como-hacer-brasas-con-len_a.jpg",
+      "excerpt": "Barbecue à charbon portable : conseils pratiques Le barbecue au charbon de bois portable est un outil essentiel pour ceux qui aiment les grillades en plein air. Ce type de gril offre non seulement une saveur fumée distin"
+    },
+    {
+      "slug": "combien-coute-le-chauffage-de-votre-maison-avec-1000-kg-de-bois-de-chauffage",
+      "title": "Combien coûte le chauffage de votre maison avec 1000 kg de bois de chauffage ?",
+      "date": "30 Sep",
+      "image": "/media/magefan_blog/como-hacer-brasas-con-len_a.jpg",
+      "excerpt": "Le bois de chauffage continue d’être une source d’énergie durable et économique pour chauffer la maison. Au fil des années, il s’est avéré être une option fiable, notamment dans les zones rurales ou dans les foyers cherc"
+    },
+    {
+      "slug": "charbon-de-bois-proprietes-et-utilisations-les-plus-populaires",
+      "title": "Charbon de bois : propriétés et utilisations les plus populaires",
+      "date": "27 Mar",
+      "image": "/media/magefan_blog/como-hacer-brasas-con-len_a.jpg",
+      "excerpt": "Le charbon de bois , élément historique de l’histoire de l’humanité, a joué un rôle crucial dans de nombreux aspects de la vie quotidienne, notamment dans le domaine de la combustion. De son rôle dans la production de ch"
+    },
+    {
+      "slug": "quest-ce-que-lenergie-de-la-biomasse-definition-avantages-et-types",
+      "title": "Qu’est-ce que l’énergie de la biomasse ? Définition, avantages et types",
+      "date": "31 Oct",
+      "image": "/media/magefan_blog/como-hacer-brasas-con-len_a.jpg",
+      "excerpt": "La biomasse est définie comme toute matière organique d'origine végétale ou animale pouvant être utilisée comme source d'énergie. C'est l'une des sources d'énergie renouvelables les plus importantes, car elle contribue n"
+    },
+    {
+      "slug": "le-charbon-de-bois-est-il-utile-pour-le-barbecue",
+      "title": "Le charbon de bois est-il utile pour le barbecue ?",
+      "date": "19 Mar",
+      "image": "/media/magefan_blog/como-hacer-brasas-con-len_a.jpg",
+      "excerpt": "Le charbon de bois est-il utile pour le barbecue ? Dans le monde des combustibles, le charbon de bois reste une option populaire et polyvalente. Issu de matières organiques telles que le bois, les coques de noix de coco "
+    },
+    {
+      "slug": "types-de-charbon-de-bois-quel-est-le-meilleur-charbon-de-bois-pour-les-barbecues",
+      "title": "Types de charbon de bois : quel est le meilleur charbon de bois pour les barbecues ?",
+      "date": "30 Sep",
+      "image": "/media/magefan_blog/como-hacer-brasas-con-len_a.jpg",
+      "excerpt": "Lorsqu’il s’agit de profiter d’un bon barbecue, choisir le bon type de charbon de bois est la clé pour obtenir des résultats optimaux. Cela influence non seulement le goût des aliments, mais également la facilité d’infla"
+    },
+    {
+      "slug": "combien-de-temps-dure-un-sac-de-granules-de-15-kg",
+      "title": "Combien de temps dure un sac de granulés de 15 kg ?",
+      "date": "31 Oct",
+      "image": "/media/magefan_blog/como-hacer-brasas-con-len_a.jpg",
+      "excerpt": "Le granulés , petits cylindres de bois compressé, se sont positionnés ces dernières années comme l'une des sources d'énergie de chauffage les plus efficaces et durables. Ce combustible écologique est obtenu à partir de d"
+    },
+    {
+      "slug": "recettes-a-realiser-avec-des-briquettes-de-charbon-de-bois-pour-barbecue",
+      "title": "Recettes à réaliser avec des briquettes de charbon de bois pour barbecue",
+      "date": "19 Apr",
+      "image": "/media/magefan_blog/como-hacer-brasas-con-len_a.jpg",
+      "excerpt": "Recettes à réaliser avec des briquettes de charbon de bois pour barbecue Quand on pense à briquettes de charbon de bois pour barbecue , des images de hamburgers juteux et de saucisses grésillantes me viennent immédiateme"
+    },
+    {
+      "slug": "griller-des-pommes-de-terre-sur-un-barbecue-au-charbon-de-bois-comme-un-pro",
+      "title": "Griller des pommes de terre sur un barbecue au charbon de bois comme un pro",
+      "date": "1 Jul",
+      "image": "/media/magefan_blog/como-hacer-brasas-con-len_a.jpg",
+      "excerpt": "Dans ce guide, nous vous apprendrons tout ce que vous devez savoir sur la façon de griller des pommes de terre sur un barbecue au charbon de bois comme un véritable expert. Découvrez les secrets pour rehausser la saveur "
+    },
+    {
+      "slug": "comment-faire-des-braises-pour-un-barbecue-argentin",
+      "title": "Comment faire des braises pour un barbecue argentin ?",
+      "date": "25 Mar",
+      "image": "/media/magefan_blog/como-hacer-brasas-con-len_a.jpg",
+      "excerpt": "Le barbecue argentin n'est pas seulement un plat, mais une tradition qui fait partie intégrante de la culture du pays. Avec une technique précise, le grilleur argentin a perfectionné l'art du grill, et la clé pour obteni"
+    }
+  ],
+  "homeProductSlugs": [
+    "briquettes-de-bois-oliver-pour-cheminees-7-kg",
+    "bois-de-chene-sur-palette-en-carton-300-l-600-l",
+    "bois-de-hetre-sur-palette-en-carton-300-l-600-l",
+    "bois-d-olivier-sur-palette-en-carton-300-l-600-l",
+    "briquettes-de-charbon-de-bois-3-kg",
+    "bois-de-chene-vert-et-de-chene-en-sac-de-14-kg",
+    "bois-de-hetre-en-sac-de-12-kg",
+    "charbon-de-bois-de-marabout-15-kg"
+  ]
+}
