@@ -48,17 +48,14 @@ class Setting extends Model
             'euid' => 'FR1203.910265180',
             'rcs' => '910 265 180 RCS RODEZ',
             'address' => 'LE BOURG, 12550 SAINT-JUERY (France)',
-            'phoneDisplay' => '964 329 086',
-            'phoneTel' => '+34964329086',
-            'whatsapp' => 'https://api.whatsapp.com/send?phone=34964329086',
-            'email' => 'atencionalcliente@tiendabiomasa.com',
-            'emailAlt' => 'info@lenasoliver.com',
+            'email' => 'info@boisdechauffagebarthelemy.fr',
+            'emailAlt' => 'info@boisdechauffagebarthelemy.fr',
             'warehouse' => 'SAINT-JUERY (France)',
             'logo' => '/media/logo/default/logo_biomasa.png',
             'favicon' => '/media/favicon/default/favicon.ico',
             'hero' => '/media/wysiwyg/img_headerTiendaBiomasa.jpg',
             'metaTitle' => 'Boutique de bois de chauffage et de charbon. Spécialistes de la biomasse',
-            'metaDescription' => 'Boutique de biomasse en ligne : charbon de bois, granulés, bois de chauffage et briquettes.',
+            'metaDescription' => 'Boutique de biomasse en ligne : charbon de bois, granulés, bois de chauffage et briquettes. Livraison gratuite.',
         ];
     }
 

@@ -43,13 +43,11 @@ export default function CategoryPage({ params }) {
             <img src={withBase("/media/wysiwyg/footerBiomasa.jpg")} alt="" />
             <div className="pad">
               <strong>Service client</strong>
-              <div>{catalog.store.phoneDisplay}</div>
               <a href={`mailto:${catalog.store.email}`}>{catalog.store.email}</a>
             </div>
           </div>
           <div className="promo">
-            Livraison offerte dans toute l'Espagne à partir d'une palette
-            <small>* hors îles</small>
+            Livraison gratuite
           </div>
         </aside>
         <div>

@@ -12,7 +12,6 @@
     <div class="wrap footer-grid">
         <div class="wood" style="background-image: url('{{ asset('media/wysiwyg/footerBiomasa.jpg') }}')">
             <h3>Service client</h3>
-            <a href="tel:{{ $store['phoneTel'] ?? '' }}">{{ $store['phoneDisplay'] ?? '' }}</a>
             <a href="mailto:{{ $store['email'] ?? '' }}">{{ $store['email'] ?? '' }}</a>
         </div>
         <div>

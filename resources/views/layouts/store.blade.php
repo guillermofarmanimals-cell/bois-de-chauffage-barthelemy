@@ -40,8 +40,7 @@
                 'addressLocality' => 'SAINT-JUERY',
                 'addressCountry' => 'FR',
             ],
-            'telephone' => $store['phoneTel'] ?? '',
-            'email' => $store['email'] ?? '',
+            'email' => $store['email'] ?? 'info@boisdechauffagebarthelemy.fr',
         ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) !!}
     </script>
     @vite(['resources/css/app.css', 'resources/js/app.js'])

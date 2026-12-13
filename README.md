@@ -53,7 +53,7 @@ La commande `10001` est déjà enregistrée pour le client démo : un sac de hê
 
 - Les mêmes adresses que la copie Next.js : `/c/...`, `/p/...`, `/blog/...`, `/info/...`, `/panier`, `/commande`, `/commande/confirmation`, `/commande/suivi`, `/compte`, `/compte/connexion`, `/compte/inscription`, `/compte/mot-de-passe`, `/favoris`, `/comparer`, `/contact`, `/recherche`.
 - Panier en session, commande enregistrée en base, compte client, favoris (session, et base si le client est connecté), comparaison (4 produits), recherche, formulaire de contact.
-- Prix en euros, TVA 21 %, format français. Livraison reconstituée comme sur la copie Next.js : retrait à SAINT-JUERY 0 €, un sac dont le port de base est 12,92 € coûte 14,92 € à Madrid, palette offerte en péninsule et 50 € aux Baléares.
+- Prix en euros, TVA 21 %, format français. Livraison gratuite : retrait à SAINT-JUERY et livraison à domicile à 0 €.
 - Les photos, polices et le CSS d'origine sont réutilisés (`legacy/public/media`, `legacy/public/fonts`, reliés depuis `public/`).
 
 ## Paiement

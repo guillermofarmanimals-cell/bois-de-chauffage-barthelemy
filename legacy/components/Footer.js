@@ -9,7 +9,6 @@ export default function Footer({ store, pages }) {
       <div className="wrap footer-grid">
         <div className="wood" style={{ backgroundImage: `url("${withBase("/media/wysiwyg/footerBiomasa.jpg")}")` }}>
           <h3>Service client</h3>
-          <a href={`tel:${store.phoneTel}`}>{store.phoneDisplay}</a>
           <a href={`mailto:${store.email}`}>{store.email}</a>
         </div>
         <div>

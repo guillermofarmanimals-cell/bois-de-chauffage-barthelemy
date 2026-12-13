@@ -38,38 +38,47 @@ test("pallet tiers keep the unit price until the next break", () => {
   assert.equal(unitPrice(beech, 70), 7.5383);
 });
 
-test("home delivery zones for one 12 kg sack", () => {
-  assert.equal(homeDeliveryFromBase(12.92, "A"), 12.92);
-  assert.equal(homeDeliveryFromBase(12.92, "B"), 13.92);
-  assert.equal(homeDeliveryFromBase(12.92, "C"), 14.92);
-  assert.equal(homeDeliveryFromBase(12.92, "D"), 15.42);
-  assert.equal(homeDeliveryFromBase(12.92, "E"), 16.42);
-  assert.equal(homeDeliveryFromBase(12.92, "F"), 23.43);
+test("home delivery is free for every former zone", () => {
+  for (const group of ["A", "B", "C", "D", "E", "F"]) {
+    assert.equal(homeDeliveryFromBase(12.92, group), 0);
+  }
 });
 
-test("a palette ships free on the peninsula and costs 50 € on the Balearics", () => {
-  const lines = [{ qty: 21, weightKg: 12, shipQty1: 12.92, forcePallet: false, palletMinQty: 21 }];
-  const madrid = quoteShipping(lines, "Madrid");
-  const islands = quoteShipping(lines, "Baleares");
-  assert.equal(madrid.methods.find((m) => m.code === "home").amount, 0);
-  assert.equal(islands.methods.find((m) => m.code === "home").amount, 50);
+test("delivery is free for a single sack and for a pallet", () => {
+  const sack = [{ qty: 1, weightKg: 12, shipQty1: 12.92, forcePallet: false }];
+  const pallet = [{ qty: 21, weightKg: 12, shipQty1: 12.92, forcePallet: false, palletMinQty: 21 }];
+  for (const lines of [sack, pallet]) {
+    for (const province of ["Madrid", "Baleares", "Castellon", "Autre"]) {
+      const quote = quoteShipping(lines, province);
+      assert.equal(quote.methods.find((m) => m.code === "home").amount, 0);
+      assert.equal(quote.methods.find((m) => m.code === "pickup").amount, 0);
+      assert.equal(quote.methods.find((m) => m.code === "home").title, "Livraison gratuite");
+    }
+  }
 });
 
-test("weight brackets", () => {
-  assert.equal(castellonByKg(7), 12.41);
-  assert.equal(castellonByKg(12), 12.92);
-  assert.equal(castellonByKg(20), 15.92);
+test("weight no longer changes the delivery price", () => {
+  assert.equal(castellonByKg(7), 0);
+  assert.equal(castellonByKg(12), 0);
+  assert.equal(castellonByKg(20), 0);
 });
 
-test("cart total for one sack collected at the warehouse", () => {
-  const cart = priceCart([beech], [{ slug: "hetre", qty: 1 }], {
+test("cart total for one sack is the same for pickup and home delivery", () => {
+  const pickup = priceCart([beech], [{ slug: "hetre", qty: 1 }], {
     province: "Castellon",
     shippingCode: "pickup",
     coupon: "",
   });
-  assert.equal(cart.itemsHt, 8.32);
-  assert.equal(cart.tax, 1.75);
-  assert.equal(cart.total, 10.07);
+  const home = priceCart([beech], [{ slug: "hetre", qty: 1 }], {
+    province: "Madrid",
+    shippingCode: "home",
+    coupon: "",
+  });
+  assert.equal(pickup.itemsHt, 8.32);
+  assert.equal(pickup.tax, 1.75);
+  assert.equal(pickup.total, 10.07);
+  assert.equal(home.shipping.amount, 0);
+  assert.equal(home.total, pickup.total);
 });
 
 test("welcome coupon takes 10 percent off the goods", () => {

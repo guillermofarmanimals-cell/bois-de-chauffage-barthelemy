@@ -1,7 +1,6 @@
 <div class="topbar">
     <div class="wrap">
-        <a href="{{ $store['whatsapp'] ?? '#' }}" target="_blank" rel="noreferrer">WhatsApp</a>
-        <a href="tel:{{ $store['phoneTel'] ?? '' }}">{{ $store['phoneDisplay'] ?? '' }}</a>
+        <a href="mailto:{{ $store['email'] ?? 'info@boisdechauffagebarthelemy.fr' }}">{{ $store['email'] ?? 'info@boisdechauffagebarthelemy.fr' }}</a>
         <a href="{{ route('contact') }}">Contact</a>
     </div>
 </div>

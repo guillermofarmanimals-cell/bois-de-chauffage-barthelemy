@@ -25,13 +25,11 @@
                     <img src="{{ asset('media/wysiwyg/footerBiomasa.jpg') }}" alt="">
                     <div class="pad">
                         <strong>Service client</strong>
-                        <div>{{ $store['phoneDisplay'] ?? '' }}</div>
                         <a href="mailto:{{ $store['email'] ?? '' }}">{{ $store['email'] ?? '' }}</a>
                     </div>
                 </div>
                 <div class="promo">
-                    Livraison offerte dans toute l'Espagne à partir d'une palette
-                    <small>* hors îles</small>
+                    Livraison gratuite
                 </div>
             </aside>
             <div>

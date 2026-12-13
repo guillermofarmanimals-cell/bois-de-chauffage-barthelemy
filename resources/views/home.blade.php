@@ -18,10 +18,10 @@
             <h2>Professionnels de la biomasse</h2>
             <p class="lead">Nos produits sont le choix idéal pour qui cherche l'efficacité, la confiance et la responsabilité écologique.</p>
             <div class="benefits">
-                <div class="benefit"><img src="{{ asset('media/wysiwyg/envioGratuito.png') }}" alt=""><strong>Livraison offerte dès une palette</strong></div>
+                <div class="benefit"><img src="{{ asset('media/wysiwyg/envioGratuito.png') }}" alt=""><strong>Livraison gratuite</strong></div>
                 <div class="benefit"><img src="{{ asset('media/wysiwyg/sinPedidoMinimo.png') }}" alt=""><strong>Sans minimum de commande</strong></div>
                 <div class="benefit"><img src="{{ asset('media/wysiwyg/AsesoriamientoGratuito.png') }}" alt=""><strong>Conseil gratuit</strong></div>
-                <div class="benefit"><img src="{{ asset('media/wysiwyg/envioEspana.png') }}" alt=""><strong>Péninsule et Baléares</strong></div>
+                <div class="benefit"><img src="{{ asset('media/wysiwyg/envioEspana.png') }}" alt=""><strong>Livraison gratuite</strong></div>
             </div>
         </div>
     </section>

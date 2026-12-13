@@ -47,7 +47,7 @@
                 <p class="stock">DISPONIBILITÉ : <b>{{ $product->in_stock ? 'DISPONIBLE' : 'RUPTURE' }}</b></p>
                 <p class="sku" data-sku>CODE-BARRES : {{ $sku }}</p>
                 @if ($product->tiers->isNotEmpty())
-                    <p class="notice">Achetez par palette, c'est moins cher et <span>la livraison est offerte</span></p>
+                    <p class="notice">Achetez par palette, c'est moins cher. <span>Livraison gratuite</span></p>
                     <p>Acheter par palettes :</p>
                     @foreach ($product->tiers as $tier)
                         @php
@@ -60,7 +60,7 @@
                             <button class="tier" type="submit">
                                 <span>
                                     <b>PALETTE {{ $tier->qty }} UNITÉS</b>
-                                    <small style="display: block">Livraison offerte en péninsule</small>
+                                    <small style="display: block">Livraison gratuite</small>
                                 </span>
                                 <span class="right">
                                     {{ format_eur($tier->unit_price) }}

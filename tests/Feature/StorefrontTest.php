@@ -21,7 +21,7 @@ class StorefrontTest extends TestCase
         $this->assertSame(71, Product::query()->count());
         $this->assertSame(12, Category::query()->count());
         $this->assertSame(15, Post::query()->count());
-        $this->assertSame(24, Page::query()->count());
+        $this->assertSame(23, Page::query()->count());
         $this->assertDatabaseHas('coupons', ['code' => 'BIENVENUE10']);
         $this->assertDatabaseHas('orders', ['number' => '10001']);
     }
@@ -54,12 +54,13 @@ class StorefrontTest extends TestCase
 
         $order = Order::query()->where('email', 'acheteur@example.fr')->first();
         $this->assertNotNull($order);
-        $this->assertEquals(14.92, (float) $order->shipping_amount);
+        $this->assertEquals(0, (float) $order->shipping_amount);
+        $this->assertSame('Livraison gratuite', $order->shipping_title);
         $this->assertSame('en attente de paiement', $order->status);
         $this->get('/commande/confirmation?order='.$order->number)
             ->assertOk()
             ->assertSee($order->number)
-            ->assertSee('14,92');
+            ->assertSee('Livraison gratuite');
     }
 
     public function test_welcome_coupon_discounts_the_order(): void

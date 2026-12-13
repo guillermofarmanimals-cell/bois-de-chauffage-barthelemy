@@ -37,6 +37,6 @@ return [
         'env' => env('PAYPAL_ENV', 'sandbox'),
     ],
 
-    'contact_to' => env('CONTACT_TO', 'atencionalcliente@tiendabiomasa.com'),
+    'contact_to' => env('CONTACT_TO', 'info@boisdechauffagebarthelemy.fr'),
 
 ];

@@ -6,7 +6,7 @@
     <div class="wrap" style="max-width: 720px; padding-bottom: 40px">
         <h1 class="page-title">Contactez-nous</h1>
         <p>{{ \App\Models\Setting::legalNotice() }}.</p>
-        <p>Service client : {{ $store['phoneDisplay'] ?? '964 329 086' }} — {{ $store['email'] ?? 'atencionalcliente@tiendabiomasa.com' }}</p>
+        <p>Service client : <a href="mailto:{{ $store['email'] ?? 'info@boisdechauffagebarthelemy.fr' }}">{{ $store['email'] ?? 'info@boisdechauffagebarthelemy.fr' }}</a></p>
         <p>Adresse : {{ $store['address'] ?? 'LE BOURG, 12550 SAINT-JUERY (France)' }}.</p>
         <form class="box" method="post" action="{{ route('contact.store') }}">
             @csrf

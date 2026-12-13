@@ -11,8 +11,7 @@ use Illuminate\Support\Facades\Schema;
 class ShippingRates
 {
     /**
-     * Same figures as the Next.js store (lib/shipping.js), sampled from the
-     * Magento checkout on 13 Dec 2026.
+     * Address provinces stay for the checkout form. Delivery amounts are 0.
      *
      * @return array{
      *     provinces: array<int, array{name: string, group: string}>,
@@ -42,26 +41,26 @@ class ShippingRates
         return [
             'provinces' => array_map(fn (array $row) => ['name' => $row[0], 'group' => $row[1]], $provinces),
             'brackets' => [
-                ['max' => 9, 'amount' => 12.41],
-                ['max' => 14, 'amount' => 12.92],
-                ['max' => 24, 'amount' => 15.92],
-                ['max' => 36, 'amount' => 18.42],
-                ['max' => 50, 'amount' => 18.92],
-                ['max' => 75, 'amount' => 22.42],
-                ['max' => 100, 'amount' => 23.0],
-                ['max' => 125, 'amount' => 25.49],
-                ['max' => 155, 'amount' => 30.5],
-                ['max' => null, 'amount' => 37.99],
+                ['max' => 9, 'amount' => 0.0],
+                ['max' => 14, 'amount' => 0.0],
+                ['max' => 24, 'amount' => 0.0],
+                ['max' => 36, 'amount' => 0.0],
+                ['max' => 50, 'amount' => 0.0],
+                ['max' => 75, 'amount' => 0.0],
+                ['max' => 100, 'amount' => 0.0],
+                ['max' => 125, 'amount' => 0.0],
+                ['max' => 155, 'amount' => 0.0],
+                ['max' => null, 'amount' => 0.0],
             ],
             'madrid' => [
-                [12.41, 2], [12.92, 2], [15.92, 2], [18.42, 4], [18.92, 5],
-                [22.42, 7.5], [23, 9], [25.49, 10.01], [30.5, 14], [37.99, 20.51],
+                [12.41, 0], [12.92, 0], [15.92, 0], [18.42, 0], [18.92, 0],
+                [22.42, 0], [23, 0], [25.49, 0], [30.5, 0], [37.99, 0],
             ],
             'baleares' => [
-                [12.41, 10.2], [12.92, 10.51], [15.92, 8.5], [18.42, 14], [18.92, 16.5],
-                [22.42, 24], [23, 29.01], [25.49, 35.51], [30.5, 43.08], [37.99, 60.01],
+                [12.41, 0], [12.92, 0], [15.92, 0], [18.42, 0], [18.92, 0],
+                [22.42, 0], [23, 0], [25.49, 0], [30.5, 0], [37.99, 0],
             ],
-            'scale' => ['A' => 0.0, 'B' => 0.5, 'C' => 1.0, 'D' => 1.25, 'E' => 1.75],
+            'scale' => ['A' => 0.0, 'B' => 0.0, 'C' => 0.0, 'D' => 0.0, 'E' => 0.0],
         ];
     }
 

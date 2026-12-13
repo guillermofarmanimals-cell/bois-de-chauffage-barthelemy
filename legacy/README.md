@@ -55,13 +55,10 @@ Le tunnel reprend les étapes de la page Magento « Realizar compra » : e-mail,
 
 ## Livraison
 
-Reconstituée à partir d'estimations réelles du checkout Magento (décembre 2026), pas exportée depuis la table d'administration :
+La livraison est gratuite.
 
 - Retrait à l'entrepôt de SAINT-JUERY (France) : 0 €.
-- Livraison à domicile : Espagne péninsulaire et Baléares seulement. Les Canaries, Ceuta, Melilla et l'étranger n'ont pas de livraison à domicile sur le site d'origine.
-- Cinq zones péninsulaires plus les Baléares. Pour un sac de 12 kg, Castellón / Valence 12,92 € TTC, Madrid 14,92 €, Baléares 23,43 €.
-- Une palette (ou une quantité égale au premier palier palette) : livraison offerte en péninsule, 50 € TTC aux Baléares.
-- Les quantités intermédiaires utilisent des tranches de poids calées sur ces mesures. Le montant peut donc différer de quelques euros du barème Magento exact, qui n'est pas public.
+- Livraison à domicile : 0 €.
 
 Les prix affichés restent ceux du site espagnol, TTC, TVA 21 %, au format français (`12,50 €`).
 

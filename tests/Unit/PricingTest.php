@@ -50,31 +50,32 @@ class PricingTest extends TestCase
         $this->assertEquals(7.5383, Pricing::unitPrice($beech, 70));
     }
 
-    public function test_home_delivery_zones_for_one_12kg_sack(): void
+    public function test_home_delivery_is_free_for_every_former_zone(): void
     {
-        $this->assertEquals(12.92, Shipping::homeDeliveryFromBase(12.92, 'A'));
-        $this->assertEquals(13.92, Shipping::homeDeliveryFromBase(12.92, 'B'));
-        $this->assertEquals(14.92, Shipping::homeDeliveryFromBase(12.92, 'C'));
-        $this->assertEquals(15.42, Shipping::homeDeliveryFromBase(12.92, 'D'));
-        $this->assertEquals(16.42, Shipping::homeDeliveryFromBase(12.92, 'E'));
-        $this->assertEquals(23.43, Shipping::homeDeliveryFromBase(12.92, 'F'));
+        foreach (['A', 'B', 'C', 'D', 'E', 'F'] as $group) {
+            $this->assertEquals(0, Shipping::homeDeliveryFromBase(12.92, $group));
+        }
     }
 
-    public function test_a_palette_ships_free_on_the_peninsula_and_costs_50_on_the_balearics(): void
+    public function test_delivery_is_free_for_a_sack_and_for_a_pallet(): void
     {
-        $lines = [['qty' => 21, 'weightKg' => 12, 'shipQty1' => 12.92, 'forcePallet' => false, 'palletMinQty' => 21]];
-        $madrid = Shipping::quote($lines, 'Madrid');
-        $islands = Shipping::quote($lines, 'Baleares');
-        $home = fn (array $quote) => collect($quote['methods'])->firstWhere('code', 'home')['amount'];
-        $this->assertEquals(0, $home($madrid));
-        $this->assertEquals(50, $home($islands));
+        $sack = [['qty' => 1, 'weightKg' => 12, 'shipQty1' => 12.92, 'forcePallet' => false]];
+        $pallet = [['qty' => 21, 'weightKg' => 12, 'shipQty1' => 12.92, 'forcePallet' => false, 'palletMinQty' => 21]];
+        foreach ([$sack, $pallet] as $lines) {
+            foreach (['Madrid', 'Baleares', 'Castellon'] as $province) {
+                $quote = Shipping::quote($lines, $province);
+                $home = collect($quote['methods'])->firstWhere('code', 'home');
+                $this->assertEquals(0, $home['amount']);
+                $this->assertSame('Livraison gratuite', $home['title']);
+            }
+        }
     }
 
-    public function test_weight_brackets(): void
+    public function test_weight_no_longer_changes_the_delivery_price(): void
     {
-        $this->assertEquals(12.41, Shipping::castellonByKg(7));
-        $this->assertEquals(12.92, Shipping::castellonByKg(12));
-        $this->assertEquals(15.92, Shipping::castellonByKg(20));
+        $this->assertEquals(0, Shipping::castellonByKg(7));
+        $this->assertEquals(0, Shipping::castellonByKg(12));
+        $this->assertEquals(0, Shipping::castellonByKg(20));
     }
 
     public function test_cart_total_for_one_sack_collected_at_the_warehouse(): void

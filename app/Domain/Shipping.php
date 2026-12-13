@@ -6,37 +6,12 @@ class Shipping
 {
     public static function castellonByKg(float $kg, ?array $rates = null): float
     {
-        $rates ??= ShippingRates::defaults();
-        $weight = (float) $kg;
-        if ($weight <= 0) {
-            return 0.0;
-        }
-
-        foreach ($rates['brackets'] as $bracket) {
-            if ($bracket['max'] === null || $weight <= $bracket['max']) {
-                return (float) $bracket['amount'];
-            }
-        }
-
-        $last = $rates['brackets'][count($rates['brackets']) - 1] ?? null;
-
-        return $last ? (float) $last['amount'] : 0.0;
+        return 0.0;
     }
 
     public static function homeDeliveryFromBase(float $baseCastellon, string $group, ?array $rates = null): float
     {
-        $rates ??= ShippingRates::defaults();
-        $base = (float) $baseCastellon;
-        if ($base <= 0) {
-            return $group === 'F' ? 50.0 : 0.0;
-        }
-        if ($group === 'F') {
-            return Money::round2($base + self::lookup($rates['baleares'], $base));
-        }
-
-        $extra = self::lookup($rates['madrid'], $base) * (float) ($rates['scale'][$group] ?? 1);
-
-        return Money::round2($base + $extra);
+        return 0.0;
     }
 
     public static function provinceGroup(string $name, ?array $rates = null): ?string
@@ -57,42 +32,19 @@ class Shipping
      */
     public static function quote(array $lines, string $province, ?array $rates = null): array
     {
-        $rates ??= ShippingRates::defaults();
-        $pickup = [
-            'code' => 'pickup',
-            'carrier' => "Retrait à l'entrepôt",
-            'title' => 'Entrepôt Tienda Biomasa à SAINT-JUERY (France)',
-            'amount' => 0.0,
-        ];
-        $group = self::provinceGroup($province, $rates);
-        if ($group === null) {
-            return [
-                'methods' => [$pickup],
-                'note' => "La livraison à domicile n'est pas disponible pour cette destination.",
-            ];
-        }
-
-        $paid = array_values(array_filter($lines, fn (array $line) => ! self::lineIsPallet($line)));
-        if ($paid === []) {
-            $base = 0.0;
-        } elseif (count($paid) === 1 && (int) $paid[0]['qty'] === 1 && array_key_exists('shipQty1', $paid[0]) && $paid[0]['shipQty1'] !== null && $paid[0]['shipQty1'] !== '') {
-            $base = (float) $paid[0]['shipQty1'];
-        } else {
-            $kg = 0.0;
-            foreach ($paid as $line) {
-                $kg += ((float) ($line['weightKg'] ?? 10)) * (int) ($line['qty'] ?? 1);
-            }
-            $base = self::castellonByKg($kg, $rates);
-        }
-
         return [
             'methods' => [
-                $pickup,
+                [
+                    'code' => 'pickup',
+                    'carrier' => "Retrait à l'entrepôt",
+                    'title' => 'Entrepôt Tienda Biomasa à SAINT-JUERY (France)',
+                    'amount' => 0.0,
+                ],
                 [
                     'code' => 'home',
                     'carrier' => 'Livraison à domicile',
-                    'title' => 'Livraison',
-                    'amount' => self::homeDeliveryFromBase($base, $group, $rates),
+                    'title' => 'Livraison gratuite',
+                    'amount' => 0.0,
                 ],
             ],
             'note' => '',
