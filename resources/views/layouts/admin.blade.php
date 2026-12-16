@@ -4,6 +4,9 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>@yield('title', 'Administration') — Tienda Biomasa</title>
+    <link rel="icon" href="{{ asset('favicon.ico') }}">
+    <link rel="icon" type="image/png" sizes="32x32" href="{{ asset('media/favicon/default/favicon.png') }}">
+    <link rel="apple-touch-icon" sizes="180x180" href="{{ asset('media/favicon/default/apple-touch-icon.png') }}">
     <link rel="stylesheet" href="{{ asset('fonts/fonts.css') }}">
     <style>
         body { margin: 0; font-family: Poppins, sans-serif; background: #f6f1ea; color: #222; }

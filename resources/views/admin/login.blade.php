@@ -4,6 +4,9 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Connexion administration</title>
+    <link rel="icon" href="{{ asset('favicon.ico') }}">
+    <link rel="icon" type="image/png" sizes="32x32" href="{{ asset('media/favicon/default/favicon.png') }}">
+    <link rel="apple-touch-icon" sizes="180x180" href="{{ asset('media/favicon/default/apple-touch-icon.png') }}">
     <link rel="stylesheet" href="{{ asset('fonts/fonts.css') }}">
     <style>
         body { font-family: Poppins, sans-serif; background: #f6f1ea; display: grid; place-items: center; min-height: 100vh; margin: 0; }

@@ -16,6 +16,8 @@
     <meta name="description" content="@yield('description', $store['metaDescription'] ?? '')">
     <meta name="robots" content="{{ config('shop.indexable') ? 'index,follow' : 'noindex,nofollow' }}">
     <link rel="icon" href="{{ $store['favicon'] ?? '/media/favicon/default/favicon.ico' }}">
+    <link rel="icon" type="image/png" sizes="32x32" href="/media/favicon/default/favicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/media/favicon/default/apple-touch-icon.png">
     <link rel="stylesheet" href="{{ asset('fonts/fonts.css') }}">
     <script type="application/ld+json">
         {!! json_encode([

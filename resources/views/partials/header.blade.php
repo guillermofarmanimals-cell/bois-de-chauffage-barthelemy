@@ -9,8 +9,8 @@
         <button class="icon-btn burger" type="button" aria-label="Menu" data-burger>
             <svg width="22" height="16" viewBox="0 0 22 16" fill="none"><path d="M0 1h22M0 8h22M0 15h22" stroke="white" stroke-width="2"/></svg>
         </button>
-        <a href="{{ route('home') }}" class="logo" aria-label="Tienda Biomasa accueil">
-            <img src="{{ $store['logo'] ?? '' }}" alt="Tienda Biomasa">
+        <a href="{{ route('home') }}" class="logo" aria-label="Bois de Chauffage Barthelemy">
+            <img src="{{ $store['logo'] ?? '' }}" alt="Bois de Chauffage Barthelemy">
         </a>
         <ul class="nav">
             <li><a href="{{ route('home') }}">Accueil</a></li>
