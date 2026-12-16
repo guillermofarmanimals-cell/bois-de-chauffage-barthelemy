@@ -52,7 +52,7 @@ test("delivery is free for a single sack and for a pallet", () => {
       const quote = quoteShipping(lines, province);
       assert.equal(quote.methods.find((m) => m.code === "home").amount, 0);
       assert.equal(quote.methods.find((m) => m.code === "pickup").amount, 0);
-      assert.equal(quote.methods.find((m) => m.code === "home").title, "Livraison gratuite");
+      assert.equal(quote.methods.find((m) => m.code === "home").title, "Livraison gratuite en France, en 3 à 5 jours ouvrés");
     }
   }
 });

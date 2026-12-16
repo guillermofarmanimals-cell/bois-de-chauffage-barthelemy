@@ -51,14 +51,14 @@ Sans clé, la commande est **enregistrée** et **aucun débit** n'est envoyé. L
 
 Aucune clé réelle n'est dans le dépôt.
 
-Le tunnel reprend les étapes de la page Magento « Realizar compra » : e-mail, adresse (prénom, nom, société, deux lignes, Espagne, province, ville, code postal, téléphone, NIF/CIF), retrait à l'entrepôt de SAINT-JUERY ou livraison à domicile, virement, contre-remboursement, PayPal, carte, Bizum, code promo, commentaire, case des conditions générales.
+Le tunnel reprend les étapes de la page Magento « Realizar compra » : e-mail, adresse en France (prénom, nom, société, deux lignes, code postal à 5 chiffres, ville, téléphone facultatif, SIRET ou N° TVA facultatif), retrait à l'entrepôt de SAINT-JUERY ou livraison gratuite en 3 à 5 jours ouvrés, virement, contre-remboursement, PayPal, carte, Bizum, code promo, commentaire, case des conditions générales.
 
 ## Livraison
 
 La livraison est gratuite.
 
 - Retrait à l'entrepôt de SAINT-JUERY (France) : 0 €.
-- Livraison à domicile : 0 €.
+- Livraison à domicile en France : 0 €, en 3 à 5 jours ouvrés.
 
 Les prix affichés restent ceux du site espagnol, TTC, TVA 21 %, au format français (`12,50 €`).
 

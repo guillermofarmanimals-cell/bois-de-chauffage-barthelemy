@@ -36,7 +36,6 @@ export default function Footer({ store, pages }) {
           <Link href="/info/cookies">Politique de cookies</Link>
           <Link href="/info/confidentialite">Protection des données</Link>
           <Link href="/info/formulaire-retractation">Rétractation</Link>
-          <img src={withBase("/media/wysiwyg/confianzaOnlineTiendaBiomasa.png")} alt="Confianza Online" style={{ marginTop: 12, width: 88 }} />
         </div>
       </div>
       <div className="wrap legal">

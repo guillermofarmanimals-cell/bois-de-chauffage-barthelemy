@@ -25,7 +25,7 @@ export default function HomePage() {
           <h2>Professionnels de la biomasse</h2>
           <p className="lead">Nos produits sont le choix idéal pour qui cherche l'efficacité, la confiance et la responsabilité écologique.</p>
           <div className="benefits">
-            <div className="benefit"><img src={withBase("/media/wysiwyg/envioGratuito.png")} alt="" /><strong>Livraison gratuite</strong></div>
+            <div className="benefit"><img src={withBase("/media/wysiwyg/envioGratuito.png")} alt="" /><strong>Livraison gratuite en France, en 3 à 5 jours ouvrés</strong></div>
             <div className="benefit"><img src={withBase("/media/wysiwyg/sinPedidoMinimo.png")} alt="" /><strong>Sans minimum de commande</strong></div>
             <div className="benefit"><img src={withBase("/media/wysiwyg/AsesoriamientoGratuito.png")} alt="" /><strong>Conseil gratuit</strong></div>
             <div className="benefit"><img src={withBase("/media/wysiwyg/envioEspana.png")} alt="" /><strong>Livraison gratuite</strong></div>
