@@ -6,7 +6,6 @@ import { Suspense } from "react";
 import { useCart } from "../../components/Providers";
 import { formatEUR } from "../../lib/money";
 import { priceCart } from "../../lib/pricing";
-import { PROVINCES } from "../../lib/shipping";
 import index from "../../lib/client-index";
 import { pagePath, staticSite } from "../../lib/site";
 import { company, legalNotice } from "../../lib/company";
@@ -24,7 +23,7 @@ const empty = {
   street2: "",
   city: "",
   postcode: "",
-  province: "Castellon",
+  province: "",
   phone: "",
   nif: "",
   shipping: "pickup",
@@ -67,6 +66,10 @@ function CheckoutForm() {
     setError("");
     if (!priced.ok) {
       setError(priced.message);
+      return;
+    }
+    if (!/^\d{5}$/.test(form.postcode.trim())) {
+      setError("Le code postal français doit comporter 5 chiffres.");
       return;
     }
     if (!form.terms) {
@@ -190,19 +193,16 @@ function CheckoutForm() {
             <label>Adresse, ligne 2</label>
             <input value={form.street2} onChange={set("street2")} autoComplete="address-line2" />
             <label>Pays</label>
-            <input value="Espagne" readOnly />
-            <label>Province</label>
-            <select required value={form.province} onChange={set("province")}>
-              {PROVINCES.map((p) => <option key={p.name}>{p.name}</option>)}
-            </select>
+            <input value="France" readOnly />
             <div className="row2">
+              <div><label htmlFor="postcode">Code postal</label><input id="postcode" required inputMode="numeric" pattern="[0-9]{5}" maxLength={5} value={form.postcode} onChange={set("postcode")} autoComplete="postal-code" /></div>
               <div><label htmlFor="city">Ville</label><input id="city" required value={form.city} onChange={set("city")} autoComplete="address-level2" /></div>
-              <div><label htmlFor="postcode">Code postal</label><input id="postcode" required value={form.postcode} onChange={set("postcode")} autoComplete="postal-code" /></div>
             </div>
             <div className="row2">
-              <div><label htmlFor="phone">Téléphone</label><input id="phone" required type="tel" value={form.phone} onChange={set("phone")} autoComplete="tel" /></div>
-              <div><label>NIF / CIF</label><input value={form.nif} onChange={set("nif")} /></div>
+              <div><label htmlFor="phone">Téléphone (facultatif)</label><input id="phone" type="tel" value={form.phone} onChange={set("phone")} autoComplete="tel" /></div>
+              <div><label>SIRET / N° TVA (facultatif)</label><input value={form.nif} onChange={set("nif")} /></div>
             </div>
+            <p className="sku">Livraison gratuite en France, en 3 à 5 jours ouvrés.</p>
           </div>
           <div className="box">
             <h2>Modes de livraison</h2>

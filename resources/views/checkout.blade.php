@@ -45,33 +45,28 @@
                         <label for="street2">Adresse, ligne 2</label>
                         <input id="street2" name="street2" value="{{ old('street2') }}" autocomplete="address-line2">
                         <label>Pays</label>
-                        <input value="Espagne" readonly>
-                        <label for="province">Province</label>
-                        <select id="province" required name="province" data-province>
-                            @foreach ($provinces as $province)
-                                <option value="{{ $province['name'] }}" @selected(old('province', 'Castellon') === $province['name'])>{{ $province['name'] }}</option>
-                            @endforeach
-                        </select>
+                        <input value="France" readonly>
                         <div class="row2">
+                            <div>
+                                <label for="postcode">Code postal</label>
+                                <input id="postcode" required name="postcode" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" value="{{ old('postcode') }}" autocomplete="postal-code">
+                            </div>
                             <div>
                                 <label for="city">Ville</label>
                                 <input id="city" required name="city" value="{{ old('city') }}" autocomplete="address-level2">
                             </div>
-                            <div>
-                                <label for="postcode">Code postal</label>
-                                <input id="postcode" required name="postcode" value="{{ old('postcode') }}" autocomplete="postal-code">
-                            </div>
                         </div>
                         <div class="row2">
                             <div>
-                                <label for="phone">Téléphone</label>
-                                <input id="phone" required type="tel" name="phone" value="{{ old('phone') }}" autocomplete="tel">
+                                <label for="phone">Téléphone (facultatif)</label>
+                                <input id="phone" type="tel" name="phone" value="{{ old('phone') }}" autocomplete="tel">
                             </div>
                             <div>
-                                <label for="nif">NIF / CIF</label>
+                                <label for="nif">SIRET / N° TVA (facultatif)</label>
                                 <input id="nif" name="nif" value="{{ old('nif') }}">
                             </div>
                         </div>
+                        <p class="sku">Livraison gratuite en France, en 3 à 5 jours ouvrés.</p>
                     </div>
                     <div class="box">
                         <h2>Modes de livraison</h2>

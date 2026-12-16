@@ -12,11 +12,11 @@ export default function CartPage() {
   const [coupon, setCoupon] = useState("");
   const priced = useMemo(() => {
     try {
-      return { cart: priceCart(index.products, cart.lines, { province: "Castellon", shippingCode: "pickup", coupon }), error: "" };
+      return { cart: priceCart(index.products, cart.lines, { province: "France", shippingCode: "pickup", coupon }), error: "" };
     } catch (e) {
       return {
         error: e.message,
-        cart: priceCart(index.products, cart.lines, { province: "Castellon", shippingCode: "pickup", coupon: "" }),
+        cart: priceCart(index.products, cart.lines, { province: "France", shippingCode: "pickup", coupon: "" }),
       };
     }
   }, [cart.lines, coupon]);
@@ -72,7 +72,7 @@ export default function CartPage() {
                 <div><span>TVA 21 %</span><span>{formatEUR(priced.cart.tax)}</span></div>
                 <div className="grand"><span>Total</span><span>{formatEUR(priced.cart.total)}</span></div>
               </div>
-              <p className="sku">La livraison est calculée à l'étape suivante, selon la province.</p>
+              <p className="sku">Livraison gratuite en France, en 3 à 5 jours ouvrés.</p>
               <Link className="btn block" href={`/commande?coupon=${encodeURIComponent(coupon)}`}>Valider la commande</Link>
             </div>
           </aside>

@@ -43,7 +43,7 @@ class Shipping
                 [
                     'code' => 'home',
                     'carrier' => 'Livraison à domicile',
-                    'title' => 'Livraison gratuite',
+                    'title' => 'Livraison gratuite en France, en 3 à 5 jours ouvrés',
                     'amount' => 0.0,
                 ],
             ],

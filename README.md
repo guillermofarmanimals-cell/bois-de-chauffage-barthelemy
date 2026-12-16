@@ -53,7 +53,7 @@ La commande `10001` est déjà enregistrée pour le client démo : un sac de hê
 
 - Les mêmes adresses que la copie Next.js : `/c/...`, `/p/...`, `/blog/...`, `/info/...`, `/panier`, `/commande`, `/commande/confirmation`, `/commande/suivi`, `/compte`, `/compte/connexion`, `/compte/inscription`, `/compte/mot-de-passe`, `/favoris`, `/comparer`, `/contact`, `/recherche`.
 - Panier en session, commande enregistrée en base, compte client, favoris (session, et base si le client est connecté), comparaison (4 produits), recherche, formulaire de contact.
-- Prix en euros, TVA 21 %, format français. Livraison gratuite : retrait à SAINT-JUERY et livraison à domicile à 0 €.
+- Prix en euros, TVA 21 %, format français. Livraison gratuite en France, en 3 à 5 jours ouvrés. L'adresse de commande est un code postal français à 5 chiffres et une ville.
 - Les photos, polices et le CSS d'origine sont réutilisés (`legacy/public/media`, `legacy/public/fonts`, reliés depuis `public/`).
 
 ## Paiement

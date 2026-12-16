@@ -67,7 +67,7 @@
                             <div><span>TVA 21 %</span><span>{{ format_eur($summary['tax']) }}</span></div>
                             <div class="grand"><span>Total</span><span>{{ format_eur($summary['total']) }}</span></div>
                         </div>
-                        <p class="sku">La livraison est calculée à l'étape suivante, selon la province.</p>
+                        <p class="sku">Livraison gratuite en France, en 3 à 5 jours ouvrés.</p>
                         <a class="btn block" href="{{ route('checkout', ['coupon' => $coupon]) }}">Valider la commande</a>
                     </div>
                 </aside>

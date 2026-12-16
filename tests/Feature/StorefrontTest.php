@@ -45,9 +45,9 @@ class StorefrontTest extends TestCase
         $this->get('/panier')->assertOk()->assertSee('Bois de hêtre');
 
         $this->post('/commande', $this->checkout([
-            'province' => 'Madrid',
-            'city' => 'Madrid',
-            'postcode' => '28001',
+            'province' => 'France',
+            'city' => 'Paris',
+            'postcode' => '75001',
             'shipping' => 'home',
             'payment' => 'banktransfer',
         ]))->assertRedirect();
@@ -55,12 +55,12 @@ class StorefrontTest extends TestCase
         $order = Order::query()->where('email', 'acheteur@example.fr')->first();
         $this->assertNotNull($order);
         $this->assertEquals(0, (float) $order->shipping_amount);
-        $this->assertSame('Livraison gratuite', $order->shipping_title);
+        $this->assertSame('Livraison gratuite en France, en 3 à 5 jours ouvrés', $order->shipping_title);
         $this->assertSame('en attente de paiement', $order->status);
         $this->get('/commande/confirmation?order='.$order->number)
             ->assertOk()
             ->assertSee($order->number)
-            ->assertSee('Livraison gratuite');
+            ->assertSee('3 à 5 jours ouvrés');
     }
 
     public function test_welcome_coupon_discounts_the_order(): void
@@ -169,10 +169,10 @@ class StorefrontTest extends TestCase
             'email' => 'acheteur@example.fr',
             'firstname' => 'Anne',
             'lastname' => 'Martin',
-            'street' => 'Calle Mayor 1',
-            'city' => 'Castellon',
-            'postcode' => '12001',
-            'province' => 'Castellon',
+            'street' => '1 place du Bourg',
+            'city' => 'Saint-Juéry',
+            'postcode' => '12550',
+            'province' => 'France',
             'phone' => '600000000',
             'shipping' => 'pickup',
             'payment' => 'card',

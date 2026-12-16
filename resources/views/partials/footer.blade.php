@@ -46,7 +46,6 @@
             <a href="{{ route('page', 'cookies') }}">Politique de cookies</a>
             <a href="{{ route('page', 'confidentialite') }}">Protection des données</a>
             <a href="{{ route('page', 'formulaire-retractation') }}">Rétractation</a>
-            <img src="{{ asset('media/wysiwyg/confianzaOnlineTiendaBiomasa.png') }}" alt="Confianza Online" style="margin-top: 12px; width: 88px">
         </div>
     </div>
     <div class="wrap legal">

@@ -66,7 +66,7 @@ class PricingTest extends TestCase
                 $quote = Shipping::quote($lines, $province);
                 $home = collect($quote['methods'])->firstWhere('code', 'home');
                 $this->assertEquals(0, $home['amount']);
-                $this->assertSame('Livraison gratuite', $home['title']);
+                $this->assertSame('Livraison gratuite en France, en 3 à 5 jours ouvrés', $home['title']);
             }
         }
     }

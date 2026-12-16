@@ -126,7 +126,7 @@ class Pricing
 
         $netHt = Money::round2($itemsHt - $discountHt);
         $rates = $options['rates'] ?? null;
-        $quote = Shipping::quote($resolved, (string) ($options['province'] ?? 'Castellon'), $rates);
+        $quote = Shipping::quote($resolved, (string) ($options['province'] ?? 'France'), $rates);
         $shippingCode = $options['shippingCode'] ?? $options['shipping'] ?? null;
         $method = $quote['methods'][0];
         foreach ($quote['methods'] as $candidate) {

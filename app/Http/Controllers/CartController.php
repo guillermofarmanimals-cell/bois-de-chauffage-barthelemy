@@ -22,14 +22,14 @@ class CartController extends Controller
         if ($this->cart->lines() !== []) {
             try {
                 $summary = $this->quoter->price($this->cart->lines(), [
-                    'province' => 'Castellon',
+                    'province' => 'France',
                     'shippingCode' => 'pickup',
                     'coupon' => $coupon,
                 ]);
             } catch (InvalidArgumentException $exception) {
                 $error = $exception->getMessage();
                 $summary = $this->quoter->price($this->cart->lines(), [
-                    'province' => 'Castellon',
+                    'province' => 'France',
                     'shippingCode' => 'pickup',
                     'coupon' => '',
                 ]);

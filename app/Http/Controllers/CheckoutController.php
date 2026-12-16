@@ -2,7 +2,6 @@
 
 namespace App\Http\Controllers;
 
-use App\Domain\ShippingRates;
 use App\Models\Order;
 use App\Models\Product;
 use App\Models\User;
@@ -35,7 +34,6 @@ class CheckoutController extends Controller
         return view('checkout', [
             'summary' => $quote['summary'],
             'couponError' => $quote['error'],
-            'provinces' => ShippingRates::current()['provinces'],
             'cancelled' => $cancelled,
         ]);
     }
@@ -49,7 +47,6 @@ class CheckoutController extends Controller
             return redirect()->route('cart')->withErrors(['cart' => 'Votre panier est vide.']);
         }
 
-        $provinces = array_column(ShippingRates::current()['provinces'], 'name');
         $data = $request->validate([
             'email' => ['required', 'email'],
             'create_account' => ['nullable', 'boolean'],
@@ -60,9 +57,9 @@ class CheckoutController extends Controller
             'street' => ['required', 'string', 'max:180'],
             'street2' => ['nullable', 'string', 'max:180'],
             'city' => ['required', 'string', 'max:120'],
-            'postcode' => ['required', 'string', 'max:20'],
-            'province' => ['required', Rule::in($provinces)],
-            'phone' => ['required', 'string', 'max:40'],
+            'postcode' => ['required', 'regex:/^\d{5}$/'],
+            'province' => ['nullable', 'string', 'max:120'],
+            'phone' => ['nullable', 'string', 'max:40'],
             'nif' => ['nullable', 'string', 'max:40'],
             'shipping' => ['required', Rule::in(['pickup', 'home'])],
             'payment' => ['required', Rule::in(['banktransfer', 'cashondelivery', 'paypal', 'card', 'bizum'])],
@@ -71,6 +68,7 @@ class CheckoutController extends Controller
             'terms' => ['accepted'],
             'coupon' => ['nullable', 'string', 'max:40'],
         ], [
+            'postcode.regex' => 'Le code postal français doit comporter 5 chiffres.',
             'terms.accepted' => 'Veuillez accepter les conditions générales.',
             'password.required_if' => 'Le mot de passe doit contenir au moins 6 caractères.',
             'password.min' => 'Le mot de passe doit contenir au moins 6 caractères.',
@@ -78,7 +76,7 @@ class CheckoutController extends Controller
 
         try {
             $summary = $this->quoter->price($this->cart->lines(), [
-                'province' => $data['province'],
+                'province' => 'France',
                 'shippingCode' => $data['shipping'],
                 'coupon' => $data['coupon'] ?? '',
             ]);
@@ -101,7 +99,8 @@ class CheckoutController extends Controller
             'street2' => $data['street2'] ?? null,
             'city' => $data['city'],
             'postcode' => $data['postcode'],
-            'province' => $data['province'],
+            'province' => 'France',
+            'country' => 'France',
             'phone' => $data['phone'],
             'nif' => $data['nif'] ?? null,
             'comment' => $data['comment'] ?? null,
@@ -312,7 +311,7 @@ class CheckoutController extends Controller
         if ($this->cart->lines() === []) {
             return ['summary' => null, 'error' => null];
         }
-        $province = (string) old('province', 'Castellon');
+        $province = 'France';
         $shipping = (string) old('shipping', 'pickup');
         $coupon = (string) old('coupon', $request->query('coupon', ''));
         try {

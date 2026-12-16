@@ -10,7 +10,7 @@ export async function POST(request) {
     const body = await request.json();
     const lines = Array.isArray(body.lines) ? body.lines : [];
     if (!lines.length) return NextResponse.json({ error: "Le panier est vide." }, { status: 400 });
-    const required = ["email", "firstname", "lastname", "street", "city", "postcode", "province", "phone"];
+    const required = ["email", "firstname", "lastname", "street", "city", "postcode"];
     for (const key of required) {
       if (!String(body[key] || "").trim()) {
         return NextResponse.json({ error: "Merci de remplir tous les champs obligatoires." }, { status: 400 });
@@ -18,6 +18,9 @@ export async function POST(request) {
     }
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(body.email)) {
       return NextResponse.json({ error: "L'adresse e-mail n'est pas valide." }, { status: 400 });
+    }
+    if (!/^\d{5}$/.test(String(body.postcode || "").trim())) {
+      return NextResponse.json({ error: "Le code postal français doit comporter 5 chiffres." }, { status: 400 });
     }
     if (!body.terms) {
       return NextResponse.json({ error: "Vous devez accepter les conditions générales." }, { status: 400 });
