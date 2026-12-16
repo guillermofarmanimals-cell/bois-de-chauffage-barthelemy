@@ -32,8 +32,8 @@ export default function Header({ store, categories, products }) {
           <button className="icon-btn burger" aria-label="Menu" onClick={() => setOpen((v) => !v)}>
             <svg width="22" height="16" viewBox="0 0 22 16" fill="none"><path d="M0 1h22M0 8h22M0 15h22" stroke="white" strokeWidth="2"/></svg>
           </button>
-          <Link href="/" className="logo" aria-label="Tienda Biomasa accueil">
-            <img src={store.logo} alt="Tienda Biomasa" />
+          <Link href="/" className="logo" aria-label="Bois de Chauffage Barthelemy">
+            <img src={store.logo} alt="Bois de Chauffage Barthelemy" />
           </Link>
           <ul className={open ? "nav open" : "nav"}>
             <li><Link href="/">Accueil</Link></li>

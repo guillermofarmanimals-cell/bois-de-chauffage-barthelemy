@@ -13,7 +13,13 @@ export function generateMetadata() {
   return {
     title: { default: store.metaTitle, template: "%s | Tienda Biomasa" },
     description: store.metaDescription,
-    icons: { icon: withBase(store.favicon) },
+    icons: {
+      icon: [
+        { url: withBase(store.favicon) },
+        { url: withBase("/media/favicon/default/favicon.png"), type: "image/png", sizes: "32x32" },
+      ],
+      apple: [{ url: withBase("/media/favicon/default/apple-touch-icon.png"), sizes: "180x180" }],
+    },
     robots: process.env.SITE_INDEXABLE === "true" ? { index: true, follow: true } : { index: false, follow: false },
   };
 }
